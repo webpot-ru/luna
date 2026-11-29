@@ -214,6 +214,7 @@ function main() {
     const record = {
       exactMissingOnly: true,
       auditState: "absent",
+      auditEvidenceType: "youtube_playlist_images_readback",
       auditReport: auditEvidenceBySource.get(row.auditReport)?.file || "",
       auditReportSha256: auditEvidenceBySource.get(row.auditReport)?.sha256 || "",
       route: row.route,
