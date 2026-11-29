@@ -1,5 +1,11 @@
 # YouTube Publication Campaigns
 
+## Channel Daily Operation Limits (confirmed 2026-11-29)
+
+- **Confirmed channels** (`customThumbnailUploadAllowed=true`, currently 19 channels including `AZ`, `KK`, `FR`, `SR`): **100 operations per rolling 24h day combined** across `videos.insert` and `thumbnails.set`. Every custom thumbnail update/correction counts as one operation in the same 100/day bucket as video uploads (a new video uploaded with a custom thumbnail consumes budget from that same channel cap).
+- **Unconfirmed channels** (`customThumbnailUploadAllowed=false`, currently 32 channels): **10 video uploads per rolling 24h day** maximum (automatic thumbnails only).
+- **Planning rule:** never stack an old-video thumbnail repair batch and a video publication wave on the same confirmed channel within one 24h window without budgeting the combined total safely under 100 (target <= 85–90 combined ops/day). Always wait for the 24h rolling window to clear after an HTTP `429` stop before launching the next wave or thumbnail batch on that channel.
+
 ## Owner-approved November1 17:00Bangkok batch522
 
 The owner selected522videos for **2026-11-01 17:00Asia/Bangkok =10:00UTC**:
