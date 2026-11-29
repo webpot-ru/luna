@@ -92,12 +92,14 @@ function footerFor(support, videoType) {
     SR: "4 jezika • jedna lekcija", MY: "ဘာသာစကား ၄ မျိုး • သင်ခန်းစာတစ်ခု",
     NE: "४ भाषा • एउटै पाठ", SI: "භාෂා 4ක් • එක් පාඩමක්", UZ: "4 til • bitta dars",
     KA: "4 ენა • ერთი გაკვეთილი", SW: "lugha 4 • somo moja", ZH: "4 种语言 • 一节课",
+    AZ: "4 dil • bir dərs", KK: "4 тіл • бір сабақ", FR: "4 langues • une leçon",
   };
   const ordinary = {
     EN: "everyday vocabulary", RU: "повседневные слова", JA: "日常語彙", TR: "günlük kelimeler",
     VI: "từ vựng hằng ngày", TH: "คำศัพท์ในชีวิตประจำวัน", SR: "svakodnevne reči",
     MY: "နေ့စဉ်သုံး ဝေါဟာရ", NE: "दैनिक शब्दहरू", SI: "දෛනික වචන මාලාව",
     UZ: "kundalik so‘zlar", KA: "ყოველდღიური ლექსიკა", SW: "msamiati wa kila siku",
+    AZ: "gündəlik sözlər", KK: "күнделікті сөздер", FR: "vocabulaire quotidien",
   };
   return (videoType === "polyglot" ? poly : ordinary)[support] || (videoType === "polyglot" ? poly.EN : ordinary.EN);
 }
