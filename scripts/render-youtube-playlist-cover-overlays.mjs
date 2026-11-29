@@ -108,22 +108,22 @@ function overlaySvg(row) {
   const support = String(row.supportLang || "").toUpperCase();
   const videoType = row.videoType || "ordinary";
   const [headline, detail] = splitTitle(row.title);
-  const headlineLines = wrapText(headline, 17, 3);
-  const detailLines = wrapText(detail, 25, 3);
-  const headlineSize = headlineLines.join("").length > 34 ? 42 : 52;
-  const detailSize = detailLines.join("").length > 54 ? 27 : 34;
+  const headlineLines = wrapText(headline, 13, 3);
+  const detailLines = wrapText(detail, 20, 2);
+  const headlineSize = headlineLines.join("").length > 26 ? 80 : 100;
+  const detailSize = detailLines.join("").length > 34 ? 46 : 56;
   const footer = footerFor(support, videoType);
   return `
     <svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
-      <rect x="40" y="58" width="610" height="592" rx="34" fill="#fffefa" fill-opacity="0.90" stroke="#e8e3d1" stroke-opacity="0.75" stroke-width="2"/>
-      <rect x="72" y="92" width="244" height="44" rx="22" fill="#f1faf7" stroke="#bfdcd1" stroke-width="2"/>
-      ${textSvg(["FlashcardsLuna"], { x: 96, y: 124, size: 28, lineHeight: 32, color: "#276878" })}
-      ${textSvg(headlineLines, { x: 72, y: 210, size: headlineSize, lineHeight: headlineSize * 1.08, weight: 700 })}
-      <rect x="72" y="420" width="${videoType === "polyglot" ? 150 : 124}" height="68" rx="18" fill="#108a63"/>
-      ${textSvg([videoType === "polyglot" ? "4×" : "A1"], { x: 96, y: 472, size: 49, lineHeight: 52, weight: 700, color: "#ffffff" })}
-      ${textSvg(detailLines, { x: 72, y: 540, size: detailSize, lineHeight: detailSize * 1.1, weight: 700 })}
-      <circle cx="89" cy="612" r="13" fill="#108a63"/>
-      ${textSvg(wrapText(footer, 30, 2), { x: 118, y: 622, size: 28, lineHeight: 32, color: "#47596f" })}
+      <rect x="28" y="28" width="968" height="730" rx="40" fill="#fffefa" fill-opacity="0.92" stroke="#e8e3d1" stroke-opacity="0.82" stroke-width="2"/>
+      <rect x="64" y="60" width="300" height="54" rx="27" fill="#f1faf7" stroke="#bfdcd1" stroke-width="2"/>
+      ${textSvg(["FlashcardsLuna"], { x: 94, y: 98, size: 34, lineHeight: 38, weight: 700, color: "#276878" })}
+      ${textSvg(headlineLines, { x: 64, y: 215, size: headlineSize, lineHeight: headlineSize * 1.06, weight: 800 })}
+      <rect x="64" y="458" width="${videoType === "polyglot" ? 186 : 156}" height="82" rx="22" fill="#108a63"/>
+      ${textSvg([videoType === "polyglot" ? "4×" : "A1"], { x: 96, y: 520, size: 60, lineHeight: 64, weight: 800, color: "#ffffff" })}
+      ${textSvg(detailLines, { x: 64, y: 600, size: detailSize, lineHeight: detailSize * 1.12, weight: 700 })}
+      <circle cx="84" cy="706" r="15" fill="#108a63"/>
+      ${textSvg(wrapText(footer, 28, 2), { x: 118, y: 718, size: 36, lineHeight: 40, weight: 600, color: "#47596f" })}
     </svg>`;
 }
 
