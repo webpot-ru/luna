@@ -3,6 +3,9 @@
 Same package, voices and MP3 format; no installed-package files are modified.
 Based on upstream rany2/edge-tts PR491. No alternate hosts or proxy retries.
 """
+import argparse
+import asyncio
+import importlib.metadata
 import sys
 from datetime import timezone
 from email.utils import parsedate_to_datetime
@@ -19,19 +22,65 @@ def parse_http_date(value):
 
 
 def configure_endpoint(constants, communicate, drm):
-    url = (
-        "wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1"
-        f"?Ocp-Apim-Subscription-Key={constants.TRUSTED_CLIENT_TOKEN}"
+    token = getattr(constants, "TRUSTED_CLIENT_TOKEN", None)
+    if token:
+        url = (
+            "wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1"
+            f"?Ocp-Apim-Subscription-Key={token}"
+        )
+        constants.WSS_URL = url
+        if hasattr(communicate, "WSS_URL"):
+            communicate.WSS_URL = url
+    if hasattr(drm, "DRM"):
+        drm.DRM.parse_rfc2616_date = staticmethod(parse_http_date)
+
+
+def fallback_cli_main(argv=None):
+    import edge_tts
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--voice", "-v", required=True)
+    parser.add_argument("--text", "-t", required=True)
+    parser.add_argument("--write-media", required=True)
+    parser.add_argument("--rate", default="+0%")
+    parser.add_argument("--volume", default="+0%")
+    parser.add_argument("--pitch", default="+0Hz")
+    args, _ = parser.parse_known_args(argv)
+    communicate = edge_tts.Communicate(
+        args.text,
+        args.voice,
+        rate=args.rate,
+        volume=args.volume,
+        pitch=args.pitch,
     )
-    constants.WSS_URL = url
-    communicate.WSS_URL = url
-    drm.DRM.parse_rfc2616_date = staticmethod(parse_http_date)
+    asyncio.run(communicate.save(args.write_media))
+
+
+def resolve_cli_main():
+    try:
+        from edge_tts.util import main as cli_main
+        return cli_main
+    except ImportError:
+        pass
+    try:
+        eps = importlib.metadata.entry_points(group="console_scripts")
+        for ep in eps:
+            if ep.name == "edge-tts":
+                return ep.load()
+    except Exception:
+        pass
+    try:
+        from edge_tts.cli import main as cli_main
+        return cli_main
+    except ImportError:
+        pass
+    return fallback_cli_main
 
 
 def main():
     from edge_tts import communicate, constants, drm
-    from edge_tts.util import main as cli_main
     configure_endpoint(constants, communicate, drm)
+    cli_main = resolve_cli_main()
     try:
         cli_main()
     except Exception as error:
