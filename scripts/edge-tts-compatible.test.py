@@ -17,4 +17,5 @@ assert compat.parse_http_date("Mon, 12 Oct 2026 03:16:09 +0000") == 1791774969.0
 assert compat.parse_http_date("Mon, 12 Oct 2026 03:16:09") == 1791774969.0
 assert compat.parse_http_date("") is None
 assert compat.parse_http_date("not a date") is None
+assert callable(compat.resolve_cli_main())
 print("Edge TTS endpoint and HTTP-date compatibility tests passed")
