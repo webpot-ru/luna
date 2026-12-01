@@ -210,12 +210,16 @@
       "profileStatus": "configured_readback",
       "shortDescription": "Karteikarten-Videos für Deutschsprachige: 50+ Sprachen und weitere Themen.",
       "desiredDescription": "FlashcardsLuna hilft Deutschsprachigen, mit kurzen Karteikarten-Videos zu lernen.\n\nWir starten mit über 50 Sprachen: zuhören, nachsprechen, die Bedeutung prüfen und mit kurzen Tests wiederholen.\n\nDasselbe Karteikartenformat wird später auch auf weitere Fächer und Themen ausgeweitet, damit du an einem Ort weiterlernen kannst.\n\nÜbe auch auf der Website:\nhttps://flashcardsluna.com/de/courses",
-      "customThumbnailUploadAllowed": false,
-      "thumbnailFallbackMode": "first_frame_auto",
+      "customThumbnailUploadAllowed": true,
+      "thumbnailFallbackMode": "custom_when_available",
       "notes": [
-        "YouTube API thumbnails.set returned domain=youtube.thumbnail / reason=forbidden; automation uses first-frame auto-thumbnail fallback until advanced features/custom thumbnails are enabled in Studio."
+        "YouTube API thumbnails.set returned domain=youtube.thumbnail / reason=forbidden; automation uses first-frame auto-thumbnail fallback until advanced features/custom thumbnails are enabled in Studio.",
+        "2026-12-01 owner explicitly confirmed German (DE) channel verification / intermediate+advanced features in YouTube Studio. Custom thumbnails, playlist images, and long-video upload enabled for future plans on owner evidence; historical forbidden receipts retained."
       ],
-      "longVideoUploadAllowed": false
+      "longVideoUploadAllowed": true,
+      "playlistImageUploadAllowed": true,
+      "playlistImageUploadCapabilityProven": false,
+      "playlistImageUploadEvidence": "user_confirmed_studio_capability_2026_12_01"
     },
     {
       "key": "ja",
@@ -1476,14 +1480,20 @@
         "Assigned from unassigned-045 on 2026-06-20.",
         "Official API can set banner, description and watermark; channel name, handle, avatar, contact email and profile links remain manual YouTube Studio fields.",
         "Studio public fields and avatar/banner/description/link API readback OK 2026-06-21; contact email intentionally not transmitted.",
-        "For browser work, use the Google Sheet Current handle as the navigation/account-switch source. Do not use Channel ID / UC... as the browser URL source."
+        "For browser work, use the Google Sheet Current handle as the navigation/account-switch source. Do not use Channel ID / UC... as the browser URL source.",
+        "2026-12-01 owner explicitly confirmed Armenian (HY) channel verification / intermediate+advanced features in YouTube Studio. Custom thumbnails, playlist images, and long-video upload enabled for future plans on owner evidence."
       ],
       "videoProductionReadiness": {
         "status": "ready",
         "reason": "user_confirmed_ai33_generation",
         "checkedAt": "2026-07-26"
       },
-      "longVideoUploadAllowed": false
+      "longVideoUploadAllowed": true,
+      "customThumbnailUploadAllowed": true,
+      "playlistImageUploadAllowed": true,
+      "playlistImageUploadCapabilityProven": false,
+      "playlistImageUploadEvidence": "user_confirmed_studio_capability_2026_12_01",
+      "thumbnailFallbackMode": "custom_when_available"
     },
     {
       "key": "sw",
