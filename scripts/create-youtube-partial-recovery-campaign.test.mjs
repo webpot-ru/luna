@@ -136,7 +136,11 @@ assert.equal(
   result.manifest.inputs.polyglotPerChannel,
   Math.max(0, ...new Set(missingRows.map((row) => row.supportLang)).values().map((support) => missingRows.filter((row) => row.supportLang === support && row.videoType === "polyglot").length)),
 );
-assert.equal(result.manifest.summary.customThumbnailCount, missingRows.filter((row) => row.thumbnail?.mode === "custom").length);
+const expectedCustomCount = missingRows.filter((row) => {
+  const ch = (channels.channels || channels).find((c) => (c.supportLangs || []).includes(row.supportLang));
+  return row.thumbnail?.mode === "custom" || ch?.customThumbnailUploadAllowed === true;
+}).length;
+assert.equal(result.manifest.summary.customThumbnailCount, expectedCustomCount);
 assert.equal(result.manifest.summary.automaticThumbnailCount, expectedAssignmentCount - result.manifest.summary.customThumbnailCount);
 assert.deepEqual(result.manifest.summary.routeCounts, Object.fromEntries(routeKeys.map((route) => [route, missingRows.filter((row) => row.routeKey === route).length])));
 assert.equal(new Set(result.manifest.assignments.map((row) => row.assignmentKey)).size, expectedAssignmentCount);
