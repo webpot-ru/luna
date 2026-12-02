@@ -7,7 +7,9 @@ import { spawnSync } from "node:child_process";
 
 import {
   fileFingerprint,
+  loadApprovedCovers,
   offlineDeckAssignmentCoverageBlockers,
+  resolveCoverReadiness,
   sha256Json,
   verifyCampaignManifest,
 } from "./lib/youtube-publication-campaign.mjs";
@@ -303,6 +305,7 @@ export function buildPartialRecovery({ registry, calendar, channels, policy, rou
   const plannedSlots = new Set();
   const minPublishMillis = now.getTime() + minFutureMinutes * 60_000;
   const assignments = [];
+  let approvedCoversCache = null;
   for (const oldRow of selectedOldRows.sort((a, b) =>
     a.supportLang.localeCompare(b.supportLang)
     || a.videoType.localeCompare(b.videoType)
@@ -329,8 +332,25 @@ export function buildPartialRecovery({ registry, calendar, channels, policy, rou
       && oldRow.thumbnail?.path
       && oldRow.thumbnail?.manifestPath
       && oldRow.thumbnail?.sha256;
-    if (customThumbnailAllowed) {
-      assert(carryForwardCustomThumbnail, `${oldRow.supportLang}: partial recovery requires the exact approved source-campaign custom cover`);
+    let resolvedThumbnail = carryForwardCustomThumbnail
+      ? structuredClone(oldRow.thumbnail)
+      : { mode: "first_frame_auto", ready: true, reason: "custom_thumbnail_disabled_for_channel" };
+    if (customThumbnailAllowed && !carryForwardCustomThumbnail) {
+      if (approvedCoversCache === null) {
+        approvedCoversCache = fs.existsSync("config/youtube-cover-assets.json")
+          ? loadApprovedCovers("config/youtube-cover-assets.json").covers
+          : [];
+      }
+      const upgradedCover = resolveCoverReadiness({
+        candidate: { ...oldRow, contentScope, assignmentKey: "" },
+        channel,
+        covers: approvedCoversCache,
+      });
+      assert(
+        upgradedCover?.mode === "custom" && upgradedCover?.ready === true,
+        `${oldRow.supportLang}: partial recovery requires the exact approved source-campaign custom cover (${upgradedCover?.reason || "missing"})`,
+      );
+      resolvedThumbnail = upgradedCover;
     }
     const row = {
       ...oldRow,
@@ -346,9 +366,7 @@ export function buildPartialRecovery({ registry, calendar, channels, policy, rou
       longVideoUploadAllowed: oldRow.videoType === "polyglot" ? longAllowed : oldRow.longVideoUploadAllowed,
       autoFallbackReason: autoFallbackToShort ? "long_video_upload_not_confirmed" : "",
       productionReadiness,
-      thumbnail: carryForwardCustomThumbnail
-        ? structuredClone(oldRow.thumbnail)
-        : { mode: "first_frame_auto", ready: true, reason: "custom_thumbnail_disabled_for_channel" },
+      thumbnail: resolvedThumbnail,
       youtubeVideoId: undefined,
       youtubeVideoUrl: undefined,
       status: "planned",

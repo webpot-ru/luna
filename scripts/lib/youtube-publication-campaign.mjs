@@ -1105,4 +1105,4 @@ export function isCampaignStatusActive(status) {
   return ACTIVE_CAMPAIGN_STATUSES.has(String(status || "").toLowerCase());
 }
 
-export { fileFingerprint, sha256Json };
+export { fileFingerprint, loadApprovedCovers, resolveCoverReadiness, sha256Json };
