@@ -62,7 +62,13 @@ export function verifyRecoveryRows({ source, selected, manifest, control, playli
       assert.deepEqual(row[key], previous[key], `Recovery identity/scope/route changed: ${row.assignmentKey}/${key}`);
     }
     if (row.contentScope === "short_unverified") assert.equal(row.maxDurationSeconds, previous.maxDurationSeconds);
-    for (const key of ["mode", "path", "sha256", "manifestPath"]) assert.equal(row.thumbnail?.[key], previous.thumbnail?.[key], "Recovery must keep the approved cover contract");
+    const upgradedCover = previous.thumbnail?.mode === "first_frame_auto"
+      && row.thumbnail?.mode === "custom"
+      && row.thumbnail?.ready === true
+      && Boolean(row.thumbnail?.path && row.thumbnail?.sha256 && row.thumbnail?.manifestPath);
+    if (!upgradedCover) {
+      for (const key of ["mode", "path", "sha256", "manifestPath"]) assert.equal(row.thumbnail?.[key], previous.thumbnail?.[key], "Recovery must keep the approved cover contract");
+    }
     assert.deepEqual(row.productionReadiness, previous.productionReadiness, "Recovery must keep the voice/readiness contract");
     assert(!live.some((r) => r.youtubeVideoId && (row.videoType === "polyglot"
       ? polyglotProductSlotKey(r) === polyglotProductSlotKey(row) : assignmentKey(r) === row.assignmentKey)), `Recovery row already exists live: ${row.assignmentKey}`);
