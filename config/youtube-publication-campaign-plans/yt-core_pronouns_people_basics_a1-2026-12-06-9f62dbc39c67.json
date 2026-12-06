@@ -1,0 +1,1502 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T04:40:04.393Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_pronouns_people_basics_a1",
+  "inputs": {
+    "supports": "ID,MS",
+    "supportCount": 2,
+    "ordinarySupportCount": 2,
+    "polyglotSupportCount": 2,
+    "ordinaryPerChannel": 9,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 1,
+    "allowPartialPolyglotTail": true,
+    "assignmentKeys": [
+      "ordinary|core_pronouns_people_basics_a1|ID|AZ",
+      "ordinary|core_pronouns_people_basics_a1|ID|BG",
+      "ordinary|core_pronouns_people_basics_a1|ID|BN",
+      "ordinary|core_pronouns_people_basics_a1|ID|CS",
+      "ordinary|core_pronouns_people_basics_a1|ID|DA",
+      "ordinary|core_pronouns_people_basics_a1|ID|DE",
+      "ordinary|core_pronouns_people_basics_a1|ID|EN",
+      "ordinary|core_pronouns_people_basics_a1|ID|EN-GB",
+      "ordinary|core_pronouns_people_basics_a1|ID|ES",
+      "polyglot|core_pronouns_people_basics_a1|ID|global_europe_core|7a4233775927|short_unverified",
+      "ordinary|core_pronouns_people_basics_a1|MS|AZ",
+      "ordinary|core_pronouns_people_basics_a1|MS|BG",
+      "ordinary|core_pronouns_people_basics_a1|MS|BN",
+      "ordinary|core_pronouns_people_basics_a1|MS|CS",
+      "ordinary|core_pronouns_people_basics_a1|MS|DA",
+      "ordinary|core_pronouns_people_basics_a1|MS|DE",
+      "ordinary|core_pronouns_people_basics_a1|MS|EN",
+      "ordinary|core_pronouns_people_basics_a1|MS|EN-GB",
+      "ordinary|core_pronouns_people_basics_a1|MS|ES",
+      "polyglot|core_pronouns_people_basics_a1|MS|global_europe_core|7a4233775927|short_unverified"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_pronouns_people_basics_a1-2026-12-06-f37b9a336e61",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_pronouns_people_basics_a1-2026-12-06-f37b9a336e61",
+      "manifestHash": "00ac53415cc4666ab5e1e71b0189dd5eb4035f7bcee370ea187b64f5dd909ca2",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-1",
+        "generatedAt": "2026-12-06T04:34:33.813Z",
+        "ageMinutes": 5.509666666666667,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      },
+      {
+        "routeKey": "youtube-2",
+        "generatedAt": "2026-12-06T04:32:49.478Z",
+        "ageMinutes": 7.248583333333333,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "1e7b25b9c42ae952b032358d2e6fec2f198432f91e07501f3c6f0292ef2d018e"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "63bf3c6e56170e4298bc984b3682c3fd2ae6ad36c7707ed6d925bc2606f61917"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "c813f37a618737c8d6d42866ab558c4232c1cce87376f662fbda31873fcdb8aa"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "85eb8f910e8e095d7e5728256a285831077390a580ed50a81bd4a83a468d2f39"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "d1d6589f2f2083572fc7e775df801744e59e706161bdf2c6a98c1cd7cc308eb4"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_pronouns_people_basics_a1.json",
+        "exists": true,
+        "sha256": "63fa0078e811a080260b9899f791a20cf91b06f7e2173e5f143d721dc039886a"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "310e5899380e02a9b4bf0a24a74644004136c072bd53325fb9fbfb525baf942c"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "689f77053ac254ce207817e8285fe614bf2ca9305265f2778573d0e68b7c197a"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "09ced9a64487a0454bcdc89a83bf90537f3f439a7aae4836bf86673dc2fe991a"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 2,
+    "supportCount": 2,
+    "ordinaryCount": 18,
+    "polyglotCount": 2,
+    "assignmentCount": 20,
+    "firstPublishAt": "2026-12-10T13:30:00.000Z",
+    "lastPublishAt": "2026-12-12T09:30:00.000Z",
+    "customThumbnailCount": 0,
+    "automaticThumbnailCount": 20,
+    "existingPlaylistCount": 20,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 10,
+      "youtube-2": 10
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 20,
+    "estimatedPlaylistItemInsertUnits": 1000,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 0,
+    "estimatedGeneralQuotaUnitsMaximum": 1000,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 10,
+        "estimatedGeneralQuotaUnitsMaximum": 500
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 10,
+        "estimatedGeneralQuotaUnitsMaximum": 500
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [
+    "ID: short_unverified <=895s",
+    "MS: short_unverified <=895s"
+  ],
+  "assignments": [
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|AZ",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|AZ|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "AZ",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|AZ",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-10T13:30:00.000Z",
+      "localDate": "2026-12-10",
+      "localTime": "20:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-10T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__AZ__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOt56rMBJS5I8UzNXF1gb-6v",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Azerbaijani A1: Everyday: kata",
+        "description": "Belajar Azerbaijani. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|BG",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|BG|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "BG",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|BG",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-10T16:30:00.000Z",
+      "localDate": "2026-12-10",
+      "localTime": "23:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-10T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__BG__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOtmgT7yaGRCNLTAldOTnqe0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Bulgaria A1: Everyday: kata",
+        "description": "Belajar Bulgaria. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|BN",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|BN|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "BN",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|BN",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-11T01:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "08:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-11T01:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__BN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOtEO08yg456X4yop3Z2kDiE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Bengali A1: Everyday: kata",
+        "description": "Belajar Bengali. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|CS",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|CS|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "CS",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|CS",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-11T04:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "11:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-11T04:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__CS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOv-ZOs-In5nUoqqh6Xn3sBp",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Ceko A1: Everyday: kata",
+        "description": "Belajar Ceko. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|DA",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|DA|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "DA",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|DA",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-11T07:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "14:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-11T07:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__DA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOv15iOV928BZeBRi7_Niabf",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Dansk A1: Everyday: kata",
+        "description": "Belajar Dansk. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|DE",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|DE|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "DE",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|DE",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-11T10:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "17:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-11T10:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__DE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOsucQLoubDmi-M2paqpl8YM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Jerman A1: Everyday: kata",
+        "description": "Belajar Jerman. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|EN",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|EN|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "EN",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|EN",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-11T13:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "20:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-11T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__EN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOstm0v8CNHFdIQmz0GGiR6F",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Inggris A1: Everyday: kata",
+        "description": "Belajar Inggris. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|EN-GB",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|EN-GB|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "EN-GB",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|EN-GB",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-11T16:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "23:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-11T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__EN-GB__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOvItfLzVNRkYQH2ClGgG7Lh",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Inggris (Inggris Raya) A1: Everyday: kata",
+        "description": "Belajar Inggris (Inggris Raya). Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|ES",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|ES|id",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "ES",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|ID|ES",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-12T01:30:00.000Z",
+      "localDate": "2026-12-12",
+      "localTime": "08:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-12T01:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__ES__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLf6QJ7eQtIOuwBHpDJJgUiYRgyFeDFx9d",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Spanyol A1: Everyday: kata",
+        "description": "Belajar Spanyol. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "polyglot|core_pronouns_people_basics_a1|ID|global_europe_core|7a4233775927|short_unverified",
+      "calendarAssignmentKey": "polyglot-slot|core_pronouns_people_basics_a1|ID|global_europe_core|short_unverified|id",
+      "videoType": "polyglot",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "ID",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "sourceAssignmentKey": "polyglot|core_pronouns_people_basics_a1|ID|global_europe_core|7a4233775927|short_unverified",
+      "requestedContentScope": "short_unverified",
+      "contentScope": "short_unverified",
+      "cardLimit": 0,
+      "maxDurationSeconds": 895,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "polyglot:core_pronouns_people_basics_a1:ID:global_europe_core:7a4233775927:short_unverified",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-12T04:30:00.000Z",
+      "localDate": "2026-12-12",
+      "localTime": "11:30",
+      "timeZone": "Asia/Jakarta",
+      "slotKey": "id|2026-12-12T04:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__ID__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLO9JVnQTFQaQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Inggris, Spanyol, Prancis, Jerman",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Inggris, Spanyol, Prancis, Jerman. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|AZ",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|AZ|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "AZ",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|AZ",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-11T00:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "08:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-11T00:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__AZ__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMEqkz9M_MAJcoaSuasOU8lp0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Azerbaijan A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Azerbaijan: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|BG",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|BG|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "BG",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|BG",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-11T03:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "11:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-11T03:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__BG__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMEoPqR01lEyXcATL_UfqDUS8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Bulgaria A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Bulgaria: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|BN",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|BN|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "BN",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|BN",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-11T06:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "14:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-11T06:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__BN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMErWPmIiwDL9ZhpwWzLhG9z8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Benggali A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Benggali: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|CS",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|CS|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "CS",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|CS",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-11T09:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "17:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-11T09:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__CS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMErVRgwTq1Gs4EJy_GAUo0-m",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Czech A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Czech: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|DA",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|DA|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "DA",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|DA",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-11T12:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "20:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-11T12:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__DA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMEo_X_A3CGezM-KcdAiIHAPQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Denmark A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Denmark: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|DE",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|DE|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "DE",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|DE",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-11T15:30:00.000Z",
+      "localDate": "2026-12-11",
+      "localTime": "23:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-11T15:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__DE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMEpIpLpJSEVr_jFmj-SxTLnM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Jerman A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Jerman: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|EN",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|EN|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "EN",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|EN",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-12T00:30:00.000Z",
+      "localDate": "2026-12-12",
+      "localTime": "08:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-12T00:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__EN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMErMUL1GEHtW-2kxJk5b_Trb",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Inggeris A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Inggeris: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|EN-GB",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|EN-GB|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "EN-GB",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|EN-GB",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-12T03:30:00.000Z",
+      "localDate": "2026-12-12",
+      "localTime": "11:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-12T03:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__EN-GB__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMErB5jUw_EFLhoMbuMjfkEuf",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Inggeris (United Kingdom) A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Inggeris (United Kingdom): kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|ES",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|ES|ms",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "ES",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|MS|ES",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-12T06:30:00.000Z",
+      "localDate": "2026-12-12",
+      "localTime": "14:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-12T06:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "MS__ES__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL8q4vfdwFMEqQJaAmw4x93KksnDZvziSs",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Sepanyol A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Sepanyol: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "polyglot|core_pronouns_people_basics_a1|MS|global_europe_core|7a4233775927|short_unverified",
+      "calendarAssignmentKey": "polyglot-slot|core_pronouns_people_basics_a1|MS|global_europe_core|short_unverified|ms",
+      "videoType": "polyglot",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "MS",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "sourceAssignmentKey": "polyglot|core_pronouns_people_basics_a1|MS|global_europe_core|7a4233775927|short_unverified",
+      "requestedContentScope": "short_unverified",
+      "contentScope": "short_unverified",
+      "cardLimit": 0,
+      "maxDurationSeconds": 895,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "polyglot:core_pronouns_people_basics_a1:MS:global_europe_core:7a4233775927:short_unverified",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-12T09:30:00.000Z",
+      "localDate": "2026-12-12",
+      "localTime": "17:30",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "slotKey": "ms|2026-12-12T09:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__MS__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLE4GE7Ad3XOY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Inggeris, Sepanyol, Perancis, Jerman",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Inggeris, Sepanyol, Perancis, Jerman. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-03T08:34:36.823Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 3
+    }
+  ],
+  "campaignId": "yt-core_pronouns_people_basics_a1-2026-12-06-9f62dbc39c67",
+  "manifestHash": "bcd9e5764b327267157a3c1cf79c91e5d7f2808cc8895fb16dfe6be7e8dacc34"
+}
