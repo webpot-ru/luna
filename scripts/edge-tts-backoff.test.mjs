@@ -53,4 +53,24 @@ Path(sys.argv[sys.argv.index("--write-media")+1]).write_bytes(b"ID3"+bytes(160))
   assert.equal(delays.length, pauses);
   assert(delays.every(delay => delay >= 30000 && delay < 35000));
 }
+{
+  const folder = fs.mkdtempSync("scratch/edge-leading-dash-test-");
+  fs.mkdirSync(path.join(folder, "scripts"));
+  fs.writeFileSync(path.join(folder, "scripts/edge-tts-compatible.py"), `
+import argparse
+from pathlib import Path
+p = argparse.ArgumentParser()
+p.add_argument("--voice", "-v", required=True)
+p.add_argument("--text", "-t", required=True)
+p.add_argument("--write-media", required=True)
+args = p.parse_args()
+assert args.text == "-nya", f"unexpected text: {args.text!r}"
+Path(args.write_media).write_bytes(b"ID3" + bytes(160))
+`);
+  const result = spawnSync(process.execPath, ["--input-type=module", "--eval", `
+    const { getTtsAudio } = await import(${JSON.stringify(generator)});
+    await getTtsAudio({ text: "-nya", voiceId: "edge_id-ID-GadisNeural", langCode: "ID", cacheDir: "." });
+  `], { cwd: folder, env: { ...process.env, EDGE_TTS_PYTHON: "python3", EDGE_TTS_RETRIES: "1" }, encoding: "utf8" });
+  assert.equal(result.status, 0, result.stderr);
+}
 console.log("Edge TTS bounded backoff tests passed");

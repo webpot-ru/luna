@@ -478,7 +478,7 @@ export async function getTtsAudio({ text, voiceId, langCode, cacheDir, cacheOnly
         execFileSync(venvPath, [
           path.resolve("scripts/edge-tts-compatible.py"),
           "--voice", candidateCleanVoiceId,
-          "--text", cleanedText,
+          `--text=${cleanedText}`,
           "--write-media", temporaryPath
         ], {
           stdio: "pipe",

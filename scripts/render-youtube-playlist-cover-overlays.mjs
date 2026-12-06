@@ -94,6 +94,7 @@ function footerFor(support, videoType) {
     KA: "4 ენა • ერთი გაკვეთილი", SW: "lugha 4 • somo moja", ZH: "4 种语言 • 一节课",
     AZ: "4 dil • bir dərs", KK: "4 тіл • бір сабақ", FR: "4 langues • une leçon",
     DE: "4 Sprachen • eine Lektion", HY: "4 լեզու • մեկ դաս",
+    NL: "4 talen • één les", CS: "4 jazyky • jedna lekce",
   };
   const ordinary = {
     EN: "everyday vocabulary", RU: "повседневные слова", JA: "日常語彙", TR: "günlük kelimeler",
@@ -102,6 +103,7 @@ function footerFor(support, videoType) {
     UZ: "kundalik so‘zlar", KA: "ყოველდღიური ლექსიკა", SW: "msamiati wa kila siku",
     AZ: "gündəlik sözlər", KK: "күнделікті сөздер", FR: "vocabulaire quotidien",
     DE: "Alltagswortschatz", HY: "առօրյա բառապաշար",
+    NL: "dagelijkse woordenschat", CS: "každodenní slovní zásoba",
   };
   return (videoType === "polyglot" ? poly : ordinary)[support] || (videoType === "polyglot" ? poly.EN : ordinary.EN);
 }
