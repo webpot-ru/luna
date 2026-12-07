@@ -11,12 +11,14 @@ const maxArchiveBytes = maxMbArg ? Math.floor(Number(maxMbArg.slice("--max-archi
 if (maxMbArg) assert.ok(Number.isFinite(maxArchiveBytes) && maxArchiveBytes > 0, "Invalid --max-archive-mb value");
 if (apply) assert.ok(process.argv.includes("--confirm=ARCHIVE_INACTIVE_YOUTUBE_CALENDAR_ROWS"), "Explicit archive confirmation required");
 const plan = planYoutubeCalendarHistoryArchive(calendarPath, { maxArchiveBytes });
-const indexText = serializeYoutubeDurableJson(calendarPath, plan.nextCalendar);
+const indexText = `${JSON.stringify(plan.nextCalendar)}\n`;
 for (const text of [indexText, plan.historyText]) assert.ok(Buffer.byteLength(text) <= 95 * 1024 * 1024, "Archive/index exceeds safe blob budget");
 if (apply) {
   fs.mkdirSync(path.dirname(plan.historyPath), { recursive: true });
   if (fs.existsSync(plan.historyPath)) assert.equal(fs.readFileSync(plan.historyPath, "utf8"), plan.historyText);
   else fs.writeFileSync(plan.historyPath, plan.historyText, { flag: "wx" });
+  const hydrated = { ...plan.calendar, calendarArchives: plan.nextCalendar.calendarArchives };
+  assert.equal(serializeYoutubeDurableJson(calendarPath, hydrated), indexText);
   const temporary = `${calendarPath}.archive-${process.pid}`;
   fs.writeFileSync(temporary, indexText);
   fs.renameSync(temporary, calendarPath);

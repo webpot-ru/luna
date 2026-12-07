@@ -3,6 +3,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 
 const LEDGER = "youtube-publication-campaigns.json";
+const CALENDAR = "youtube-publish-calendar.json";
 const HISTORY = "youtube-publication-campaign-history";
 const CALENDAR_HISTORY = "youtube-publish-calendar-history";
 const SUPERSEDED_STATES = new Map([
@@ -190,19 +191,30 @@ export function planYoutubeCalendarHistoryArchive(filePath, { maxArchiveBytes = 
   return { calendar, nextCalendar, historyText, reference, historyPath: path.join(path.dirname(filePath), reference.path) };
 }
 
+function indexedCalendar(value, archivedRows) {
+  const archivedHashes = new Set(archivedRows.map(rowHash));
+  return {
+    ...value,
+    reservations: (value.reservations || []).filter((row) => !archivedHashes.has(rowHash(row))),
+  };
+}
+
 // History stays immutable and content-addressed. Changed historical campaigns
 // become explicit inline overrides; old receipts remain in the history blob.
 export function serializeYoutubeDurableJson(filePath, value, maxBytes = 95 * 1024 * 1024) {
   const basename = path.basename(filePath);
   const isLedger = basename === LEDGER;
+  const isCalendar = basename === CALENDAR;
   const compact = isLedger
-    || basename === "youtube-publish-calendar.json"
+    || isCalendar
     || basename === "youtube-published-videos.json"
     || path.basename(path.dirname(filePath)) === HISTORY
     || path.basename(path.dirname(filePath)) === CALENDAR_HISTORY;
   const stored = isLedger && value.campaignArchives?.length
     ? indexedRegistry(value, loadArchives(filePath, value.campaignArchives))
-    : value;
+    : isCalendar && value.calendarArchives?.length
+      ? indexedCalendar(value, loadCalendarArchives(filePath, value.calendarArchives))
+      : value;
   const text = `${JSON.stringify(stored, null, compact ? undefined : 2)}\n`;
   const bytes = Buffer.byteLength(text, "utf8");
   if (bytes > maxBytes) {
