@@ -75,17 +75,40 @@ function indexedRegistry(value, archived) {
   };
 }
 
-export function planYoutubeCampaignHistoryArchive(filePath, { includeSuperseded = false } = {}) {
+export function planYoutubeCampaignHistoryArchive(
+  filePath,
+  { includeSuperseded = false, includeZeroClaimedReconciled = false, maxArchiveBytes = 0 } = {},
+) {
   const registry = readYoutubeDurableJson(filePath);
   const archived = loadArchives(filePath, registry.campaignArchives || []);
-  const candidates = registry.campaigns.filter((row) => {
+  const eligible = registry.campaigns.filter((row) => {
     if (archived.has(row.campaignId)) return false;
     if (row.status === "finalized") return true;
     const assignmentStatus = SUPERSEDED_STATES.get(row.status);
-    return includeSuperseded && assignmentStatus && row.assignments?.length > 0
-      && row.assignments.every((assignment) => assignment.status === assignmentStatus);
+    if (includeSuperseded && assignmentStatus && row.assignments?.length > 0
+      && row.assignments.every((assignment) => assignment.status === assignmentStatus)) {
+      return true;
+    }
+    if (includeZeroClaimedReconciled && row.status === "reconciliation_required"
+      && row.assignments?.length > 0
+      && row.assignments.every((assignment) => assignment.status !== "claimed")) {
+      return true;
+    }
+    return false;
   });
-  if (!candidates.length) throw new Error("No additional finalized or eligible superseded campaigns to archive");
+  if (!eligible.length) throw new Error("No additional finalized or eligible superseded campaigns to archive");
+  let candidates = eligible;
+  if (maxArchiveBytes > 0) {
+    const selected = [];
+    let approxBytes = 40;
+    for (const row of eligible) {
+      const rowBytes = Buffer.byteLength(JSON.stringify(row), "utf8") + 1;
+      if (selected.length > 0 && approxBytes + rowBytes > maxArchiveBytes) break;
+      selected.push(row);
+      approxBytes += rowBytes;
+    }
+    candidates = selected;
+  }
   const history = { schemaVersion: 1, campaigns: candidates };
   const historyText = `${JSON.stringify(history)}\n`;
   const sha256 = hash(historyText);

@@ -20,6 +20,13 @@ write(registryPath, { ...legacy, campaigns: [...legacy.campaigns, superseded, in
 const terminalPlan = planYoutubeCampaignHistoryArchive(registryPath, { includeSuperseded: true });
 assert.deepEqual(JSON.parse(terminalPlan.historyText).campaigns, [done, superseded]);
 assert.deepEqual(terminalPlan.index.campaigns, [active, partial, inconsistent]);
+const partialWithClaimed = { campaignId: "partial-claimed", status: "reconciliation_required", assignments: [{ status: "claimed" }] };
+write(registryPath, { ...legacy, campaigns: [...legacy.campaigns, superseded, inconsistent, partialWithClaimed] });
+const zeroClaimedPlan = planYoutubeCampaignHistoryArchive(registryPath, { includeSuperseded: true, includeZeroClaimedReconciled: true });
+assert.deepEqual(JSON.parse(zeroClaimedPlan.historyText).campaigns, [done, partial, superseded]);
+assert.deepEqual(zeroClaimedPlan.index.campaigns, [active, inconsistent, partialWithClaimed]);
+const boundedPlan = planYoutubeCampaignHistoryArchive(registryPath, { includeSuperseded: true, includeZeroClaimedReconciled: true, maxArchiveBytes: 120 });
+assert.equal(JSON.parse(boundedPlan.historyText).campaigns.length, 1);
 write(registryPath, legacy);
 const plan = planYoutubeCampaignHistoryArchive(registryPath);
 assert.equal(plan.reference.campaignCount, 1);
