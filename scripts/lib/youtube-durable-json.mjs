@@ -4,6 +4,7 @@ import crypto from "node:crypto";
 
 const LEDGER = "youtube-publication-campaigns.json";
 const HISTORY = "youtube-publication-campaign-history";
+const CALENDAR_HISTORY = "youtube-publish-calendar-history";
 const SUPERSEDED_STATES = new Map([
   ["superseded_zero_upload_recovery", "superseded_zero_upload_recovery"],
   ["superseded_zero_upload_expansion", "superseded_zero_upload_expansion"],
@@ -50,8 +51,38 @@ function loadArchives(filePath, references = []) {
   return campaignMap(rows, "campaign archives");
 }
 
+function loadCalendarArchives(filePath, references = []) {
+  if (!Array.isArray(references)) throw new Error("Invalid calendar archive references");
+  const rows = [];
+  const seenPaths = new Set();
+  for (const ref of references) {
+    if (!ref || !new RegExp(`^${CALENDAR_HISTORY}/[a-f0-9]{64}\\.json$`).test(ref.path || "") || seenPaths.has(ref.path)) {
+      throw new Error("Invalid or duplicate calendar archive path");
+    }
+    seenPaths.add(ref.path);
+    const adjacent = path.resolve(path.dirname(filePath), ref.path);
+    const relativePreview = path.relative(path.resolve("scratch"), path.resolve(filePath));
+    const isScratchPreview = relativePreview && !relativePreview.startsWith("..") && !path.isAbsolute(relativePreview);
+    const source = fs.existsSync(adjacent) || !isScratchPreview ? adjacent : path.resolve("config", ref.path);
+    const bytes = fs.readFileSync(source);
+    if (hash(bytes) !== ref.sha256 || path.basename(ref.path, ".json") !== ref.sha256) {
+      throw new Error(`Calendar archive checksum mismatch: ${ref.path}`);
+    }
+    const archive = JSON.parse(bytes);
+    if (archive.schemaVersion !== 1 || !Array.isArray(archive.reservations) || archive.reservations.length !== ref.reservationCount) {
+      throw new Error(`Invalid calendar archive shape: ${ref.path}`);
+    }
+    rows.push(...archive.reservations);
+  }
+  return rows;
+}
+
 export function readYoutubeDurableJson(filePath) {
   const value = JSON.parse(fs.readFileSync(filePath, "utf8"));
+  if (value.calendarArchives?.length) {
+    const archivedRows = loadCalendarArchives(filePath, value.calendarArchives);
+    return { ...value, reservations: [...archivedRows, ...(value.reservations || [])] };
+  }
   if (!value.campaignArchives?.length) return value;
   const rows = loadArchives(filePath, value.campaignArchives);
   // An explicit inline row is a newer version, not an additional publication.
@@ -118,6 +149,47 @@ export function planYoutubeCampaignHistoryArchive(
   return { registry, index, historyText, reference, historyPath: path.join(path.dirname(filePath), reference.path) };
 }
 
+export function planYoutubeCalendarHistoryArchive(filePath, { maxArchiveBytes = 0 } = {}) {
+  const calendar = JSON.parse(fs.readFileSync(filePath, "utf8"));
+  const reservations = Array.isArray(calendar.reservations) ? calendar.reservations : [];
+  const isInactive = (row) => {
+    const status = String(row?.status || "");
+    return status.startsWith("superseded_") || status === "cancelled_no_upload";
+  };
+  const eligible = [];
+  const keep = [];
+  for (const row of reservations) {
+    if (isInactive(row)) eligible.push(row);
+    else keep.push(row);
+  }
+  if (!eligible.length) throw new Error("No inactive calendar reservations to archive");
+  let selected = eligible;
+  let deferred = [];
+  if (maxArchiveBytes > 0) {
+    selected = [];
+    let approxBytes = 48;
+    for (let i = 0; i < eligible.length; i += 1) {
+      const rowBytes = Buffer.byteLength(JSON.stringify(eligible[i]), "utf8") + 1;
+      if (selected.length > 0 && approxBytes + rowBytes > maxArchiveBytes) {
+        deferred = eligible.slice(i);
+        break;
+      }
+      selected.push(eligible[i]);
+      approxBytes += rowBytes;
+    }
+  }
+  const history = { schemaVersion: 1, reservations: selected };
+  const historyText = `${JSON.stringify(history)}\n`;
+  const sha256 = hash(historyText);
+  const reference = { path: `${CALENDAR_HISTORY}/${sha256}.json`, sha256, reservationCount: selected.length };
+  const nextCalendar = {
+    ...calendar,
+    calendarArchives: [...(calendar.calendarArchives || []), reference],
+    reservations: [...keep, ...deferred],
+  };
+  return { calendar, nextCalendar, historyText, reference, historyPath: path.join(path.dirname(filePath), reference.path) };
+}
+
 // History stays immutable and content-addressed. Changed historical campaigns
 // become explicit inline overrides; old receipts remain in the history blob.
 export function serializeYoutubeDurableJson(filePath, value, maxBytes = 95 * 1024 * 1024) {
@@ -125,7 +197,9 @@ export function serializeYoutubeDurableJson(filePath, value, maxBytes = 95 * 102
   const isLedger = basename === LEDGER;
   const compact = isLedger
     || basename === "youtube-publish-calendar.json"
-    || path.basename(path.dirname(filePath)) === HISTORY;
+    || basename === "youtube-published-videos.json"
+    || path.basename(path.dirname(filePath)) === HISTORY
+    || path.basename(path.dirname(filePath)) === CALENDAR_HISTORY;
   const stored = isLedger && value.campaignArchives?.length
     ? indexedRegistry(value, loadArchives(filePath, value.campaignArchives))
     : value;

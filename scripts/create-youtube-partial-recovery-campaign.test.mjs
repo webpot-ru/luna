@@ -8,7 +8,7 @@ import { fileFingerprint } from "./lib/youtube-publication-campaign.mjs";
 import { calendarAssignmentKey } from "./lib/youtube-publication-control.mjs";
 
 const durableRegistry = readYoutubeDurableJson("config/youtube-publication-campaigns.json");
-const durableCalendar = JSON.parse(fs.readFileSync("config/youtube-publish-calendar.json", "utf8"));
+const durableCalendar = readYoutubeDurableJson("config/youtube-publish-calendar.json");
 const channels = JSON.parse(fs.readFileSync("config/youtube-channels.json", "utf8"));
 const historicalRecoveryChannels = structuredClone(channels);
 historicalRecoveryChannels.channels = historicalRecoveryChannels.channels.map((channel) => (
