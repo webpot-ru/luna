@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { serializeYoutubeDurableJson } from "./youtube-durable-json.mjs";
 
 export const DEFAULT_PUBLICATION_REGISTRY_PATH = "config/youtube-published-videos.json";
 
@@ -19,7 +20,7 @@ export function loadPublicationRegistry(filePath = DEFAULT_PUBLICATION_REGISTRY_
 }
 
 export function savePublicationRegistry(registry, filePath = DEFAULT_PUBLICATION_REGISTRY_PATH) {
-  fs.writeFileSync(filePath, `${JSON.stringify(registry, null, 2)}\n`, "utf8");
+  fs.writeFileSync(filePath, serializeYoutubeDurableJson(filePath, registry), "utf8");
 }
 
 export function publicationMatches(row, { setId, supportLang, targetLang }) {
