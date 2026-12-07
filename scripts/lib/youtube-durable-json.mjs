@@ -51,8 +51,38 @@ function loadArchives(filePath, references = []) {
   return campaignMap(rows, "campaign archives");
 }
 
+function loadCalendarArchives(filePath, references = []) {
+  if (!Array.isArray(references)) throw new Error("Invalid calendar archive references");
+  const rows = [];
+  const seenPaths = new Set();
+  for (const ref of references) {
+    if (!ref || !new RegExp(`^${CALENDAR_HISTORY}/[a-f0-9]{64}\\.json$`).test(ref.path || "") || seenPaths.has(ref.path)) {
+      throw new Error("Invalid or duplicate calendar archive path");
+    }
+    seenPaths.add(ref.path);
+    const adjacent = path.resolve(path.dirname(filePath), ref.path);
+    const relativePreview = path.relative(path.resolve("scratch"), path.resolve(filePath));
+    const isScratchPreview = relativePreview && !relativePreview.startsWith("..") && !path.isAbsolute(relativePreview);
+    const source = fs.existsSync(adjacent) || !isScratchPreview ? adjacent : path.resolve("config", ref.path);
+    const bytes = fs.readFileSync(source);
+    if (hash(bytes) !== ref.sha256 || path.basename(ref.path, ".json") !== ref.sha256) {
+      throw new Error(`Calendar archive checksum mismatch: ${ref.path}`);
+    }
+    const archive = JSON.parse(bytes);
+    if (archive.schemaVersion !== 1 || !Array.isArray(archive.reservations) || archive.reservations.length !== ref.reservationCount) {
+      throw new Error(`Invalid calendar archive shape: ${ref.path}`);
+    }
+    rows.push(...archive.reservations);
+  }
+  return rows;
+}
+
 export function readYoutubeDurableJson(filePath) {
   const value = JSON.parse(fs.readFileSync(filePath, "utf8"));
+  if (value.calendarArchives?.length) {
+    const archivedRows = loadCalendarArchives(filePath, value.calendarArchives);
+    return { ...value, reservations: [...archivedRows, ...(value.reservations || [])] };
+  }
   if (!value.campaignArchives?.length) return value;
   const rows = loadArchives(filePath, value.campaignArchives);
   // An explicit inline row is a newer version, not an additional publication.
