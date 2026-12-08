@@ -18,4 +18,5 @@ const unsafe = structuredClone(pages); unsafe[0].artifacts[0].name = "youtube-vi
 assert.throws(() => selectReceiptArtifacts(unsafe, { artifactCount: 102 }), /Unsafe/);
 const drift = structuredClone(pages); drift[1].total_count = 109;
 assert.throws(() => selectReceiptArtifacts(drift, { artifactCount: 102 }), /drift/);
+assert.equal(selectReceiptArtifacts(pages, null).length, 102);
 console.log("complete receipt artifact pagination tests passed");

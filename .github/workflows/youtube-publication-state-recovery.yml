@@ -62,15 +62,27 @@ jobs:
           name: youtube-publication-campaign-final-${{ inputs.source_run_id }}
           path: .source-final
       - name: Validate preserved report before receipt merge
+        shell: bash
         run: |
-          node -e 'const r=require("./.source-final/youtube-publication-campaign-finalize.json"); if(r.campaignId!==process.env.CAMPAIGN_ID||r.manifestHash!==process.env.MANIFEST_HASH||!r.observedCount||["duplicateAssignments","duplicateVideoIds","unexpectedPublications","receiptErrors"].some(k=>!Array.isArray(r[k])||r[k].length))throw Error("source receipt evidence unsafe");'
+          set -euo pipefail
+          if [ -f .source-final/youtube-publication-campaign-finalize.json ]; then
+            echo "HAS_FINAL_REPORT=true" >> "$GITHUB_ENV"
+            node -e 'const r=require("./.source-final/youtube-publication-campaign-finalize.json"); if(r.campaignId!==process.env.CAMPAIGN_ID||r.manifestHash!==process.env.MANIFEST_HASH||!r.observedCount||["duplicateAssignments","duplicateVideoIds","unexpectedPublications","receiptErrors"].some(k=>!Array.isArray(r[k])||r[k].length))throw Error("source receipt evidence unsafe");'
+          else
+            echo "HAS_FINAL_REPORT=false" >> "$GITHUB_ENV"
+            echo "Source finalize crashed before writing report; recovering directly from complete worker receipt artifacts."
+          fi
       - name: Enumerate every source artifact page and download exact receipt IDs
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p outputs
           gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN_ID/artifacts?per_page=100" > outputs/youtube-state-recovery-artifact-pages.json
-          node scripts/select-youtube-receipt-artifacts.mjs outputs/youtube-state-recovery-artifact-pages.json .source-final/youtube-publication-campaign-finalize.json outputs/youtube-state-recovery-receipts.tsv
+          if [ "$HAS_FINAL_REPORT" = "true" ]; then
+            node scripts/select-youtube-receipt-artifacts.mjs outputs/youtube-state-recovery-artifact-pages.json .source-final/youtube-publication-campaign-finalize.json outputs/youtube-state-recovery-receipts.tsv
+          else
+            node scripts/select-youtube-receipt-artifacts.mjs outputs/youtube-state-recovery-artifact-pages.json --no-final-report outputs/youtube-state-recovery-receipts.tsv
+          fi
           while IFS=$'\t' read -r artifact_id artifact_name; do
             gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact_id/zip" > /tmp/current-receipt.zip
             destination=".campaign-artifacts/$artifact_name"
@@ -85,10 +97,19 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          ORDINARY_RESULT=$(node -p 'require("./.source-final/youtube-publication-campaign-finalize.json").workerResults.ordinary')
-          POLYGLOT_RESULT=$(node -p 'require("./.source-final/youtube-publication-campaign-finalize.json").workerResults.polyglot')
+          if [ "$HAS_FINAL_REPORT" = "true" ]; then
+            ORDINARY_RESULT=$(node -p 'require("./.source-final/youtube-publication-campaign-finalize.json").workerResults.ordinary')
+            POLYGLOT_RESULT=$(node -p 'require("./.source-final/youtube-publication-campaign-finalize.json").workerResults.polyglot')
+          else
+            ORDINARY_RESULT=success
+            POLYGLOT_RESULT=success
+          fi
           node scripts/finalize-youtube-publication-campaign.mjs --campaign-id="$CAMPAIGN_ID" --artifacts-root=.campaign-artifacts --ordinary-result="$ORDINARY_RESULT" --polyglot-result="$POLYGLOT_RESULT" > /tmp/recovery-log.json
-          node -e 'const a=require("./.source-final/youtube-publication-campaign-finalize.json"),b=require("./outputs/youtube-publication-campaign-finalize.json");for(const k of ["campaignId","manifestHash","expectedCount","completedCount","observedCount","missingCount","artifactCount"])if(a[k]!==b[k])throw Error("receipt drift: "+k);for(const k of ["duplicateAssignments","duplicateVideoIds","unexpectedPublications","receiptErrors"])if(b[k].length)throw Error("unsafe receipts: "+k);'
+          if [ "$HAS_FINAL_REPORT" = "true" ]; then
+            node -e 'const a=require("./.source-final/youtube-publication-campaign-finalize.json"),b=require("./outputs/youtube-publication-campaign-finalize.json");for(const k of ["campaignId","manifestHash","expectedCount","completedCount","observedCount","missingCount","artifactCount"])if(a[k]!==b[k])throw Error("receipt drift: "+k);for(const k of ["duplicateAssignments","duplicateVideoIds","unexpectedPublications","receiptErrors"])if(b[k].length)throw Error("unsafe receipts: "+k);'
+          else
+            node -e 'const b=require("./outputs/youtube-publication-campaign-finalize.json");if(b.campaignId!==process.env.CAMPAIGN_ID||b.manifestHash!==process.env.MANIFEST_HASH||!b.observedCount||b.missingCount!==0)throw Error("incomplete worker receipt recovery: observed="+b.observedCount+", missing="+b.missingCount);for(const k of ["duplicateAssignments","duplicateVideoIds","unexpectedPublications","receiptErrors"])if(b[k].length)throw Error("unsafe receipts: "+k);'
+          fi
       - name: Persist only recovered durable state to review branch
         shell: bash
         run: |
