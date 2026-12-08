@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import {
   planYoutubeCalendarHistoryArchive,
@@ -50,6 +51,15 @@ const dehydratedCal = JSON.parse(dehydratedText);
 assert.deepEqual(dehydratedCal.reservations, [activeRow, newActiveRow]);
 fs.writeFileSync(tmpCal, dehydratedText);
 assert.equal(readYoutubeDurableJson(tmpCal).reservations.length, 4);
+const canonicalCal = readYoutubeDurableJson("config/youtube-publish-calendar.json");
+const detachedCalDir = fs.mkdtempSync(path.join(os.tmpdir(), "calendar-artifact-fallback-"));
+const detachedCal = path.join(detachedCalDir, "youtube-publish-calendar.json");
+fs.writeFileSync(detachedCal, JSON.stringify({
+  schemaVersion: 1,
+  calendarArchives: canonicalCal.calendarArchives,
+  reservations: [activeRow],
+}));
+assert.equal(readYoutubeDurableJson(detachedCal).reservations.length, canonicalCal.calendarArchives.reduce((s, r) => s + r.reservationCount, 0) + 1);
 
 const pubRoot = fs.mkdtempSync("scratch/published-archive-test-");
 const tmpPub = path.join(pubRoot, "youtube-published-videos.json");
