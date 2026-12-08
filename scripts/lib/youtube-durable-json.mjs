@@ -70,9 +70,7 @@ function loadCalendarArchives(filePath, references = []) {
     }
     seenPaths.add(ref.path);
     const adjacent = path.resolve(path.dirname(filePath), ref.path);
-    const relativePreview = path.relative(path.resolve("scratch"), path.resolve(filePath));
-    const isScratchPreview = relativePreview && !relativePreview.startsWith("..") && !path.isAbsolute(relativePreview);
-    const source = fs.existsSync(adjacent) || !isScratchPreview ? adjacent : path.resolve("config", ref.path);
+    const source = fs.existsSync(adjacent) ? adjacent : path.resolve("config", ref.path);
     const bytes = fs.readFileSync(source);
     if (hash(bytes) !== ref.sha256 || path.basename(ref.path, ".json") !== ref.sha256) {
       throw new Error(`Calendar archive checksum mismatch: ${ref.path}`);
