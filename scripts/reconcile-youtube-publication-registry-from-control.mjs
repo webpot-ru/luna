@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import crypto from "node:crypto";
+import { readYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 
 import {
   assignmentKey as controlAssignmentKey,
@@ -33,7 +34,7 @@ function parseArgs(argv) {
 
 function readJson(file) {
   if (!fs.existsSync(file)) throw new Error(`Required file not found: ${file}`);
-  return JSON.parse(fs.readFileSync(file, "utf8"));
+  return readYoutubeDurableJson(file);
 }
 
 function isActive(row) {

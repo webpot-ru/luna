@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { readYoutubeDurableJson, serializeYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 import {
   DEFAULT_CHANNEL_CONFIG_PATH,
   findChannelForSupport,
@@ -78,12 +79,12 @@ function fail(message) {
 
 function readJson(filePath, fallback = null) {
   if (!fs.existsSync(filePath)) return fallback;
-  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  return readYoutubeDurableJson(filePath);
 }
 
 function writeJson(filePath, data) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  fs.writeFileSync(filePath, `${JSON.stringify(data, null, 2)}\n`, "utf8");
+  fs.writeFileSync(filePath, serializeYoutubeDurableJson(filePath, data), "utf8");
 }
 
 function appendLedger(ledgerPath, row) {
