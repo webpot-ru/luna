@@ -4,8 +4,10 @@ import crypto from "node:crypto";
 
 const LEDGER = "youtube-publication-campaigns.json";
 const CALENDAR = "youtube-publish-calendar.json";
+const PUBLISHED = "youtube-published-videos.json";
 const HISTORY = "youtube-publication-campaign-history";
 const CALENDAR_HISTORY = "youtube-publish-calendar-history";
+const PUBLISHED_HISTORY = "youtube-published-videos-history";
 const SUPERSEDED_STATES = new Map([
   ["superseded_zero_upload_recovery", "superseded_zero_upload_recovery"],
   ["superseded_zero_upload_expansion", "superseded_zero_upload_expansion"],
@@ -14,6 +16,12 @@ const SUPERSEDED_STATES = new Map([
 ]);
 const hash = (text) => crypto.createHash("sha256").update(text).digest("hex");
 const rowHash = (row) => hash(JSON.stringify(row));
+const publicationRowKey = (row) => [
+  row?.setId || "",
+  String(row?.supportLang || "").trim().replace(/_/g, "-").toUpperCase(),
+  String(row?.targetLang || "").trim().replace(/_/g, "-").toUpperCase(),
+  row?.youtubeVideoId || "",
+].join("|");
 
 function campaignMap(rows, label) {
   const result = new Map();
@@ -78,8 +86,41 @@ function loadCalendarArchives(filePath, references = []) {
   return rows;
 }
 
+function loadPublicationArchives(filePath, references = []) {
+  if (!Array.isArray(references)) throw new Error("Invalid publication archive references");
+  const rows = new Map();
+  const seenPaths = new Set();
+  for (const ref of references) {
+    if (!ref || !new RegExp(`^${PUBLISHED_HISTORY}/[a-f0-9]{64}\\.json$`).test(ref.path || "") || seenPaths.has(ref.path)) {
+      throw new Error("Invalid or duplicate publication archive path");
+    }
+    seenPaths.add(ref.path);
+    const adjacent = path.resolve(path.dirname(filePath), ref.path);
+    const source = fs.existsSync(adjacent) ? adjacent : path.resolve("config", ref.path);
+    const bytes = fs.readFileSync(source);
+    if (hash(bytes) !== ref.sha256 || path.basename(ref.path, ".json") !== ref.sha256) {
+      throw new Error(`Publication archive checksum mismatch: ${ref.path}`);
+    }
+    const archive = JSON.parse(bytes);
+    if (archive.schemaVersion !== 1 || !Array.isArray(archive.publications) || archive.publications.length !== ref.publicationCount) {
+      throw new Error(`Invalid publication archive shape: ${ref.path}`);
+    }
+    for (const row of archive.publications) {
+      const key = publicationRowKey(row);
+      if (!row?.youtubeVideoId || rows.has(key)) throw new Error(`publication archives: missing or duplicate publication key: ${key}`);
+      rows.set(key, row);
+    }
+  }
+  return rows;
+}
+
 export function readYoutubeDurableJson(filePath) {
   const value = JSON.parse(fs.readFileSync(filePath, "utf8"));
+  if (value.publicationArchives?.length) {
+    const rows = loadPublicationArchives(filePath, value.publicationArchives);
+    for (const row of value.publications || []) rows.set(publicationRowKey(row), row);
+    return { ...value, publications: [...rows.values()] };
+  }
   if (value.calendarArchives?.length) {
     const archivedRows = loadCalendarArchives(filePath, value.calendarArchives);
     return { ...value, reservations: [...archivedRows, ...(value.reservations || [])] };
@@ -199,22 +240,78 @@ function indexedCalendar(value, archivedRows) {
   };
 }
 
+function indexedPublications(value, archived) {
+  const inline = [];
+  for (const row of value.publications || []) {
+    const key = publicationRowKey(row);
+    if (!archived.has(key) || rowHash(row) !== rowHash(archived.get(key))) {
+      inline.push(row);
+    }
+  }
+  return { ...value, publications: inline };
+}
+
+export function planYoutubePublicationHistoryArchive(
+  filePath,
+  { setIds = [], excludeSetIds = [], maxArchiveBytes = 0 } = {},
+) {
+  const registry = readYoutubeDurableJson(filePath);
+  const archived = loadPublicationArchives(filePath, registry.publicationArchives || []);
+  const includeSets = new Set(setIds.map((s) => String(s || "").trim()).filter(Boolean));
+  const excludeSets = new Set(excludeSetIds.map((s) => String(s || "").trim()).filter(Boolean));
+  const eligible = [];
+  for (const row of registry.publications || []) {
+    const key = publicationRowKey(row);
+    if (archived.has(key)) continue;
+    const setId = String(row?.setId || "");
+    if (includeSets.size && !includeSets.has(setId)) continue;
+    if (excludeSets.has(setId)) continue;
+    eligible.push(row);
+  }
+  if (!eligible.length) throw new Error("No eligible unarchived publications to archive");
+  let selected = eligible;
+  if (maxArchiveBytes > 0) {
+    selected = [];
+    let approxBytes = 48;
+    for (const row of eligible) {
+      const rowBytes = Buffer.byteLength(JSON.stringify(row), "utf8") + 1;
+      if (selected.length > 0 && approxBytes + rowBytes > maxArchiveBytes) break;
+      selected.push(row);
+      approxBytes += rowBytes;
+    }
+  }
+  const history = { schemaVersion: 1, publications: selected };
+  const historyText = `${JSON.stringify(history)}\n`;
+  const sha256 = hash(historyText);
+  const reference = { path: `${PUBLISHED_HISTORY}/${sha256}.json`, sha256, publicationCount: selected.length };
+  for (const row of selected) archived.set(publicationRowKey(row), row);
+  const nextRegistry = indexedPublications(
+    { ...registry, publicationArchives: [...(registry.publicationArchives || []), reference] },
+    archived,
+  );
+  return { registry, nextRegistry, historyText, reference, historyPath: path.join(path.dirname(filePath), reference.path) };
+}
+
 // History stays immutable and content-addressed. Changed historical campaigns
 // become explicit inline overrides; old receipts remain in the history blob.
 export function serializeYoutubeDurableJson(filePath, value, maxBytes = 95 * 1024 * 1024) {
   const basename = path.basename(filePath);
   const isLedger = basename === LEDGER;
   const isCalendar = basename === CALENDAR;
+  const isPublished = basename === PUBLISHED;
   const compact = isLedger
     || isCalendar
-    || basename === "youtube-published-videos.json"
+    || isPublished
     || path.basename(path.dirname(filePath)) === HISTORY
-    || path.basename(path.dirname(filePath)) === CALENDAR_HISTORY;
+    || path.basename(path.dirname(filePath)) === CALENDAR_HISTORY
+    || path.basename(path.dirname(filePath)) === PUBLISHED_HISTORY;
   const stored = isLedger && value.campaignArchives?.length
     ? indexedRegistry(value, loadArchives(filePath, value.campaignArchives))
     : isCalendar && value.calendarArchives?.length
       ? indexedCalendar(value, loadCalendarArchives(filePath, value.calendarArchives))
-      : value;
+      : isPublished && value.publicationArchives?.length
+        ? indexedPublications(value, loadPublicationArchives(filePath, value.publicationArchives))
+        : value;
   const text = `${JSON.stringify(stored, null, compact ? undefined : 2)}\n`;
   const bytes = Buffer.byteLength(text, "utf8");
   if (bytes > maxBytes) {

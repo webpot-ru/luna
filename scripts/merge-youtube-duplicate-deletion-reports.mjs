@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { readYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 
 function parseArgs(argv) {
   const options = {
@@ -23,7 +24,7 @@ function parseArgs(argv) {
 
 function readJson(file) {
   if (!fs.existsSync(file)) throw new Error(`Required file not found: ${file}`);
-  return JSON.parse(fs.readFileSync(file, "utf8"));
+  return readYoutubeDurableJson(file);
 }
 
 function artifactConfigFile(reportFile, name) {

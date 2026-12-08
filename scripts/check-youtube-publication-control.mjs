@@ -11,6 +11,7 @@ import {
   resolvePolyglotBundleTargets,
 } from "./lib/youtube-publication-control.mjs";
 import { findChannelForSupport, loadYoutubeChannels } from "./lib/youtube-playlists.mjs";
+import { readYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 
 function parseArgs(argv) {
   const options = {
@@ -63,7 +64,7 @@ function parseArgs(argv) {
 
 function readJson(filePath, fallback = {}) {
   if (!filePath || !fs.existsSync(filePath)) return fallback;
-  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  return readYoutubeDurableJson(filePath);
 }
 
 function targetsForSupport(supportLang, requestedTargets) {

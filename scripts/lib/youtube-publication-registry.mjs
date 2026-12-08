@@ -1,5 +1,5 @@
 import fs from "node:fs";
-import { serializeYoutubeDurableJson } from "./youtube-durable-json.mjs";
+import { readYoutubeDurableJson, serializeYoutubeDurableJson } from "./youtube-durable-json.mjs";
 
 export const DEFAULT_PUBLICATION_REGISTRY_PATH = "config/youtube-published-videos.json";
 
@@ -14,7 +14,7 @@ export function loadPublicationRegistry(filePath = DEFAULT_PUBLICATION_REGISTRY_
       publications: [],
     };
   }
-  const parsed = JSON.parse(fs.readFileSync(filePath, "utf8"));
+  const parsed = readYoutubeDurableJson(filePath);
   if (!Array.isArray(parsed.publications)) parsed.publications = [];
   return parsed;
 }

@@ -3,6 +3,7 @@ import fs from "node:fs";
 
 import { sameViewerLanguageTargetBlocker } from "./lib/youtube-language-pair-policy.mjs";
 import { isActivePublication } from "./lib/youtube-publication-registry.mjs";
+import { readYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 
 const ORDINARY_REGISTRY = "config/youtube-published-videos.json";
 const POLYGLOT_REGISTRY = "config/youtube-polyglot-published-videos.json";
@@ -19,7 +20,7 @@ const DEFAULT_SET_IDS = [
 ];
 
 function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  return readYoutubeDurableJson(filePath);
 }
 
 function normalizeCode(value) {

@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { serializeYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
+import { readYoutubeDurableJson, serializeYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 import { calendarAssignmentKey as semanticCalendarAssignmentKey } from "./lib/youtube-publication-control.mjs";
 
 const DEFAULT_ARTIFACT_DIR = ".state-artifact";
@@ -40,7 +40,7 @@ function usage() {
 }
 
 function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  return readYoutubeDurableJson(filePath);
 }
 
 function writeJsonIfChanged(filePath, data, serialize = (value) => `${JSON.stringify(value, null, 2)}\n`) {
@@ -644,7 +644,7 @@ function mergeYoutubePublishState(options) {
     }));
     if (publications.hasIncoming) {
       summary.publications = mergeThumbnailStateOnly(publications.current, publications.incoming, allowedVideoIds);
-      if (writeJsonIfChanged(publications.currentPath, publications.current)) {
+      if (writeJsonIfChanged(publications.currentPath, publications.current, (value) => serializeYoutubeDurableJson(publications.currentPath, value))) {
         summary.filesChanged.push("config/youtube-published-videos.json");
       }
     }
@@ -669,7 +669,7 @@ function mergeYoutubePublishState(options) {
   }));
   if (publications.hasIncoming) {
     summary.publications = mergePublications(publications.current, publications.incoming);
-    if (writeJsonIfChanged(publications.currentPath, publications.current)) summary.filesChanged.push("config/youtube-published-videos.json");
+    if (writeJsonIfChanged(publications.currentPath, publications.current, (value) => serializeYoutubeDurableJson(publications.currentPath, value))) summary.filesChanged.push("config/youtube-published-videos.json");
   }
 
   const polyglotPublications = loadPair(repoRoot, artifactDir, "config/youtube-polyglot-published-videos.json", () => ({
@@ -702,7 +702,7 @@ function mergeYoutubePublishState(options) {
       missingFromLocalRegistryCount: liveAudit.missingFromLocalRegistryCount || 0,
       matchedPublicationCount: liveAudit.matchedPublicationCount || 0,
     };
-    if (writeJsonIfChanged(publications.currentPath, publications.current)) {
+    if (writeJsonIfChanged(publications.currentPath, publications.current, (value) => serializeYoutubeDurableJson(publications.currentPath, value))) {
       if (!summary.filesChanged.includes("config/youtube-published-videos.json")) {
         summary.filesChanged.push("config/youtube-published-videos.json");
       }

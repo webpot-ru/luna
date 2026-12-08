@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { readYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 
 const options = {
   output: "",
@@ -187,7 +188,7 @@ function validateRecord(record) {
 function loadRegistryRecords(registryPath) {
   const resolved = path.resolve(registryPath);
   if (!fs.existsSync(resolved)) throw new Error(`Registry not found: ${registryPath}`);
-  const data = JSON.parse(fs.readFileSync(resolved, "utf8"));
+  const data = readYoutubeDurableJson(resolved);
   const rows = Array.isArray(data) ? data : (data.publications || data.videos || []);
   return rows
     .filter((row) => row && row.youtubeVideoId && !row.deletedAt && !row.supersededBy)

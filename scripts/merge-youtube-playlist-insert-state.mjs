@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { readYoutubeDurableJson, serializeYoutubeDurableJson } from "./lib/youtube-durable-json.mjs";
 
 const DEFAULT_ARTIFACT_DIR = ".state-artifact";
 const DEFAULT_SUMMARY_PATH = "outputs/youtube-playlist-insert-state-merge-github.json";
@@ -32,11 +33,11 @@ function usage() {
 }
 
 function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, "utf8"));
+  return readYoutubeDurableJson(filePath);
 }
 
 function writeJsonIfChanged(filePath, data) {
-  const next = `${JSON.stringify(data, null, 2)}\n`;
+  const next = serializeYoutubeDurableJson(filePath, data);
   const current = fs.existsSync(filePath) ? fs.readFileSync(filePath, "utf8") : "";
   if (current === next) return false;
   fs.mkdirSync(path.dirname(filePath), { recursive: true });

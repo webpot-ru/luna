@@ -1,7 +1,12 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import { planYoutubeCalendarHistoryArchive, readYoutubeDurableJson, serializeYoutubeDurableJson } from "./youtube-durable-json.mjs";
+import {
+  planYoutubeCalendarHistoryArchive,
+  planYoutubePublicationHistoryArchive,
+  readYoutubeDurableJson,
+  serializeYoutubeDurableJson,
+} from "./youtube-durable-json.mjs";
 const value = { campaigns: [{ assignmentKey: "keep", youtubeVideoId: "keep", title: "Հայերեն 日本語", status: "upload_accepted" }] };
 const text = serializeYoutubeDurableJson("config/youtube-publication-campaigns.json", value);
 assert.deepEqual(JSON.parse(text), value);
@@ -45,4 +50,31 @@ const dehydratedCal = JSON.parse(dehydratedText);
 assert.deepEqual(dehydratedCal.reservations, [activeRow, newActiveRow]);
 fs.writeFileSync(tmpCal, dehydratedText);
 assert.equal(readYoutubeDurableJson(tmpCal).reservations.length, 4);
+
+const pubRoot = fs.mkdtempSync("scratch/published-archive-test-");
+const tmpPub = path.join(pubRoot, "youtube-published-videos.json");
+const oldPub1 = { setId: "deck1", supportLang: "HY", targetLang: "EN", youtubeVideoId: "vid-old-1", thumbnailSet: false };
+const oldPub2 = { setId: "deck2", supportLang: "DE", targetLang: "FR", youtubeVideoId: "vid-old-2", thumbnailSet: true };
+const activePub = { setId: "deck18", supportLang: "EN", targetLang: "ES", youtubeVideoId: "vid-active-1", thumbnailSet: true };
+fs.writeFileSync(tmpPub, `${JSON.stringify({ schemaVersion: 1, publications: [oldPub1, oldPub2, activePub] })}\n`);
+const pubPlan = planYoutubePublicationHistoryArchive(tmpPub, { excludeSetIds: ["deck18"] });
+assert.equal(pubPlan.reference.publicationCount, 2);
+assert.deepEqual(pubPlan.nextRegistry.publications, [activePub]);
+fs.mkdirSync(path.dirname(pubPlan.historyPath), { recursive: true });
+fs.writeFileSync(pubPlan.historyPath, pubPlan.historyText);
+fs.writeFileSync(tmpPub, `${JSON.stringify(pubPlan.nextRegistry)}\n`);
+const hydratedPub = readYoutubeDurableJson(tmpPub);
+assert.equal(hydratedPub.publications.length, 3);
+const updatedOldPub1 = { ...oldPub1, thumbnailSet: true };
+const newActivePub = { setId: "deck18", supportLang: "RU", targetLang: "JA", youtubeVideoId: "vid-active-2", thumbnailSet: true };
+const dehydratedPubText = serializeYoutubeDurableJson(tmpPub, {
+  ...hydratedPub,
+  publications: [updatedOldPub1, oldPub2, activePub, newActivePub],
+});
+const dehydratedPub = JSON.parse(dehydratedPubText);
+assert.deepEqual(dehydratedPub.publications, [updatedOldPub1, activePub, newActivePub]);
+fs.writeFileSync(tmpPub, dehydratedPubText);
+const readbackPub = readYoutubeDurableJson(tmpPub);
+assert.equal(readbackPub.publications.length, 4);
+assert.equal(readbackPub.publications.find((r) => r.youtubeVideoId === "vid-old-1")?.thumbnailSet, true);
 console.log("youtube durable JSON tests passed");
