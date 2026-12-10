@@ -251,6 +251,64 @@ export function selectBestCampaignWave({
   };
 }
 
+export function approvedSupportsForSet(coverAssetsConfig, setId) {
+  const covered = new Set();
+  for (const m of coverAssetsConfig?.manifests || []) {
+    if (m.setId !== setId || m.status !== "approved") continue;
+    for (const s of m.supports || []) covered.add(s);
+  }
+  return covered;
+}
+
+export function selectNextMultiDeckWave({
+  repoDir = "",
+  channels,
+  ordPubs,
+  polyPubs,
+  cooldowns,
+  setIds,
+  coverAssetsConfig,
+  expectedOrdinaryPerDeck = 50,
+  expectedPolyglotPerDeck = 4,
+  unconfirmedDailyLimit = 10,
+  confirmedDailyLimit = 100,
+}) {
+  let primaryWaiting = [];
+  for (let idx = 0; idx < (setIds || []).length; idx++) {
+    const setId = setIds[idx];
+    if (!setId) continue;
+    // Secondary decks require local deck JSON and approved cover manifests for confirmed channels.
+    if (idx > 0 && repoDir && !fs.existsSync(path.join(repoDir, `data/decks/${setId}.json`))) continue;
+    const covered = approvedSupportsForSet(coverAssetsConfig, setId);
+    if (idx > 0 && covered.size === 0) continue;
+
+    // For lookahead decks (idx > 0), only run confirmed channels whose covers are approved,
+    // so confirmed channels advance ahead while unconfirmed channels finish earlier decks first.
+    const eligibleChannels = (channels || []).filter((ch) => {
+      const support = canonicalSupportForChannel(ch);
+      const confirmed = ch.customThumbnailUploadAllowed === true;
+      if (idx > 0 && !confirmed) return false;
+      if (confirmed && covered.size > 0 && !covered.has(support)) return false;
+      return true;
+    });
+
+    const { wave, waiting } = selectBestCampaignWave({
+      channels: eligibleChannels,
+      ordPubs,
+      polyPubs,
+      cooldowns,
+      setId,
+      expectedOrdinaryPerDeck,
+      expectedPolyglotPerDeck,
+      unconfirmedDailyLimit,
+      confirmedDailyLimit,
+    });
+    if (idx === 0) primaryWaiting = waiting;
+    if (wave) return { setId, wave, waiting: primaryWaiting };
+  }
+  return { setId: setIds?.[0] || "", wave: null, waiting: primaryWaiting };
+}
+
 export function inspectGithubRuns(runs) {
   const watched = (runs || []).filter((r) => WATCHED_WORKFLOWS.has(r.workflowName));
   const active = watched.find((r) => ["in_progress", "queued", "waiting", "pending"].includes(r.status));
@@ -486,13 +544,17 @@ async function main() {
   const nowMs = Date.now();
   const cooldowns = computeChannelCooldowns({ ordPubs, polyPubs, nowMs, cooldownHours: config.cooldownHours });
 
-  // 4. Priority 1: Active deck video wave
-  const { wave, waiting } = selectBestCampaignWave({
+  // 4. Priority 1: Active deck + lookahead confirmed decks from deckQueue
+  const coverAssetsConfig = JSON.parse(fs.readFileSync(path.join(repoDir, "config/youtube-cover-assets.json"), "utf8"));
+  const setIds = [config.activeSetId, ...(config.deckQueue || [])].filter(Boolean);
+  const { setId: selectedSetId, wave, waiting } = selectNextMultiDeckWave({
+    repoDir,
     channels,
     ordPubs,
     polyPubs,
     cooldowns,
-    setId: config.activeSetId,
+    setIds,
+    coverAssetsConfig,
     expectedOrdinaryPerDeck: config.expectedOrdinaryPerDeck,
     expectedPolyglotPerDeck: config.expectedPolyglotPerDeck,
     unconfirmedDailyLimit: config.unconfirmedDailyLimit,
@@ -502,7 +564,7 @@ async function main() {
   if (wave) {
     const summary = {
       action: opts.mode === "apply" ? "dispatch_campaign" : "plan_campaign",
-      setId: config.activeSetId,
+      setId: selectedSetId,
       supports: wave.supports,
       totalVideos: wave.totalVideos,
       ordinaryPerChannel: wave.ordinaryPerChannel,
