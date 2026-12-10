@@ -256,11 +256,14 @@ export function inspectGithubRuns(runs) {
   const active = watched.find((r) => ["in_progress", "queued", "waiting", "pending"].includes(r.status));
   if (active) return { state: "busy", run: active };
 
-  const latestCompleted = watched.find((r) => r.status === "completed");
+  const completed = watched
+    .filter((r) => r.status === "completed")
+    .sort((a, b) => Date.parse(b.updatedAt || b.createdAt || 0) - Date.parse(a.updatedAt || a.createdAt || 0));
+  const latestCompleted = completed[0] || null;
   if (latestCompleted && ["failure", "cancelled", "timed_out"].includes(latestCompleted.conclusion)) {
     return { state: "failed", run: latestCompleted };
   }
-  return { state: "idle", latestCompleted: latestCompleted || null };
+  return { state: "idle", latestCompleted };
 }
 
 export function canAutoRerunThumbnailPersist(run, jobs) {
