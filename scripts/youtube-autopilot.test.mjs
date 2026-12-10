@@ -2,10 +2,18 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import {
+  canonicalSupportForChannel,
   computeChannelCooldowns,
   inspectGithubRuns,
   selectBestCampaignWave,
 } from "./youtube-autopilot.mjs";
+
+test("canonicalSupportForChannel maps multi-locale channels to canonical support codes", () => {
+  assert.equal(canonicalSupportForChannel({ supportLangs: ["EN", "EN-GB"] }), "EN");
+  assert.equal(canonicalSupportForChannel({ supportLangs: ["ES", "ES-419"] }), "ES-419");
+  assert.equal(canonicalSupportForChannel({ supportLangs: ["PT", "PT-BR"] }), "PT-BR");
+  assert.equal(canonicalSupportForChannel({ supportLangs: ["IT"] }), "IT");
+});
 
 test("inspectGithubRuns detects busy, failed, and idle states", () => {
   assert.equal(

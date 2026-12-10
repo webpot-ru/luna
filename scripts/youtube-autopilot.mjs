@@ -105,6 +105,14 @@ export function computeChannelCooldowns({ ordPubs, polyPubs, nowMs, cooldownHour
   return result;
 }
 
+export function canonicalSupportForChannel(ch) {
+  const langs = ch?.supportLangs || [];
+  if (langs.includes("ES-419")) return "ES-419";
+  if (langs.includes("PT-BR")) return "PT-BR";
+  if (langs.includes("EN")) return "EN";
+  return langs[0] || "";
+}
+
 export function selectBestCampaignWave({
   channels,
   ordPubs,
@@ -133,13 +141,20 @@ export function selectBestCampaignWave({
   const waiting = [];
 
   for (const ch of channels || []) {
-    const support = ch.supportLangs?.[0];
+    const support = canonicalSupportForChannel(ch);
     if (!support) continue;
-    const ordLeft = Math.max(0, expectedOrdinaryPerDeck - (ordDone.get(support) || 0));
-    const polyLeft = Math.max(0, expectedPolyglotPerDeck - (polyDone.get(support) || 0));
+    const allLangs = ch.supportLangs || [support];
+    const doneOrd = allLangs.reduce((sum, l) => sum + (ordDone.get(l) || 0), 0);
+    const donePoly = allLangs.reduce((sum, l) => sum + (polyDone.get(l) || 0), 0);
+    const ordLeft = Math.max(0, expectedOrdinaryPerDeck - doneOrd);
+    const polyLeft = Math.max(0, expectedPolyglotPerDeck - donePoly);
     if (ordLeft === 0 && polyLeft === 0) continue;
 
-    const cd = cooldowns[support] || { free: true, waitMinutes: 0, opensAt: null };
+    let cd = { free: true, waitMinutes: 0, opensAt: null };
+    for (const l of allLangs) {
+      const c = cooldowns[l];
+      if (c && !c.free && c.waitMinutes > cd.waitMinutes) cd = c;
+    }
     const confirmed = ch.customThumbnailUploadAllowed === true;
 
     let wantPoly = 0;
@@ -534,7 +549,7 @@ async function main() {
   console.log(JSON.stringify(out, null, 2));
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((err) => {
     console.error(err);
     process.exit(1);
