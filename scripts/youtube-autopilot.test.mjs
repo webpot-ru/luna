@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import {
+  canAutoRerunThumbnailPersist,
   canonicalSupportForChannel,
   computeChannelCooldowns,
   inspectGithubRuns,
@@ -30,10 +31,40 @@ test("inspectGithubRuns detects busy, failed, and idle states", () => {
   );
   assert.equal(
     inspectGithubRuns([
+      { workflowName: "YouTube Thumbnail Batch Set", status: "completed", conclusion: "cancelled" },
+    ]).state,
+    "failed",
+  );
+  assert.equal(
+    inspectGithubRuns([
+      { workflowName: "YouTube Publication Campaign", status: "completed", conclusion: "timed_out" },
+    ]).state,
+    "failed",
+  );
+  assert.equal(
+    inspectGithubRuns([
       { workflowName: "YouTube Publication Campaign", status: "completed", conclusion: "success" },
       { workflowName: "YouTube Publication Campaign", status: "completed", conclusion: "failure" },
     ]).state,
     "idle",
+  );
+});
+
+test("canAutoRerunThumbnailPersist triggers only when apply succeeded and persist failed/cancelled", () => {
+  const run = { workflowName: "YouTube Thumbnail Batch Set", conclusion: "cancelled" };
+  assert.equal(
+    canAutoRerunThumbnailPersist(run, [
+      { name: "apply", conclusion: "success" },
+      { name: "persist-thumbnail-state", conclusion: "cancelled" },
+    ]),
+    true,
+  );
+  assert.equal(
+    canAutoRerunThumbnailPersist(run, [
+      { name: "apply", conclusion: "failure" },
+      { name: "persist-thumbnail-state", conclusion: "cancelled" },
+    ]),
+    false,
   );
 });
 

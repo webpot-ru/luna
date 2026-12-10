@@ -302,7 +302,7 @@ jobs:
     needs: apply
     if: ${{ always() && github.event.inputs.mode == 'apply' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     concurrency:
       group: youtube-thumbnail-batch-state-${{ github.ref_name }}
       cancel-in-progress: false
@@ -315,6 +315,12 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/
+            !/data/youtube-cover-assets/
+            !/data/youtube-playlist-covers/
 
       - name: Download thumbnail apply artifact
         id: download_thumbnail_apply_state

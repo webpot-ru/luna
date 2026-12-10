@@ -257,10 +257,18 @@ export function inspectGithubRuns(runs) {
   if (active) return { state: "busy", run: active };
 
   const latestCompleted = watched.find((r) => r.status === "completed");
-  if (latestCompleted && latestCompleted.conclusion === "failure") {
+  if (latestCompleted && ["failure", "cancelled", "timed_out"].includes(latestCompleted.conclusion)) {
     return { state: "failed", run: latestCompleted };
   }
   return { state: "idle", latestCompleted: latestCompleted || null };
+}
+
+export function canAutoRerunThumbnailPersist(run, jobs) {
+  if (!run || run.workflowName !== "YouTube Thumbnail Batch Set") return false;
+  if (!["failure", "cancelled", "timed_out"].includes(run.conclusion)) return false;
+  const applyJob = (jobs || []).find((j) => j.name === "apply");
+  const persistJob = (jobs || []).find((j) => j.name === "persist-thumbnail-state");
+  return applyJob?.conclusion === "success" && Boolean(persistJob) && persistJob.conclusion !== "success";
 }
 
 function selectNextThumbnailBatch({ repoDir, config, cooldowns, ordPubs, polyPubs }) {
@@ -414,10 +422,41 @@ async function main() {
   }
 
   if (ghState.state === "failed" && config.pauseOnFailure) {
+    // Auto-recover thumbnail batch runs where `apply` already succeeded and only `persist-thumbnail-state` timed out/cancelled (0 YouTube API calls).
+    const retriedPath = path.join(repoDir, ".local", "youtube-autopilot-retried.json");
+    let retried = {};
+    try {
+      if (fs.existsSync(retriedPath)) retried = JSON.parse(fs.readFileSync(retriedPath, "utf8"));
+    } catch {
+      retried = {};
+    }
+    const runId = String(ghState.run.databaseId);
+    if (ghState.run.workflowName === "YouTube Thumbnail Batch Set" && !retried[runId]) {
+      try {
+        const rawJobs = execText("gh", ["run", "view", runId, "--repo", config.repo, "--json", "jobs"], repoDir);
+        const jobs = JSON.parse(rawJobs).jobs || [];
+        if (canAutoRerunThumbnailPersist(ghState.run, jobs)) {
+          const out = { action: opts.mode === "apply" ? "auto_rerun_persist" : "plan_auto_rerun_persist", runId: ghState.run.databaseId, url: ghState.run.url };
+          if (opts.mode === "apply") {
+            execText("gh", ["run", "rerun", runId, "--repo", config.repo, "--failed"], repoDir);
+            retried[runId] = new Date().toISOString();
+            fs.mkdirSync(path.dirname(retriedPath), { recursive: true });
+            fs.writeFileSync(retriedPath, JSON.stringify(retried, null, 2) + "\n");
+            notifyMac("LunaCards Autopilot", `Auto-retried persist-thumbnail-state for run ${runId} (0 YouTube calls)`, config.notifyMacOS);
+          }
+          appendLog(repoDir, out);
+          console.log(JSON.stringify(out, null, 2));
+          return;
+        }
+      } catch {
+        // Fall through to safe pause
+      }
+    }
+
     const out = { action: "paused_on_failure", failedRun: ghState.run };
     appendLog(repoDir, out);
     if (opts.mode === "apply") {
-      notifyMac("LunaCards Autopilot PAUSED", `Run failed: ${ghState.run.workflowName} (${ghState.run.databaseId})`, config.notifyMacOS);
+      notifyMac("LunaCards Autopilot PAUSED", `Run ${ghState.run.conclusion}: ${ghState.run.workflowName} (${ghState.run.databaseId})`, config.notifyMacOS);
     }
     console.log(JSON.stringify(out, null, 2));
     return;
