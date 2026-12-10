@@ -7,6 +7,7 @@ import {
   computeChannelCooldowns,
   inspectGithubRuns,
   selectBestCampaignWave,
+  selectNextMultiDeckWave,
 } from "./youtube-autopilot.mjs";
 
 test("canonicalSupportForChannel maps multi-locale channels to canonical support codes", () => {
@@ -105,4 +106,33 @@ test("selectBestCampaignWave combines confirmed and unconfirmed channels with ma
   assert.equal(wave.ordinaryPerChannel, 14);
   assert.equal(wave.ordinaryOverrides, "BG:10");
   assert.equal(wave.totalVideos, 38);
+});
+
+test("selectNextMultiDeckWave advances confirmed channels to deckQueue while unconfirmed wait on activeSetId", () => {
+  const channels = [
+    { supportLangs: ["EN"], customThumbnailUploadAllowed: true },
+    { supportLangs: ["BG"], customThumbnailUploadAllowed: false },
+  ];
+  const mkOrd = (setId, lang, n) => Array.from({ length: n }, () => ({ setId, supportLang: lang }));
+  const mkPoly = (setId, lang, n) => Array.from({ length: n }, () => ({ setId, supportLang: lang }));
+
+  // EN finished deck18 and is free; BG still needs deck18 but is on cooldown.
+  const ordPubs = [...mkOrd("deck18", "EN", 50), ...mkOrd("deck18", "BG", 40)];
+  const polyPubs = [...mkPoly("deck18", "EN", 4), ...mkPoly("deck18", "BG", 4)];
+  const cooldowns = { EN: { free: true }, BG: { free: false, waitMinutes: 120 } };
+  const coverAssetsConfig = {
+    manifests: [{ setId: "deck19", status: "approved", supports: ["EN"] }],
+  };
+
+  const res = selectNextMultiDeckWave({
+    channels,
+    ordPubs,
+    polyPubs,
+    cooldowns,
+    setIds: ["deck18", "deck19"],
+    coverAssetsConfig,
+  });
+  assert.equal(res.setId, "deck19");
+  assert.deepEqual(res.wave.supports, ["EN"]);
+  assert.equal(res.wave.totalVideos, 54);
 });
