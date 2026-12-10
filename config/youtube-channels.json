@@ -344,11 +344,13 @@
         "Reauthorized through YouTube API route youtube 4 on 2026-06-22; token file it-youtube-4.json read back channelId UCOFZxCVdm4FqhFgMvKsAlOw.",
         "Manual Studio profile canary read back on public /about page on 2026-06-20: name, handle, banner, avatar, description and site link OK; contact email intentionally not transmitted.",
         "Official API can set banner, description and watermark; channel name, handle, avatar, contact email and profile links remain manual YouTube Studio fields.",
-        "YouTube API thumbnails.set returned domain=youtube.thumbnail / reason=forbidden; automation uses first-frame auto-thumbnail fallback until advanced features/custom thumbnails are enabled in Studio."
+        "YouTube API thumbnails.set returned domain=youtube.thumbnail / reason=forbidden; automation uses first-frame auto-thumbnail fallback until advanced features/custom thumbnails are enabled in Studio.",
+        "2026-12-10 the user confirmed IT channel advanced features/custom thumbnails; custom thumbnail upload and long videos enabled."
       ],
-      "customThumbnailUploadAllowed": false,
-      "thumbnailFallbackMode": "first_frame_auto",
-      "longVideoUploadAllowed": false
+      "customThumbnailUploadAllowed": true,
+      "thumbnailFallbackMode": "custom_when_available",
+      "longVideoUploadAllowed": true,
+      "playlistImageUploadAllowed": true
     },
     {
       "key": "vi",
@@ -466,11 +468,13 @@
         "Assigned from unassigned-005 on 2026-06-20.",
         "Studio public fields configured/read back on 2026-06-20: name, handle, avatar, banner, description and site link. Contact email intentionally skipped.",
         "Browser/account-switch source must be Sheet Current handle, not Channel ID.",
-        "YouTube API thumbnails.set returned domain=youtube.thumbnail / reason=forbidden; automation uses first-frame auto-thumbnail fallback until advanced features/custom thumbnails are enabled in Studio."
+        "YouTube API thumbnails.set returned domain=youtube.thumbnail / reason=forbidden; automation uses first-frame auto-thumbnail fallback until advanced features/custom thumbnails are enabled in Studio.",
+        "2026-12-10 the user confirmed PL channel advanced features/custom thumbnails; custom thumbnail upload and long videos enabled."
       ],
-      "customThumbnailUploadAllowed": false,
-      "thumbnailFallbackMode": "first_frame_auto",
-      "longVideoUploadAllowed": false
+      "customThumbnailUploadAllowed": true,
+      "thumbnailFallbackMode": "custom_when_available",
+      "longVideoUploadAllowed": true,
+      "playlistImageUploadAllowed": true
     },
     {
       "key": "nl",

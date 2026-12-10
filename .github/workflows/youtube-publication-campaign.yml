@@ -269,11 +269,11 @@ jobs:
     timeout-minutes: 180
     environment: ${{ matrix.youtube_environment }}
     strategy:
-      fail-fast: ${{ inputs.stop_on_429 }}
+      fail-fast: ${{ inputs.stop_on_429 && !inputs.channel_local_stop }}
       # The shared 2M campaign budget is divided across routes. Four concurrent
       # route jobs keep Terra/Luna utilization bounded without serializing all
       # four active projects behind GitHub runner startup time.
-      max-parallel: ${{ inputs.stop_on_429 && 1 || 4 }}
+      max-parallel: ${{ inputs.stop_on_429 && !inputs.channel_local_stop && 1 || 4 }}
       matrix: ${{ fromJSON(needs.preflight.outputs.metadata_matrix) }}
     steps:
       - uses: actions/checkout@v4

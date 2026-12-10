@@ -1,0 +1,69 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+
+import {
+  computeChannelCooldowns,
+  inspectGithubRuns,
+  selectBestCampaignWave,
+} from "./youtube-autopilot.mjs";
+
+test("inspectGithubRuns detects busy, failed, and idle states", () => {
+  assert.equal(
+    inspectGithubRuns([
+      { workflowName: "YouTube Publication Campaign", status: "in_progress", conclusion: "" },
+    ]).state,
+    "busy",
+  );
+  assert.equal(
+    inspectGithubRuns([
+      { workflowName: "YouTube Publication Campaign", status: "completed", conclusion: "failure" },
+    ]).state,
+    "failed",
+  );
+  assert.equal(
+    inspectGithubRuns([
+      { workflowName: "YouTube Publication Campaign", status: "completed", conclusion: "success" },
+      { workflowName: "YouTube Publication Campaign", status: "completed", conclusion: "failure" },
+    ]).state,
+    "idle",
+  );
+});
+
+test("computeChannelCooldowns respects 24.1h rolling window across video and thumbnail timestamps", () => {
+  const nowMs = Date.parse("2026-12-10T12:00:00.000Z");
+  const cd = computeChannelCooldowns({
+    ordPubs: [
+      { supportLang: "IT", uploadedAt: "2026-12-09T11:00:00.000Z" }, // 25h ago -> free
+      { supportLang: "PL", uploadedAt: "2026-12-09T10:00:00.000Z", thumbnailUploadedAt: "2026-12-10T01:00:00.000Z" }, // 11h ago -> busy
+    ],
+    polyPubs: [],
+    nowMs,
+    cooldownHours: 24.1,
+  });
+  assert.equal(cd.IT.free, true);
+  assert.equal(cd.PL.free, false);
+  assert(cd.PL.waitMinutes > 700);
+});
+
+test("selectBestCampaignWave combines confirmed and unconfirmed channels with matching polyglot count", () => {
+  const channels = [
+    { supportLangs: ["IT"], customThumbnailUploadAllowed: true },
+    { supportLangs: ["PL"], customThumbnailUploadAllowed: true },
+    { supportLangs: ["BG"], customThumbnailUploadAllowed: false },
+    { supportLangs: ["BN"], customThumbnailUploadAllowed: false },
+  ];
+  const setId = "core_pronouns_people_basics_a1";
+  const mkOrd = (lang, n) => Array.from({ length: n }, () => ({ setId, supportLang: lang }));
+  const mkPoly = (lang, n) => Array.from({ length: n }, () => ({ setId, supportLang: lang }));
+
+  const ordPubs = [...mkOrd("IT", 36), ...mkOrd("PL", 36), ...mkOrd("BG", 36), ...mkOrd("BN", 27)];
+  const polyPubs = [...mkPoly("IT", 4), ...mkPoly("PL", 4), ...mkPoly("BG", 4), ...mkPoly("BN", 3)];
+  const cooldowns = { IT: { free: true }, PL: { free: true }, BG: { free: true }, BN: { free: true } };
+
+  const { wave } = selectBestCampaignWave({ channels, ordPubs, polyPubs, cooldowns, setId });
+  assert.deepEqual(wave.supports, ["BG", "IT", "PL"]);
+  assert.equal(wave.polyglotPerChannel, 0);
+  assert.equal(wave.ordinaryPerChannel, 14);
+  assert.equal(wave.ordinaryOverrides, "BG:10");
+  assert.equal(wave.totalVideos, 38);
+});
