@@ -1,0 +1,801 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T10:42:13.683Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_pronouns_people_basics_a1",
+  "inputs": {
+    "supports": "DA",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 0,
+    "ordinaryPerChannel": 10,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 0,
+    "allowPartialPolyglotTail": false,
+    "assignmentKeys": [
+      "ordinary|core_pronouns_people_basics_a1|DA|PT-BR",
+      "ordinary|core_pronouns_people_basics_a1|DA|RO",
+      "ordinary|core_pronouns_people_basics_a1|DA|RU",
+      "ordinary|core_pronouns_people_basics_a1|DA|SI",
+      "ordinary|core_pronouns_people_basics_a1|DA|SK",
+      "ordinary|core_pronouns_people_basics_a1|DA|SL",
+      "ordinary|core_pronouns_people_basics_a1|DA|SR",
+      "ordinary|core_pronouns_people_basics_a1|DA|SV",
+      "ordinary|core_pronouns_people_basics_a1|DA|SW",
+      "ordinary|core_pronouns_people_basics_a1|DA|TA"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_pronouns_people_basics_a1-2026-12-11-68fa1eb2f8b7",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_pronouns_people_basics_a1-2026-12-11-68fa1eb2f8b7",
+      "manifestHash": "f627c8e6d4502fadd17ea655cf0d5210c5d7a848a2c636a8c9a0f0495573cf97",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-2",
+        "generatedAt": "2026-12-11T10:36:27.684Z",
+        "ageMinutes": 5.76665,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "e6acaaa45c36e4052af49098b36bed28889c07494672a90f7bd0ecf1acfaa2ff"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "69ee3f3b01ed23abcebabb66113c64db6caf38b5a0431a456b837071de05b5a8"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "4289d1a510e5eeb144ab16993167678b50bd4ae2ad0f3720d84a5d66152b1754"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "196324fab5d23c5a90865c98df02a7bf2ca031f127f923cfb3bf820f75adc084"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "59d382176e3abeae6714d48a69c3cf3696d9a672be73035975c3cc966b192ceb"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_pronouns_people_basics_a1.json",
+        "exists": true,
+        "sha256": "63fa0078e811a080260b9899f791a20cf91b06f7e2173e5f143d721dc039886a"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "310e5899380e02a9b4bf0a24a74644004136c072bd53325fb9fbfb525baf942c"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "689f77053ac254ce207817e8285fe614bf2ca9305265f2778573d0e68b7c197a"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "bd3cdf325907897edb53141f661a52fa31ae98c415db7e4ea98da44dba48287c"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "supportCount": 1,
+    "ordinaryCount": 10,
+    "polyglotCount": 0,
+    "assignmentCount": 10,
+    "firstPublishAt": "2026-12-17T13:30:00.000Z",
+    "lastPublishAt": "2026-12-18T22:30:00.000Z",
+    "customThumbnailCount": 0,
+    "automaticThumbnailCount": 10,
+    "existingPlaylistCount": 10,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-2": 10
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 10,
+    "estimatedPlaylistItemInsertUnits": 500,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 0,
+    "estimatedGeneralQuotaUnitsMaximum": 500,
+    "byRoute": {
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 10,
+        "estimatedGeneralQuotaUnitsMaximum": 500
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [],
+  "assignments": [
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|PT-BR",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|PT-BR|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "PT-BR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-17T13:30:00.000Z",
+      "localDate": "2026-12-17",
+      "localTime": "14:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-17T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__PT-BR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLWZR0ehMUXsg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Portugisisk (Brasilien) A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Portugisisk (Brasilien): flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|PT-BR",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|RO",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|RO|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "RO",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-17T16:30:00.000Z",
+      "localDate": "2026-12-17",
+      "localTime": "17:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-17T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__RO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLD1v-dN6h86I",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Rumænsk A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Rumænsk: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|RO",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|RU",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|RU|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "RU",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-17T19:30:00.000Z",
+      "localDate": "2026-12-17",
+      "localTime": "20:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-17T19:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "DA__RU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL6IMd0kswUtl1eqkbII5lg67etXY168OL",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Russisk A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Russisk: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|RU",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SI",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SI|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "SI",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-17T22:30:00.000Z",
+      "localDate": "2026-12-17",
+      "localTime": "23:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-17T22:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__SI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLQkfFmniGscU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Singalesisk A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Singalesisk: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SI",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SK",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SK|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "SK",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-18T07:30:00.000Z",
+      "localDate": "2026-12-18",
+      "localTime": "08:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-18T07:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__SK__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLD9jx-OOqdyU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Slovakisk A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Slovakisk: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SK",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SL",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SL|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "SL",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-18T10:30:00.000Z",
+      "localDate": "2026-12-18",
+      "localTime": "11:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-18T10:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__SL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTZcfSSOp7qo",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Slovensk A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Slovensk: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SL",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SR",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SR|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "SR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-18T13:30:00.000Z",
+      "localDate": "2026-12-18",
+      "localTime": "14:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-18T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__SR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTIIivOm3KAM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Serbisk A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Serbisk: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SR",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SV",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SV|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "SV",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-18T16:30:00.000Z",
+      "localDate": "2026-12-18",
+      "localTime": "17:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-18T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "DA__SV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTIDmF1Tvts0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Svensk A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Svensk: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SV",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SW",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SW|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "SW",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-18T19:30:00.000Z",
+      "localDate": "2026-12-18",
+      "localTime": "20:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-18T19:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__SW__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLIP-GbojBuAo",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Swahili A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Swahili: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|SW",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|TA",
+      "calendarAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|TA|da",
+      "videoType": "ordinary",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DA",
+      "targetLang": "TA",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_da-DK-ChristelNeural",
+        "supportLang": "DA"
+      },
+      "channelKey": "da",
+      "youtubeChannelId": "UCrnzx48mt-kLWGLymdTCsTw",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2026-12-18T22:30:00.000Z",
+      "localDate": "2026-12-18",
+      "localTime": "23:30",
+      "timeZone": "Europe/Copenhagen",
+      "slotKey": "da|2026-12-18T22:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "DA__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLW4AizjENBBU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tamil A1: ordforråd og udtale",
+        "description": "FlashcardsLuna-videoer for dansktalende, der lærer Tamil: flashcards, udtale, gentagelsespauser og korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-11T08:44:55.182Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_pronouns_people_basics_a1|DA|TA",
+      "localSlotIndex": 5
+    }
+  ],
+  "campaignId": "yt-core_pronouns_people_basics_a1-2026-12-11-4925bf1e8d07",
+  "manifestHash": "db170f0b7ef19d2518dbe463c78765c377e34feec766763ac766745bd94e4519"
+}
