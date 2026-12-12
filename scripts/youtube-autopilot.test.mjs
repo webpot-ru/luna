@@ -134,9 +134,9 @@ test("selectNextMultiDeckWave advances confirmed channels to deckQueue while unc
   });
   assert.equal(res.setId, "deck19");
   assert.deepEqual(res.wave.supports, ["EN"]);
-  // 50 ordinary + only 1 Polyglot per run (2nd+ Polyglot in one run is blocked by the control gate).
-  assert.equal(res.wave.totalVideos, 51);
-  assert.equal(res.wave.polyglotPerChannel, 1);
+  // Confirmed channels take all remaining Polyglot in one run (sibling state is merged by the polyglot workflow).
+  assert.equal(res.wave.totalVideos, 54);
+  assert.equal(res.wave.polyglotPerChannel, 4);
 });
 
 test("selectNextMultiDeckWave prefers the largest wave over a tiny tail of the earlier deck", () => {
@@ -154,5 +154,5 @@ test("selectNextMultiDeckWave prefers the largest wave over a tiny tail of the e
     channels, ordPubs, polyPubs, cooldowns, setIds: ["deck18", "deck19"], coverAssetsConfig,
   });
   assert.equal(res.setId, "deck19");
-  assert.equal(res.wave.totalVideos, 102);
+  assert.equal(res.wave.totalVideos, 108);
 });

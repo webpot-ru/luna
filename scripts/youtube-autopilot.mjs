@@ -161,9 +161,7 @@ export function selectBestCampaignWave({
     let wantPoly = 0;
     let wantOrd = 0;
     if (confirmed) {
-      // Only ONE Polyglot per channel per run: a 2nd Polyglot in the same run is blocked by the publication
-      // control gate (live_video_missing_durable_registry) because the 1st one is not registered until finalize.
-      wantPoly = Math.min(1, polyLeft);
+      wantPoly = polyLeft;
       wantOrd = Math.min(ordLeft, Math.max(0, confirmedDailyLimit - wantPoly));
     } else {
       wantPoly = Math.min(1, polyLeft);
