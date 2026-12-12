@@ -134,5 +134,7 @@ test("selectNextMultiDeckWave advances confirmed channels to deckQueue while unc
   });
   assert.equal(res.setId, "deck19");
   assert.deepEqual(res.wave.supports, ["EN"]);
-  assert.equal(res.wave.totalVideos, 54);
+  // 50 ordinary + only 1 Polyglot per run (2nd+ Polyglot in one run is blocked by the control gate).
+  assert.equal(res.wave.totalVideos, 51);
+  assert.equal(res.wave.polyglotPerChannel, 1);
 });
