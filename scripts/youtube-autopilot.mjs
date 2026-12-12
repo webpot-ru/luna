@@ -37,6 +37,7 @@ function parseArgs(argv) {
     else if (arg === "--install-launchd") opts.mode = "install-launchd";
     else if (arg === "--uninstall-launchd") opts.mode = "uninstall-launchd";
     else if (arg === "--no-fetch") opts.noFetch = true;
+    else if (arg === "--ack-failure") opts.ackFailure = true;
     else if (arg === "--json") opts.json = true;
     else if (arg.startsWith("--config=")) opts.configPath = arg.slice("--config=".length);
     else if (arg.startsWith("--interval=")) opts.intervalSec = Number(arg.slice("--interval=".length));
@@ -160,7 +161,9 @@ export function selectBestCampaignWave({
     let wantPoly = 0;
     let wantOrd = 0;
     if (confirmed) {
-      wantPoly = polyLeft;
+      // Only ONE Polyglot per channel per run: a 2nd Polyglot in the same run is blocked by the publication
+      // control gate (live_video_missing_durable_registry) because the 1st one is not registered until finalize.
+      wantPoly = Math.min(1, polyLeft);
       wantOrd = Math.min(ordLeft, Math.max(0, confirmedDailyLimit - wantPoly));
     } else {
       wantPoly = Math.min(1, polyLeft);
@@ -437,7 +440,7 @@ function uninstallLaunchd() {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.mode === "help") {
-    console.log("Usage: node scripts/youtube-autopilot.mjs [--dry-run|--apply|--install-launchd|--uninstall-launchd] [--no-fetch] [--json] [--interval=1200]");
+    console.log("Usage: node scripts/youtube-autopilot.mjs [--dry-run|--apply|--install-launchd|--uninstall-launchd] [--no-fetch] [--ack-failure] [--json] [--interval=1200]");
     return;
   }
 
@@ -473,6 +476,24 @@ async function main() {
     console.log(JSON.stringify(out, null, 2));
     process.exitCode = 1;
     return;
+  }
+
+  // Owner-acknowledged failures (via --ack-failure) no longer pause the autopilot; a NEW failure still does.
+  const ackPath = path.join(repoDir, ".local", "youtube-autopilot-ack.json");
+  let acked = {};
+  try {
+    if (fs.existsSync(ackPath)) acked = JSON.parse(fs.readFileSync(ackPath, "utf8"));
+  } catch {
+    acked = {};
+  }
+  if (ghState.state === "failed" && opts.ackFailure) {
+    acked[String(ghState.run.databaseId)] = new Date().toISOString();
+    fs.mkdirSync(path.dirname(ackPath), { recursive: true });
+    fs.writeFileSync(ackPath, JSON.stringify(acked, null, 2) + "\n");
+    appendLog(repoDir, { action: "ack_failure", runId: ghState.run.databaseId });
+  }
+  if (ghState.state === "failed" && acked[String(ghState.run.databaseId)]) {
+    ghState = { state: "idle", latestCompleted: ghState.run };
   }
 
   if (ghState.state === "busy") {
