@@ -277,6 +277,7 @@ export function selectNextMultiDeckWave({
   confirmedDailyLimit = 100,
 }) {
   let primaryWaiting = [];
+  let best = null;
   for (let idx = 0; idx < (setIds || []).length; idx++) {
     const setId = setIds[idx];
     if (!setId) continue;
@@ -307,8 +308,11 @@ export function selectNextMultiDeckWave({
       confirmedDailyLimit,
     });
     if (idx === 0) primaryWaiting = waiting;
-    if (wave) return { setId, wave, waiting: primaryWaiting };
+    // Pick the LARGEST wave across decks (ties -> earlier deck): every run costs ~1h of fixed overhead,
+    // so tiny tail waves must not block big waves of the next deck.
+    if (wave && (!best || wave.totalVideos > best.wave.totalVideos)) best = { setId, wave };
   }
+  if (best) return { setId: best.setId, wave: best.wave, waiting: primaryWaiting };
   return { setId: setIds?.[0] || "", wave: null, waiting: primaryWaiting };
 }
 
