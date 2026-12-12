@@ -138,3 +138,21 @@ test("selectNextMultiDeckWave advances confirmed channels to deckQueue while unc
   assert.equal(res.wave.totalVideos, 51);
   assert.equal(res.wave.polyglotPerChannel, 1);
 });
+
+test("selectNextMultiDeckWave prefers the largest wave over a tiny tail of the earlier deck", () => {
+  const channels = [
+    { supportLangs: ["EN"], customThumbnailUploadAllowed: true },
+    { supportLangs: ["RU"], customThumbnailUploadAllowed: true },
+  ];
+  const mk = (setId, lang, n) => Array.from({ length: n }, () => ({ setId, supportLang: lang }));
+  // deck18: EN has only 1 Polyglot left (tiny tail); RU finished deck18. Both are free for deck19.
+  const ordPubs = [...mk("deck18", "EN", 50), ...mk("deck18", "RU", 50)];
+  const polyPubs = [...mk("deck18", "EN", 3), ...mk("deck18", "RU", 4)];
+  const cooldowns = { EN: { free: true }, RU: { free: true } };
+  const coverAssetsConfig = { manifests: [{ setId: "deck19", status: "approved", supports: ["EN", "RU"] }] };
+  const res = selectNextMultiDeckWave({
+    channels, ordPubs, polyPubs, cooldowns, setIds: ["deck18", "deck19"], coverAssetsConfig,
+  });
+  assert.equal(res.setId, "deck19");
+  assert.equal(res.wave.totalVideos, 102);
+});
