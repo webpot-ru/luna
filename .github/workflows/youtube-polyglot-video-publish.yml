@@ -591,6 +591,37 @@ jobs:
             }
           '
 
+      # Campaign Polyglot workers of ONE channel run one after another, but each starts from a fresh checkout and
+      # state is merged only at finalize. Without this, the 2nd+ Polyglot of a channel is blocked by the control gate
+      # (live_video_missing_durable_registry / live_schedule_missing_calendar) because the 1st one is live but not yet
+      # in this worker's registry. Merge the already-published sibling state of THIS run (same set + support) into the
+      # ephemeral workspace only; the guard stays fully strict for every other live video.
+      - name: Download already-published sibling Polyglot state of this run
+        if: ${{ inputs.mode == 'apply' && inputs.campaign_id != '' && steps.polyglot_plan.outputs.already_published != 'true' }}
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: youtube-polyglot-${{ inputs.set_id }}-${{ inputs.support }}-*-${{ inputs.mode }}
+          path: .sibling-state
+
+      - name: Merge sibling Polyglot state into this worker workspace
+        if: ${{ inputs.mode == 'apply' && inputs.campaign_id != '' && steps.polyglot_plan.outputs.already_published != 'true' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p outputs
+          if [ -d .sibling-state ]; then
+            for d in .sibling-state/*/; do
+              [ -d "$d" ] || continue
+              if [ -f "${d}config/youtube-polyglot-published-videos.json" ]; then
+                echo "Merging sibling Polyglot state: $d"
+                node scripts/merge-youtube-publish-state.mjs --artifact-dir="${d%/}" --summary="outputs/youtube-polyglot-sibling-merge-$(basename "$d").json"
+              fi
+            done
+          else
+            echo "No sibling Polyglot artifacts yet (first Polyglot of this channel)."
+          fi
+
       - name: Audit and gate live Polyglot publication state
         if: ${{ inputs.mode == 'apply' && steps.polyglot_plan.outputs.already_published != 'true' }}
         shell: bash
