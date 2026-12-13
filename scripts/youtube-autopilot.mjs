@@ -88,24 +88,32 @@ function execText(cmd, args, cwd) {
 
 export function computeChannelCooldowns({ ordPubs, polyPubs, nowMs, cooldownHours = 24.1 }) {
   const cooldownMs = cooldownHours * 3600 * 1000;
+  const windowStartMs = nowMs - cooldownMs;
   const lastActivityBySupport = new Map();
+  const uploadedCountBySupport = new Map();
+  const standaloneThumbBySupport = new Map();
 
-  const record = (support, iso) => {
-    if (!support || !iso) return;
-    const ts = Date.parse(iso);
-    if (!Number.isFinite(ts)) return;
-    const prev = lastActivityBySupport.get(support) || 0;
-    if (ts > prev) lastActivityBySupport.set(support, ts);
+  const recordRow = (row) => {
+    const support = row?.supportLang;
+    if (!support) return;
+    const upMs = row.uploadedAt ? Date.parse(row.uploadedAt) : NaN;
+    const thMs = row.thumbnailUploadedAt ? Date.parse(row.thumbnailUploadedAt) : NaN;
+    if (Number.isFinite(upMs)) {
+      if (upMs > (lastActivityBySupport.get(support) || 0)) lastActivityBySupport.set(support, upMs);
+      if (upMs >= windowStartMs) {
+        uploadedCountBySupport.set(support, (uploadedCountBySupport.get(support) || 0) + 1);
+      }
+    }
+    if (Number.isFinite(thMs)) {
+      if (thMs > (lastActivityBySupport.get(support) || 0)) lastActivityBySupport.set(support, thMs);
+      if (thMs >= windowStartMs && (!Number.isFinite(upMs) || Math.abs(thMs - upMs) > 3600_000)) {
+        standaloneThumbBySupport.set(support, true);
+      }
+    }
   };
 
-  for (const row of ordPubs || []) {
-    record(row.supportLang, row.uploadedAt);
-    record(row.supportLang, row.thumbnailUploadedAt);
-  }
-  for (const row of polyPubs || []) {
-    record(row.supportLang, row.uploadedAt);
-    record(row.supportLang, row.thumbnailUploadedAt);
-  }
+  for (const row of ordPubs || []) recordRow(row);
+  for (const row of polyPubs || []) recordRow(row);
 
   const result = {};
   for (const [support, lastMs] of lastActivityBySupport.entries()) {
@@ -115,6 +123,8 @@ export function computeChannelCooldowns({ ordPubs, polyPubs, nowMs, cooldownHour
       opensAt: new Date(opensAtMs).toISOString(),
       free: nowMs >= opensAtMs,
       waitMinutes: nowMs >= opensAtMs ? 0 : Math.ceil((opensAtMs - nowMs) / 60000),
+      uploadedInWindow: uploadedCountBySupport.get(support) || 0,
+      standaloneThumbInWindow: Boolean(standaloneThumbBySupport.get(support)),
     };
   }
   return result;
@@ -207,18 +217,30 @@ export function selectBestCampaignWave({
     const polyLeft = Math.max(0, expectedPolyglotPerDeck - donePoly - claimedPoly);
     if (ordLeft === 0 && polyLeft === 0) continue;
 
-    let cd = { free: true, waitMinutes: 0, opensAt: null };
+    let cd = { free: true, waitMinutes: 0, opensAt: null, uploadedInWindow: 0, standaloneThumbInWindow: false };
+    let usedInWindow = 0;
+    let hasStandaloneThumb = false;
     for (const l of allLangs) {
       const c = cooldowns[l];
-      if (c && !c.free && c.waitMinutes > cd.waitMinutes) cd = c;
+      if (!c) continue;
+      if (!c.free && c.waitMinutes > cd.waitMinutes) cd = c;
+      usedInWindow += c.uploadedInWindow ?? (c.free ? 0 : confirmedDailyLimit);
+      if (c.standaloneThumbInWindow) hasStandaloneThumb = true;
     }
     const confirmed = ch.customThumbnailUploadAllowed === true;
 
     let wantPoly = 0;
     let wantOrd = 0;
+    let eligibleNow = cd.free;
     if (confirmed) {
-      wantPoly = polyLeft;
-      wantOrd = Math.min(ordLeft, Math.max(0, confirmedDailyLimit - wantPoly));
+      // Confirmed channels have a rolling 24h budget (default 100 videos/day with inline thumbnails),
+      // except after a standalone thumbnail-only batch where we wait for the full cooldown window.
+      const remainingBudget = hasStandaloneThumb
+        ? 0
+        : (cd.free ? confirmedDailyLimit : Math.max(0, confirmedDailyLimit - usedInWindow));
+      eligibleNow = remainingBudget > 0;
+      wantPoly = Math.min(polyLeft, remainingBudget);
+      wantOrd = Math.min(ordLeft, Math.max(0, remainingBudget - wantPoly));
     } else {
       wantPoly = Math.min(1, polyLeft);
       wantOrd = Math.min(ordLeft, Math.max(0, unconfirmedDailyLimit - wantPoly));
@@ -226,7 +248,7 @@ export function selectBestCampaignWave({
 
     if (wantOrd === 0 && wantPoly === 0) continue;
 
-    if (!cd.free) {
+    if (!eligibleNow) {
       waiting.push({ support, confirmed, ordLeft, polyLeft, wantOrd, wantPoly, opensAt: cd.opensAt, waitMinutes: cd.waitMinutes });
       continue;
     }
@@ -377,11 +399,19 @@ export function selectNextRecoveryWave({
       const chInfo = channelBySupport.get(row.supportLang);
       if (!chInfo) continue;
       let free = true;
+      let usedInWindow = 0;
+      let hasStandaloneThumb = false;
       for (const l of chInfo.allLangs) {
-        if (cooldowns[l] && !cooldowns[l].free) free = false;
+        const c = cooldowns[l];
+        if (!c) continue;
+        if (!c.free) free = false;
+        usedInWindow += c.uploadedInWindow ?? (c.free ? 0 : confirmedDailyLimit);
+        if (c.standaloneThumbInWindow) hasStandaloneThumb = true;
       }
-      if (!free) continue;
-      const limit = chInfo.confirmed ? confirmedDailyLimit : unconfirmedDailyLimit;
+      const limit = chInfo.confirmed
+        ? (hasStandaloneThumb ? 0 : (free ? confirmedDailyLimit : Math.max(0, confirmedDailyLimit - usedInWindow)))
+        : (free ? unconfirmedDailyLimit : 0);
+      if (limit <= 0) continue;
       const used = perSupportCount.get(row.supportLang) || 0;
       if (used >= limit) continue;
       perSupportCount.set(row.supportLang, used + 1);
@@ -456,25 +486,54 @@ export function selectNextMultiDeckWave({
   unconfirmedDailyLimit = 10,
   confirmedDailyLimit = 100,
 }) {
+  // Track per-channel deck completion so unconfirmed channels advance to deckQueue
+  // as soon as they finish every earlier deck (50+4), without needing custom covers.
+  const isChannelDeckComplete = (ch, targetSetId) => {
+    const allLangs = ch.supportLangs || [canonicalSupportForChannel(ch)];
+    let doneOrd = 0;
+    let donePoly = 0;
+    for (const r of ordPubs || []) {
+      if (r.setId === targetSetId && !(r.publicationStatus || "").includes("deleted") && allLangs.includes(r.supportLang)) {
+        doneOrd++;
+      }
+    }
+    for (const r of polyPubs || []) {
+      if (r.setId === targetSetId && !(r.publicationStatus || "").includes("deleted") && allLangs.includes(r.supportLang)) {
+        donePoly++;
+      }
+    }
+    return doneOrd >= expectedOrdinaryPerDeck && donePoly >= expectedPolyglotPerDeck;
+  };
+
   let primaryWaiting = [];
   let best = null;
   for (let idx = 0; idx < (setIds || []).length; idx++) {
     const setId = setIds[idx];
     if (!setId) continue;
-    // Secondary decks require local deck JSON and approved cover manifests for confirmed channels.
+    // Secondary decks require local deck JSON.
     if (idx > 0 && repoDir && !fs.existsSync(path.join(repoDir, `data/decks/${setId}.json`))) continue;
     const covered = approvedSupportsForSet(coverAssetsConfig, setId);
-    if (idx > 0 && covered.size === 0) continue;
 
-    // For lookahead decks (idx > 0), only run confirmed channels whose covers are approved,
-    // so confirmed channels advance ahead while unconfirmed channels finish earlier decks first.
+    // For lookahead decks (idx > 0):
+    // - Confirmed channels require approved custom covers for that deck.
+    // - Unconfirmed channels use first_frame_auto and advance once they have completed all earlier decks.
     const eligibleChannels = (channels || []).filter((ch) => {
       const support = canonicalSupportForChannel(ch);
       const confirmed = ch.customThumbnailUploadAllowed === true;
-      if (idx > 0 && !confirmed) return false;
-      if (confirmed && covered.size > 0 && !covered.has(support)) return false;
+      if (idx > 0) {
+        if (confirmed) {
+          if (!covered.has(support)) return false;
+        } else {
+          for (let prevIdx = 0; prevIdx < idx; prevIdx++) {
+            if (!isChannelDeckComplete(ch, setIds[prevIdx])) return false;
+          }
+        }
+      } else if (confirmed && covered.size > 0 && !covered.has(support)) {
+        return false;
+      }
       return true;
     });
+    if (eligibleChannels.length === 0) continue;
 
     const { wave, waiting } = selectBestCampaignWave({
       channels: eligibleChannels,
