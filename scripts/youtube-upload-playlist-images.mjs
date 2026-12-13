@@ -322,7 +322,17 @@ function selectCandidates({ manifest, supports, playlistKeys, limitPerChannel, p
       };
     })
     .filter((row) => row.playlistId);
-  if (supportSet.size) rows = rows.filter((row) => supportSet.has(String(row.channelKey || "").toLowerCase()));
+  if (supportSet.size) {
+    const expandedSupportSet = new Set(supportSet);
+    for (const s of supportSet) {
+      if (s.includes("-")) expandedSupportSet.add(s.split("-")[0]);
+    }
+    rows = rows.filter((row) => {
+      const chKey = String(row.channelKey || "").toLowerCase();
+      const sLang = String(row.supportLang || "").toLowerCase();
+      return expandedSupportSet.has(chKey) || expandedSupportSet.has(sLang);
+    });
+  }
   if (keySet.size) rows = rows.filter((row) => keySet.has(row.playlistKey));
   if (skipUploaded) {
     rows = rows.filter((row) => {
