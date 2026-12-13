@@ -3,6 +3,7 @@ import test from "node:test";
 
 import {
   canAutoRerunThumbnailPersist,
+  canAutoResumePartialReconciliation,
   canonicalSupportForChannel,
   computeChannelCooldowns,
   inspectGithubRuns,
@@ -308,4 +309,58 @@ test("selectNextPlaylistImageBatch picks first route manifest with un-uploaded p
   });
   assert.equal(res.route, "youtube-2");
   assert.equal(res.playlistCount, 115);
+});
+
+test("canAutoResumePartialReconciliation allows 1 clean partial-success recovery and blocks loops or integrity errors", () => {
+  const failedRun = {
+    workflowName: "YouTube Publication Campaign",
+    conclusion: "failure",
+    updatedAt: "2026-12-11T14:35:00.000Z",
+  };
+  const cleanCampaign = {
+    status: "reconciliation_required",
+    finalizedAt: "2026-12-11T14:33:05.000Z",
+    finalizeSummary: {
+      completedCount: 510,
+      duplicateAssignmentCount: 0,
+      duplicateVideoIdCount: 0,
+      unexpectedPublicationCount: 0,
+      receiptErrorCount: 0,
+    },
+  };
+  assert.equal(
+    canAutoResumePartialReconciliation({
+      failedRun,
+      previousCompletedRun: { conclusion: "success" },
+      campaigns: [cleanCampaign],
+    }),
+    true,
+  );
+  // Two failures in a row -> pause
+  assert.equal(
+    canAutoResumePartialReconciliation({
+      failedRun,
+      previousCompletedRun: { conclusion: "failure" },
+      campaigns: [cleanCampaign],
+    }),
+    false,
+  );
+  // Zero completed uploads -> pause
+  assert.equal(
+    canAutoResumePartialReconciliation({
+      failedRun,
+      previousCompletedRun: { conclusion: "success" },
+      campaigns: [{ ...cleanCampaign, finalizeSummary: { ...cleanCampaign.finalizeSummary, completedCount: 0 } }],
+    }),
+    false,
+  );
+  // Integrity error -> pause
+  assert.equal(
+    canAutoResumePartialReconciliation({
+      failedRun,
+      previousCompletedRun: { conclusion: "success" },
+      campaigns: [{ ...cleanCampaign, finalizeSummary: { ...cleanCampaign.finalizeSummary, duplicateVideoIdCount: 1 } }],
+    }),
+    false,
+  );
 });
