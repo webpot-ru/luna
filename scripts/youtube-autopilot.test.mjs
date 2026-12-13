@@ -9,6 +9,7 @@ import {
   inspectGithubRuns,
   selectBestCampaignWave,
   selectNextMultiDeckWave,
+  selectNextPlaylistImageBatch,
   selectNextRecoveryWave,
 } from "./youtube-autopilot.mjs";
 
@@ -279,6 +280,35 @@ test("confirmed channels use remaining 24h video budget while standalone thumbna
   assert.deepEqual(wave.supports, ["EN"]);
   assert.equal(wave.polyglotPerChannel, 3);
   assert.equal(wave.totalVideos, 3);
+});
+
+test("inspectGithubRuns watches YouTube Playlist Image Batch Set workflow", () => {
+  assert.equal(
+    inspectGithubRuns([
+      { workflowName: "YouTube Playlist Image Batch Set", status: "in_progress", conclusion: "" },
+    ]).state,
+    "busy",
+  );
+});
+
+test("selectNextPlaylistImageBatch picks first route manifest with un-uploaded playlists", () => {
+  const res = selectNextPlaylistImageBatch({
+    repoDir: process.cwd(),
+    config: {
+      playlistImageQueue: [
+        {
+          manifest: "data/youtube-playlist-covers/nl-cs-square-closeout-20261206/manifest.json",
+          route: "youtube-2",
+          supports: "CS,NL",
+        },
+      ],
+    },
+    ordPlaylists: [],
+    polyPlaylists: [],
+    validate: false,
+  });
+  assert.equal(res.route, "youtube-2");
+  assert.equal(res.playlistCount, 115);
 });
 
 test("canAutoResumePartialReconciliation allows 1 clean partial-success recovery and blocks loops or integrity errors", () => {

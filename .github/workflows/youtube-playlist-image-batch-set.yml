@@ -171,7 +171,7 @@ jobs:
     needs: playlist-image-batch
     if: ${{ always() && inputs.mode == 'apply' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     concurrency:
       group: youtube-playlist-image-state-${{ github.ref_name }}
       cancel-in-progress: false
@@ -179,11 +179,15 @@ jobs:
       contents: write
       actions: read
     steps:
-      - name: Checkout current branch
+      - name: Checkout current branch (sparse)
         uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
-          fetch-depth: 0
+          fetch-depth: 1
+          sparse-checkout: |
+            config
+            scripts
+          sparse-checkout-cone-mode: true
 
       - name: Download route state artifact
         uses: actions/download-artifact@v4
