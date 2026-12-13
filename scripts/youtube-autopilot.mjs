@@ -23,6 +23,20 @@ const WATCHED_WORKFLOWS = new Set([
 
 const LAUNCHD_LABEL = "com.lunacards.youtube-autopilot";
 
+const ACTIVE_CAMPAIGN_STATUSES = new Set([
+  "claimed",
+  "dispatching",
+  "dispatched",
+  "running",
+  "upload_accepted",
+  "reconciliation_required",
+]);
+
+const RELEASED_ASSIGNMENT_STATUSES = new Set([
+  "superseded_partial_recovery",
+  "superseded_integrated_plan",
+]);
+
 function parseArgs(argv) {
   const opts = {
     mode: "dry-run",
@@ -114,10 +128,49 @@ export function canonicalSupportForChannel(ch) {
   return langs[0] || "";
 }
 
+export function countActiveClaimedAssignments({ campaigns = [], ordPubs = [], polyPubs = [], setId }) {
+  const ordPubKeys = new Set();
+  const polyPubKeys = new Set();
+  for (const row of ordPubs || []) {
+    if (row.setId !== setId || (row.publicationStatus || "").includes("deleted")) continue;
+    if (row.supportLang && row.targetLang) ordPubKeys.add(`${row.supportLang}|${row.targetLang}`);
+  }
+  for (const row of polyPubs || []) {
+    if (row.setId !== setId || (row.publicationStatus || "").includes("deleted")) continue;
+    if (row.supportLang && row.bundleKey) polyPubKeys.add(`${row.supportLang}|${row.bundleKey}`);
+  }
+
+  const seenKeys = new Set();
+  const ordClaimed = new Map();
+  const polyClaimed = new Map();
+  for (const campaign of campaigns || []) {
+    if (campaign.setId !== setId) continue;
+    if (!ACTIVE_CAMPAIGN_STATUSES.has(String(campaign.status || "").toLowerCase())) continue;
+    for (const row of campaign.assignments || []) {
+      const status = String(row.status || "").toLowerCase();
+      if (RELEASED_ASSIGNMENT_STATUSES.has(status)) continue;
+      if (row.youtubeVideoId || row.videoId || row.youtubeVideoUrl) continue;
+      const key = row.assignmentKey || `${row.videoType}|${row.supportLang}|${row.bundleKey || row.targetLang}`;
+      if (seenKeys.has(key)) continue;
+      if (row.videoType === "polyglot") {
+        if (row.bundleKey && polyPubKeys.has(`${row.supportLang}|${row.bundleKey}`)) continue;
+        seenKeys.add(key);
+        polyClaimed.set(row.supportLang, (polyClaimed.get(row.supportLang) || 0) + 1);
+      } else {
+        if (row.targetLang && ordPubKeys.has(`${row.supportLang}|${row.targetLang}`)) continue;
+        seenKeys.add(key);
+        ordClaimed.set(row.supportLang, (ordClaimed.get(row.supportLang) || 0) + 1);
+      }
+    }
+  }
+  return { ordClaimed, polyClaimed };
+}
+
 export function selectBestCampaignWave({
   channels,
   ordPubs,
   polyPubs,
+  campaigns = [],
   cooldowns,
   setId,
   expectedOrdinaryPerDeck = 50,
@@ -137,6 +190,7 @@ export function selectBestCampaignWave({
     if ((row.publicationStatus || "").includes("deleted")) continue;
     polyDone.set(row.supportLang, (polyDone.get(row.supportLang) || 0) + 1);
   }
+  const { ordClaimed, polyClaimed } = countActiveClaimedAssignments({ campaigns, ordPubs, polyPubs, setId });
 
   const candidates = [];
   const waiting = [];
@@ -147,8 +201,10 @@ export function selectBestCampaignWave({
     const allLangs = ch.supportLangs || [support];
     const doneOrd = allLangs.reduce((sum, l) => sum + (ordDone.get(l) || 0), 0);
     const donePoly = allLangs.reduce((sum, l) => sum + (polyDone.get(l) || 0), 0);
-    const ordLeft = Math.max(0, expectedOrdinaryPerDeck - doneOrd);
-    const polyLeft = Math.max(0, expectedPolyglotPerDeck - donePoly);
+    const claimedOrd = allLangs.reduce((sum, l) => sum + (ordClaimed.get(l) || 0), 0);
+    const claimedPoly = allLangs.reduce((sum, l) => sum + (polyClaimed.get(l) || 0), 0);
+    const ordLeft = Math.max(0, expectedOrdinaryPerDeck - doneOrd - claimedOrd);
+    const polyLeft = Math.max(0, expectedPolyglotPerDeck - donePoly - claimedPoly);
     if (ordLeft === 0 && polyLeft === 0) continue;
 
     let cd = { free: true, waitMinutes: 0, opensAt: null };
@@ -261,11 +317,137 @@ export function approvedSupportsForSet(coverAssetsConfig, setId) {
   return covered;
 }
 
+export function selectNextRecoveryWave({
+  channels,
+  campaigns = [],
+  ordPubs = [],
+  polyPubs = [],
+  cooldowns = {},
+  setIds = [],
+  unconfirmedDailyLimit = 10,
+  confirmedDailyLimit = 100,
+}) {
+  const allowedSets = new Set((setIds || []).filter(Boolean));
+  const channelBySupport = new Map();
+  for (const ch of channels || []) {
+    const canonical = canonicalSupportForChannel(ch);
+    if (!canonical) continue;
+    const info = {
+      support: canonical,
+      confirmed: ch.customThumbnailUploadAllowed === true,
+      allLangs: ch.supportLangs || [canonical],
+    };
+    for (const l of info.allLangs) channelBySupport.set(l, info);
+  }
+
+  const ordPubKeys = new Set();
+  for (const row of ordPubs || []) {
+    if ((row.publicationStatus || "").includes("deleted")) continue;
+    if (row.setId && row.supportLang && row.targetLang) ordPubKeys.add(`${row.setId}|${row.supportLang}|${row.targetLang}`);
+  }
+  const polyPubKeys = new Set();
+  for (const row of polyPubs || []) {
+    if ((row.publicationStatus || "").includes("deleted")) continue;
+    if (row.setId && row.supportLang && row.bundleKey) polyPubKeys.add(`${row.setId}|${row.supportLang}|${row.bundleKey}`);
+  }
+
+  let best = null;
+  for (const campaign of campaigns || []) {
+    if (String(campaign.status || "").toLowerCase() !== "reconciliation_required") continue;
+    if (allowedSets.size > 0 && !allowedSets.has(campaign.setId)) continue;
+    if (!campaign.finalizedAt || !campaign.finalizeSummary || !campaign.manifestHash) continue;
+
+    const activeKeys = new Set(campaign.assignmentKeys || []);
+    const allMissing = (campaign.assignments || []).filter((r) => {
+      if (r.youtubeVideoId || r.videoId || r.youtubeVideoUrl) return false;
+      if (!activeKeys.has(r.assignmentKey)) return false;
+      if (String(r.status || "").includes("superseded")) return false;
+      if (r.videoType === "polyglot") {
+        if (r.bundleKey && polyPubKeys.has(`${r.setId}|${r.supportLang}|${r.bundleKey}`)) return false;
+      } else {
+        if (r.targetLang && ordPubKeys.has(`${r.setId}|${r.supportLang}|${r.targetLang}`)) return false;
+      }
+      return true;
+    });
+    if (allMissing.length === 0) continue;
+
+    const selected = [];
+    const perSupportCount = new Map();
+    for (const row of allMissing) {
+      const chInfo = channelBySupport.get(row.supportLang);
+      if (!chInfo) continue;
+      let free = true;
+      for (const l of chInfo.allLangs) {
+        if (cooldowns[l] && !cooldowns[l].free) free = false;
+      }
+      if (!free) continue;
+      const limit = chInfo.confirmed ? confirmedDailyLimit : unconfirmedDailyLimit;
+      const used = perSupportCount.get(row.supportLang) || 0;
+      if (used >= limit) continue;
+      perSupportCount.set(row.supportLang, used + 1);
+      selected.push(row);
+    }
+    if (selected.length === 0) continue;
+
+    const supports = [...new Set(selected.map((r) => r.supportLang))].sort();
+    const ordCount = selected.filter((r) => r.videoType !== "polyglot").length;
+    const polyCount = selected.filter((r) => r.videoType === "polyglot").length;
+    const recoveryKeysJson = selected.length === allMissing.length
+      ? ""
+      : JSON.stringify(selected.map((r) => r.assignmentKey));
+
+    const inputs = {
+      set_id: campaign.setId,
+      targets: "",
+      max_pages: "100",
+      persist_snapshot: "false",
+      audit_routes: "ALL",
+      audit_supports: "",
+      campaign_ordinary_per_channel: ordCount > 0 ? "1" : "0",
+      campaign_ordinary_count_overrides: "",
+      campaign_polyglot_per_channel: polyCount > 0 ? "1" : "0",
+      campaign_supports: supports.join(","),
+      campaign_schedule_start_date: "",
+      claim_campaign: "true",
+      claim_target_branch: "main",
+      claim_confirm: "CLAIM_YOUTUBE_PUBLICATION_CAMPAIGN",
+      fast_apply: "true",
+      fast_stop_on_403_or_429: "channel",
+      recovery_metadata_run_id: "",
+      edge_tts_retry_429: "true",
+      expected_assignment_count: String(selected.length),
+      fast_confirm_apply: "APPLY_YOUTUBE_PUBLICATION_CAMPAIGN",
+      fast_confirm_metadata: "USE_OPENAI_METADATA",
+      recovery_source_campaign_id: campaign.campaignId,
+      recovery_source_manifest_hash: campaign.manifestHash,
+      recovery_assignment_keys: recoveryKeysJson,
+      reuse_control_run_id: "",
+    };
+
+    authorizeFastLane({ inputs }, "refs/heads/main");
+
+    const wave = {
+      recoverySourceCampaignId: campaign.campaignId,
+      supports,
+      totalVideos: selected.length,
+      ordinaryPerChannel: ordCount > 0 ? 1 : 0,
+      ordinaryOverrides: "",
+      polyglotPerChannel: polyCount > 0 ? 1 : 0,
+      inputs,
+    };
+    if (!best || wave.totalVideos > best.wave.totalVideos) {
+      best = { setId: campaign.setId, wave };
+    }
+  }
+  return best;
+}
+
 export function selectNextMultiDeckWave({
   repoDir = "",
   channels,
   ordPubs,
   polyPubs,
+  campaigns = [],
   cooldowns,
   setIds,
   coverAssetsConfig,
@@ -298,6 +480,7 @@ export function selectNextMultiDeckWave({
       channels: eligibleChannels,
       ordPubs,
       polyPubs,
+      campaigns,
       cooldowns,
       setId,
       expectedOrdinaryPerDeck,
@@ -309,6 +492,19 @@ export function selectNextMultiDeckWave({
     // Pick the LARGEST wave across decks (ties -> earlier deck): every run costs ~1h of fixed overhead,
     // so tiny tail waves must not block big waves of the next deck.
     if (wave && (!best || wave.totalVideos > best.wave.totalVideos)) best = { setId, wave };
+  }
+  const recoveryBest = selectNextRecoveryWave({
+    channels,
+    campaigns,
+    ordPubs,
+    polyPubs,
+    cooldowns,
+    setIds,
+    unconfirmedDailyLimit,
+    confirmedDailyLimit,
+  });
+  if (recoveryBest && (!best || recoveryBest.wave.totalVideos > best.wave.totalVideos)) {
+    best = recoveryBest;
   }
   if (best) return { setId: best.setId, wave: best.wave, waiting: primaryWaiting };
   return { setId: setIds?.[0] || "", wave: null, waiting: primaryWaiting };
@@ -490,9 +686,11 @@ async function main() {
   }
   if (ghState.state === "failed" && opts.ackFailure) {
     acked[String(ghState.run.databaseId)] = new Date().toISOString();
-    fs.mkdirSync(path.dirname(ackPath), { recursive: true });
-    fs.writeFileSync(ackPath, JSON.stringify(acked, null, 2) + "\n");
-    appendLog(repoDir, { action: "ack_failure", runId: ghState.run.databaseId });
+    if (opts.mode === "apply") {
+      fs.mkdirSync(path.dirname(ackPath), { recursive: true });
+      fs.writeFileSync(ackPath, JSON.stringify(acked, null, 2) + "\n");
+      appendLog(repoDir, { action: "ack_failure", runId: ghState.run.databaseId });
+    }
   }
   if (ghState.state === "failed" && acked[String(ghState.run.databaseId)]) {
     ghState = { state: "idle", latestCompleted: ghState.run };
@@ -564,10 +762,14 @@ async function main() {
   const channels = JSON.parse(fs.readFileSync(path.join(repoDir, "config/youtube-channels.json"), "utf8")).channels || [];
   const ordPubs = readYoutubeDurableJson(path.join(repoDir, "config/youtube-published-videos.json")).publications || [];
   const polyPubs = JSON.parse(fs.readFileSync(path.join(repoDir, "config/youtube-polyglot-published-videos.json"), "utf8")).publications || [];
+  const campaignsPath = path.join(repoDir, "config/youtube-publication-campaigns.json");
+  const campaigns = fs.existsSync(campaignsPath)
+    ? (JSON.parse(fs.readFileSync(campaignsPath, "utf8")).campaigns || [])
+    : [];
   const nowMs = Date.now();
   const cooldowns = computeChannelCooldowns({ ordPubs, polyPubs, nowMs, cooldownHours: config.cooldownHours });
 
-  // 4. Priority 1: Active deck + lookahead confirmed decks from deckQueue
+  // 4. Priority 1: Active deck + lookahead confirmed decks from deckQueue (including reconciliation_required recovery)
   const coverAssetsConfig = JSON.parse(fs.readFileSync(path.join(repoDir, "config/youtube-cover-assets.json"), "utf8"));
   const setIds = [config.activeSetId, ...(config.deckQueue || [])].filter(Boolean);
   const { setId: selectedSetId, wave, waiting } = selectNextMultiDeckWave({
@@ -575,6 +777,7 @@ async function main() {
     channels,
     ordPubs,
     polyPubs,
+    campaigns,
     cooldowns,
     setIds,
     coverAssetsConfig,
@@ -588,6 +791,7 @@ async function main() {
     const summary = {
       action: opts.mode === "apply" ? "dispatch_campaign" : "plan_campaign",
       setId: selectedSetId,
+      recoverySourceCampaignId: wave.recoverySourceCampaignId || null,
       supports: wave.supports,
       totalVideos: wave.totalVideos,
       ordinaryPerChannel: wave.ordinaryPerChannel,
@@ -619,6 +823,13 @@ async function main() {
       ];
       if (wave.inputs.campaign_ordinary_count_overrides) {
         args.push("-f", `campaign_ordinary_count_overrides=${wave.inputs.campaign_ordinary_count_overrides}`);
+      }
+      if (wave.inputs.recovery_source_campaign_id) {
+        args.push("-f", `recovery_source_campaign_id=${wave.inputs.recovery_source_campaign_id}`);
+        args.push("-f", `recovery_source_manifest_hash=${wave.inputs.recovery_source_manifest_hash}`);
+      }
+      if (wave.inputs.recovery_assignment_keys) {
+        args.push("-f", `recovery_assignment_keys=${wave.inputs.recovery_assignment_keys}`);
       }
       execText("gh", args, repoDir);
       notifyMac("LunaCards Autopilot", `Dispatched ${wave.totalVideos} videos (${wave.supports.length} channels)`, config.notifyMacOS);

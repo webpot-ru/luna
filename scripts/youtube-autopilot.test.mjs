@@ -8,6 +8,7 @@ import {
   inspectGithubRuns,
   selectBestCampaignWave,
   selectNextMultiDeckWave,
+  selectNextRecoveryWave,
 } from "./youtube-autopilot.mjs";
 
 test("canonicalSupportForChannel maps multi-locale channels to canonical support codes", () => {
@@ -155,4 +156,83 @@ test("selectNextMultiDeckWave prefers the largest wave over a tiny tail of the e
   });
   assert.equal(res.setId, "deck19");
   assert.equal(res.wave.totalVideos, 108);
+});
+
+test("selectBestCampaignWave excludes assignments claimed by reconciliation_required campaigns", () => {
+  const channels = [{ supportLangs: ["DE"], customThumbnailUploadAllowed: true }];
+  const setId = "deck18";
+  const ordPubs = Array.from({ length: 50 }, (_, i) => ({ setId, supportLang: "DE", targetLang: `L${i}` }));
+  const polyPubs = [
+    { setId, supportLang: "DE", bundleKey: "b1" },
+    { setId, supportLang: "DE", bundleKey: "b2" },
+  ];
+  const campaigns = [
+    {
+      campaignId: "yt-deck18-2026-12-10-abc",
+      setId,
+      status: "reconciliation_required",
+      manifestHash: "a".repeat(64),
+      finalizedAt: "2026-12-10T10:00:00Z",
+      finalizeSummary: { completedCount: 0 },
+      assignmentKeys: ["poly|b3", "poly|b4"],
+      assignments: [
+        { assignmentKey: "poly|b3", setId, supportLang: "DE", videoType: "polyglot", bundleKey: "b3", status: "claimed" },
+        { assignmentKey: "poly|b4", setId, supportLang: "DE", videoType: "polyglot", bundleKey: "b4", status: "claimed" },
+      ],
+    },
+  ];
+  const { wave } = selectBestCampaignWave({
+    channels,
+    ordPubs,
+    polyPubs,
+    campaigns,
+    cooldowns: { DE: { free: true } },
+    setId,
+  });
+  assert.equal(wave, null);
+});
+
+test("selectNextRecoveryWave builds valid source-only fast-lane inputs for reconciliation_required tails", () => {
+  const channels = [
+    { supportLangs: ["DE"], customThumbnailUploadAllowed: true },
+    { supportLangs: ["HY"], customThumbnailUploadAllowed: true },
+  ];
+  const campaigns = [
+    {
+      campaignId: "yt-deck19-2026-12-11-18e578e17f5c",
+      setId: "deck19",
+      status: "reconciliation_required",
+      manifestHash: "b".repeat(64),
+      finalizedAt: "2026-12-11T10:00:00Z",
+      finalizeSummary: { completedCount: 1 },
+      assignmentKeys: ["poly|de1", "poly|de2", "poly|hy1"],
+      assignments: [
+        { assignmentKey: "poly|de1", setId: "deck19", supportLang: "DE", videoType: "polyglot", bundleKey: "b1", status: "claimed" },
+        { assignmentKey: "poly|de2", setId: "deck19", supportLang: "DE", videoType: "polyglot", bundleKey: "b2", status: "claimed" },
+        { assignmentKey: "poly|hy1", setId: "deck19", supportLang: "HY", videoType: "polyglot", bundleKey: "b1", status: "claimed" },
+      ],
+    },
+  ];
+  // Only DE is off cooldown -> partial recovery with explicit keys
+  const partial = selectNextRecoveryWave({
+    channels,
+    campaigns,
+    cooldowns: { DE: { free: true }, HY: { free: false, waitMinutes: 60 } },
+    setIds: ["deck18", "deck19"],
+  });
+  assert.equal(partial.setId, "deck19");
+  assert.deepEqual(partial.wave.supports, ["DE"]);
+  assert.equal(partial.wave.totalVideos, 2);
+  assert.equal(partial.wave.inputs.recovery_source_campaign_id, "yt-deck19-2026-12-11-18e578e17f5c");
+  assert.deepEqual(JSON.parse(partial.wave.inputs.recovery_assignment_keys), ["poly|de1", "poly|de2"]);
+
+  // Both off cooldown -> full recovery with empty recovery_assignment_keys
+  const full = selectNextRecoveryWave({
+    channels,
+    campaigns,
+    cooldowns: { DE: { free: true }, HY: { free: true } },
+    setIds: ["deck18", "deck19"],
+  });
+  assert.equal(full.wave.totalVideos, 3);
+  assert.equal(full.wave.inputs.recovery_assignment_keys, "");
 });
