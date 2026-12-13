@@ -579,9 +579,31 @@ export function inspectGithubRuns(runs) {
     .sort((a, b) => Date.parse(b.updatedAt || b.createdAt || 0) - Date.parse(a.updatedAt || a.createdAt || 0));
   const latestCompleted = completed[0] || null;
   if (latestCompleted && ["failure", "cancelled", "timed_out"].includes(latestCompleted.conclusion)) {
-    return { state: "failed", run: latestCompleted };
+    return { state: "failed", run: latestCompleted, previousCompleted: completed[1] || null };
   }
   return { state: "idle", latestCompleted };
+}
+
+export function canAutoResumePartialReconciliation({ failedRun, previousCompletedRun, campaigns = [] }) {
+  if (!failedRun || failedRun.workflowName !== "YouTube Publication Campaign") return false;
+  if (failedRun.conclusion !== "failure") return false;
+  // Never auto-resume two failures in a row — prevents retry loops on systemic outages.
+  if (previousCompletedRun && previousCompletedRun.conclusion !== "success") return false;
+
+  const runUpdatedMs = Date.parse(failedRun.updatedAt || failedRun.createdAt || "");
+  if (!Number.isFinite(runUpdatedMs)) return false;
+
+  return (campaigns || []).some((c) => {
+    if (String(c.status || "").toLowerCase() !== "reconciliation_required") return false;
+    const finMs = Date.parse(c.finalizedAt || "");
+    if (!Number.isFinite(finMs) || Math.abs(finMs - runUpdatedMs) > 20 * 60 * 1000) return false;
+    const s = c.finalizeSummary || {};
+    return Number(s.completedCount || 0) > 0
+      && Number(s.duplicateAssignmentCount || 0) === 0
+      && Number(s.duplicateVideoIdCount || 0) === 0
+      && Number(s.unexpectedPublicationCount || 0) === 0
+      && Number(s.receiptErrorCount || 0) === 0;
+  });
 }
 
 export function canAutoRerunThumbnailPersist(run, jobs) {
@@ -794,13 +816,45 @@ async function main() {
       }
     }
 
-    const out = { action: "paused_on_failure", failedRun: ghState.run };
-    appendLog(repoDir, out);
-    if (opts.mode === "apply") {
-      notifyMac("LunaCards Autopilot PAUSED", `Run ${ghState.run.conclusion}: ${ghState.run.workflowName} (${ghState.run.databaseId})`, config.notifyMacOS);
+    // Smart auto-resume for clean partial-success campaigns: if `finalize` succeeded with >0 uploads
+    // and zero integrity errors (`reconciliation_required`), and the prior run succeeded, resume once
+    // so `selectNextRecoveryWave` can close the remaining tail without human intervention.
+    if (config.autoResumePartialReconciliation !== false && ghState.run.workflowName === "YouTube Publication Campaign") {
+      if (!opts.noFetch) {
+        try {
+          const dirtyTracked = execText("git", ["diff", "--name-only"], repoDir);
+          const branch = execText("git", ["branch", "--show-current"], repoDir);
+          if (!dirtyTracked && branch === "main") {
+            execText("git", ["fetch", "origin", "main"], repoDir);
+            execText("git", ["merge", "--ff-only", "origin/main"], repoDir);
+          }
+        } catch {
+          // Best-effort sync before inspecting campaigns
+        }
+      }
+      const campaignsPath = path.join(repoDir, "config/youtube-publication-campaigns.json");
+      const currentCampaigns = fs.existsSync(campaignsPath)
+        ? (JSON.parse(fs.readFileSync(campaignsPath, "utf8")).campaigns || [])
+        : [];
+      if (canAutoResumePartialReconciliation({
+        failedRun: ghState.run,
+        previousCompletedRun: ghState.previousCompleted,
+        campaigns: currentCampaigns,
+      })) {
+        appendLog(repoDir, { action: "auto_resume_partial_reconciliation", runId: ghState.run.databaseId });
+        ghState = { state: "idle", latestCompleted: ghState.run };
+      }
     }
-    console.log(JSON.stringify(out, null, 2));
-    return;
+
+    if (ghState.state === "failed") {
+      const out = { action: "paused_on_failure", failedRun: ghState.run };
+      appendLog(repoDir, out);
+      if (opts.mode === "apply") {
+        notifyMac("LunaCards Autopilot PAUSED", `Run ${ghState.run.conclusion}: ${ghState.run.workflowName} (${ghState.run.databaseId})`, config.notifyMacOS);
+      }
+      console.log(JSON.stringify(out, null, 2));
+      return;
+    }
   }
 
   // 2. Sync origin/main if clean and on main (only when allowed)

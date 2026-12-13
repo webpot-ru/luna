@@ -1,0 +1,50 @@
+name: YouTube Autopilot Dispatcher
+
+on:
+  schedule:
+    # Run every 30 minutes 24/7 in GitHub Actions (works even when local Mac is off/asleep).
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview next wave without dispatching."
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: youtube-autopilot-dispatch
+  cancel-in-progress: false
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Sparse checkout autopilot scripts, configs, and decks
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            config
+            data/decks
+          sparse-checkout-cone-mode: true
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run YouTube autopilot dispatcher
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            node scripts/youtube-autopilot.mjs --dry-run --no-fetch
+          else
+            node scripts/youtube-autopilot.mjs --apply --no-fetch
+          fi
