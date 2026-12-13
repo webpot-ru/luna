@@ -672,6 +672,12 @@ function selectNextThumbnailBatch({ repoDir, config, cooldowns, ordPubs, polyPub
     const cd = cooldowns[item.support] || { free: true, waitMinutes: 0 };
     if (!cd.free) continue;
 
+    // In sparse cloud checkout (GitHub Actions dispatcher), cover JPGs are not checked out;
+    // the target youtube-thumbnail-batch-set.yml workflow runs full strict validation before upload.
+    if (process.env.GITHUB_ACTIONS === "true") {
+      return { ...item, coverCount: covers.length };
+    }
+
     // Strict local validation before recommending/dispatching
     try {
       execFileSync(
@@ -928,7 +934,13 @@ async function main() {
   const polyPlaylists = fs.existsSync(polyPlaylistsPath) ? (JSON.parse(fs.readFileSync(polyPlaylistsPath, "utf8")).playlists || []) : [];
 
   const dispatchPlaylistImages = () => {
-    const plBatch = selectNextPlaylistImageBatch({ repoDir, config, ordPlaylists, polyPlaylists });
+    const plBatch = selectNextPlaylistImageBatch({
+      repoDir,
+      config,
+      ordPlaylists,
+      polyPlaylists,
+      validate: process.env.GITHUB_ACTIONS !== "true",
+    });
     if (!plBatch) return false;
     const summary = {
       action: opts.mode === "apply" ? "dispatch_playlist_images" : "plan_playlist_images",
