@@ -236,3 +236,46 @@ test("selectNextRecoveryWave builds valid source-only fast-lane inputs for recon
   assert.equal(full.wave.totalVideos, 3);
   assert.equal(full.wave.inputs.recovery_assignment_keys, "");
 });
+
+test("selectNextMultiDeckWave advances unconfirmed channels to deckQueue once earlier deck is complete", () => {
+  const channels = [
+    { supportLangs: ["BG"], customThumbnailUploadAllowed: false },
+    { supportLangs: ["ET"], customThumbnailUploadAllowed: false },
+  ];
+  const mk = (setId, lang, n) => Array.from({ length: n }, () => ({ setId, supportLang: lang }));
+  // BG finished deck18 (50+4) -> advances to deck19 without needing custom covers; ET still has 40+4 -> stays on deck18.
+  const ordPubs = [...mk("deck18", "BG", 50), ...mk("deck18", "ET", 40)];
+  const polyPubs = [...mk("deck18", "BG", 4), ...mk("deck18", "ET", 4)];
+  const cooldowns = { BG: { free: true }, ET: { free: false, waitMinutes: 120 } };
+  const res = selectNextMultiDeckWave({
+    channels,
+    ordPubs,
+    polyPubs,
+    cooldowns,
+    setIds: ["deck18", "deck19"],
+    coverAssetsConfig: { manifests: [] },
+  });
+  assert.equal(res.setId, "deck19");
+  assert.deepEqual(res.wave.supports, ["BG"]);
+  assert.equal(res.wave.totalVideos, 10);
+});
+
+test("confirmed channels use remaining 24h video budget while standalone thumbnail batches enforce full cooldown", () => {
+  const channels = [
+    { supportLangs: ["EN"], customThumbnailUploadAllowed: true },
+    { supportLangs: ["NL"], customThumbnailUploadAllowed: true },
+  ];
+  const setId = "deck19";
+  const ordPubs = Array.from({ length: 50 }, (_, i) => ({ setId, supportLang: "EN", targetLang: `L${i}` }));
+  const polyPubs = [{ setId, supportLang: "EN", bundleKey: "b1" }];
+  // EN uploaded 1 video in last 24h (99 slots left) -> eligible for remaining 3 polyglots;
+  // NL had a standalone thumbnail batch -> blocked until cooldown expires.
+  const cooldowns = {
+    EN: { free: false, waitMinutes: 600, uploadedInWindow: 1, standaloneThumbInWindow: false },
+    NL: { free: false, waitMinutes: 600, uploadedInWindow: 0, standaloneThumbInWindow: true },
+  };
+  const { wave } = selectBestCampaignWave({ channels, ordPubs, polyPubs, cooldowns, setId });
+  assert.deepEqual(wave.supports, ["EN"]);
+  assert.equal(wave.polyglotPerChannel, 3);
+  assert.equal(wave.totalVideos, 3);
+});
