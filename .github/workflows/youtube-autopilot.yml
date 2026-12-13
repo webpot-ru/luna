@@ -1,9 +1,17 @@
 name: YouTube Autopilot Dispatcher
 
 on:
+  workflow_run:
+    # Instant chaining: as soon as any publication/thumbnail/playlist batch completes, dispatch the next wave immediately.
+    workflows:
+      - "YouTube Publication Campaign"
+      - "YouTube Thumbnail Batch Set"
+      - "YouTube Playlist Image Batch Set"
+    types:
+      - completed
   schedule:
-    # Run every 30 minutes 24/7 in GitHub Actions (works even when local Mac is off/asleep).
-    - cron: "*/30 * * * *"
+    # Off-peak backup cron (avoids :00/:30 GitHub Actions congestion) to wake up after 24h cooldown windows.
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
