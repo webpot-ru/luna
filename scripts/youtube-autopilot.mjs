@@ -19,6 +19,7 @@ const WATCHED_WORKFLOWS = new Set([
   "YouTube Publication Fast Lane (experimental)",
   "YouTube Publication Campaign",
   "YouTube Thumbnail Batch Set",
+  "YouTube Playlist Image Batch Set",
 ]);
 
 const LAUNCHD_LABEL = "com.lunacards.youtube-autopilot";
@@ -592,6 +593,45 @@ export function canAutoRerunThumbnailPersist(run, jobs) {
   return applyJob?.conclusion === "success" && Boolean(persistJob) && persistJob.conclusion !== "success";
 }
 
+export function selectNextPlaylistImageBatch({ repoDir, config, ordPlaylists = [], polyPlaylists = [], validate = true }) {
+  const uploadedIds = new Set();
+  for (const p of [...ordPlaylists, ...polyPlaylists]) {
+    if (p.playlistImage?.status === "uploaded" || p.playlistImage?.imageId) {
+      const id = p.youtube_playlist_id || p.youtubePlaylistId;
+      if (id) uploadedIds.add(id);
+    }
+  }
+
+  for (const item of config.playlistImageQueue || []) {
+    const manifestFull = path.join(repoDir, item.manifest);
+    if (!fs.existsSync(manifestFull)) continue;
+
+    const manifest = JSON.parse(fs.readFileSync(manifestFull, "utf8"));
+    const records = (manifest.records || []).filter((r) => !item.route || r.route === item.route);
+    const remainingMissing = records.filter((r) => r.playlistId && !uploadedIds.has(r.playlistId));
+    if (remainingMissing.length === 0) continue;
+
+    if (validate) {
+      try {
+        execFileSync(
+          process.execPath,
+          [
+            "scripts/youtube-upload-playlist-images.mjs",
+            `--manifest=${item.manifest}`,
+            `--supports=${item.supports}`,
+            `--output-dir=outputs/youtube-autopilot-playlist-plan/${item.route}`,
+          ],
+          { cwd: repoDir, stdio: ["ignore", "pipe", "pipe"] },
+        );
+      } catch {
+        continue;
+      }
+    }
+    return { ...item, playlistCount: remainingMissing.length };
+  }
+  return null;
+}
+
 function selectNextThumbnailBatch({ repoDir, config, cooldowns, ordPubs, polyPubs }) {
   const videoThumbSet = new Map();
   for (const r of [...ordPubs, ...polyPubs]) {
@@ -828,6 +868,82 @@ async function main() {
   const nowMs = Date.now();
   const cooldowns = computeChannelCooldowns({ ordPubs, polyPubs, nowMs, cooldownHours: config.cooldownHours });
 
+  const ordPlaylistsPath = path.join(repoDir, "config/youtube-playlists.json");
+  const polyPlaylistsPath = path.join(repoDir, "config/youtube-polyglot-playlists.json");
+  const ordPlaylists = fs.existsSync(ordPlaylistsPath) ? (JSON.parse(fs.readFileSync(ordPlaylistsPath, "utf8")).playlists || []) : [];
+  const polyPlaylists = fs.existsSync(polyPlaylistsPath) ? (JSON.parse(fs.readFileSync(polyPlaylistsPath, "utf8")).playlists || []) : [];
+
+  const dispatchPlaylistImages = () => {
+    const plBatch = selectNextPlaylistImageBatch({ repoDir, config, ordPlaylists, polyPlaylists });
+    if (!plBatch) return false;
+    const summary = {
+      action: opts.mode === "apply" ? "dispatch_playlist_images" : "plan_playlist_images",
+      manifest: plBatch.manifest,
+      route: plBatch.route,
+      supports: plBatch.supports,
+      playlistCount: plBatch.playlistCount,
+    };
+    if (opts.mode === "apply") {
+      execText(
+        "gh",
+        [
+          "workflow", "run", "youtube-playlist-image-batch-set.yml",
+          "--repo", config.repo, "--ref", "main",
+          "-f", "mode=apply",
+          "-f", `route=${plBatch.route}`,
+          "-f", `manifest=${plBatch.manifest}`,
+          "-f", "confirm_youtube_write=APPLY_YOUTUBE_PLAYLIST_IMAGES",
+        ],
+        repoDir,
+      );
+      notifyMac("LunaCards Autopilot", `Dispatched ${plBatch.playlistCount} playlist covers (${plBatch.supports})`, config.notifyMacOS);
+    }
+    appendLog(repoDir, summary);
+    console.log(JSON.stringify(summary, null, 2));
+    return true;
+  };
+
+  const dispatchThumbnails = (waitingCount = 0) => {
+    const thumbBatch = selectNextThumbnailBatch({ repoDir, config, cooldowns, ordPubs, polyPubs });
+    if (!thumbBatch) return false;
+    const summary = {
+      action: opts.mode === "apply" ? "dispatch_thumbnails" : "plan_thumbnails",
+      manifest: thumbBatch.manifest,
+      support: thumbBatch.support,
+      coverCount: thumbBatch.coverCount,
+      youtubeEnvironment: thumbBatch.youtubeEnvironment,
+      waitingVideoChannels: waitingCount,
+    };
+    if (opts.mode === "apply") {
+      execText(
+        "gh",
+        [
+          "workflow", "run", "youtube-thumbnail-batch-set.yml",
+          "--repo", config.repo, "--ref", "main",
+          "-f", "mode=apply",
+          "-f", `manifest_path=${thumbBatch.manifest}`,
+          "-f", `support=${thumbBatch.support}`,
+          "-f", `youtube_environment=${thumbBatch.youtubeEnvironment}`,
+          "-f", "force_reupload=false",
+          "-f", "exact_missing_only=true",
+          "-f", "confirm_youtube_write=APPLY_YOUTUBE_THUMBNAIL_BATCH",
+        ],
+        repoDir,
+      );
+      notifyMac("LunaCards Autopilot", `Dispatched ${thumbBatch.coverCount} thumbnails for ${thumbBatch.support}`, config.notifyMacOS);
+    }
+    appendLog(repoDir, summary);
+    console.log(JSON.stringify(summary, null, 2));
+    return true;
+  };
+
+  // Backfill priority: drain ready playlist-image batches and off-cooldown legacy thumbnail batches
+  // before starting new video waves so legacy covers & playlist covers never starve.
+  if (config.backfillPriority) {
+    if (dispatchPlaylistImages()) return;
+    if (dispatchThumbnails(0)) return;
+  }
+
   // 4. Priority 1: Active deck + lookahead confirmed decks from deckQueue (including reconciliation_required recovery)
   const coverAssetsConfig = JSON.parse(fs.readFileSync(path.join(repoDir, "config/youtube-cover-assets.json"), "utf8"));
   const setIds = [config.activeSetId, ...(config.deckQueue || [])].filter(Boolean);
@@ -899,40 +1015,10 @@ async function main() {
     return;
   }
 
-  // 5. Priority 2: Legacy thumbnail repair queue
-  const thumbBatch = selectNextThumbnailBatch({ repoDir, config, cooldowns, ordPubs, polyPubs });
-  if (thumbBatch) {
-    const summary = {
-      action: opts.mode === "apply" ? "dispatch_thumbnails" : "plan_thumbnails",
-      manifest: thumbBatch.manifest,
-      support: thumbBatch.support,
-      coverCount: thumbBatch.coverCount,
-      youtubeEnvironment: thumbBatch.youtubeEnvironment,
-      waitingVideoChannels: waiting.length,
-    };
-
-    if (opts.mode === "apply") {
-      execText(
-        "gh",
-        [
-          "workflow", "run", "youtube-thumbnail-batch-set.yml",
-          "--repo", config.repo, "--ref", "main",
-          "-f", "mode=apply",
-          "-f", `manifest_path=${thumbBatch.manifest}`,
-          "-f", `support=${thumbBatch.support}`,
-          "-f", `youtube_environment=${thumbBatch.youtubeEnvironment}`,
-          "-f", "force_reupload=false",
-          "-f", "exact_missing_only=true",
-          "-f", "confirm_youtube_write=APPLY_YOUTUBE_THUMBNAIL_BATCH",
-        ],
-        repoDir,
-      );
-      notifyMac("LunaCards Autopilot", `Dispatched ${thumbBatch.coverCount} thumbnails for ${thumbBatch.support}`, config.notifyMacOS);
-    }
-
-    appendLog(repoDir, summary);
-    console.log(JSON.stringify(summary, null, 2));
-    return;
+  // 5. Fallback backfill queues when backfillPriority is false
+  if (!config.backfillPriority) {
+    if (dispatchPlaylistImages()) return;
+    if (dispatchThumbnails(waiting.length)) return;
   }
 
   // 6. Nothing ready right now
