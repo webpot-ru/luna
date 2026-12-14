@@ -364,3 +364,46 @@ test("canAutoResumePartialReconciliation allows 1 clean partial-success recovery
     false,
   );
 });
+
+test("selectBestCampaignWave never mixes wantOrd=0 channels into ordinary waves (no :0 override)", () => {
+  const channels = [
+    { key: "az", supportLangs: ["AZ"], customThumbnailUploadAllowed: true },
+    { key: "de", supportLangs: ["DE"], customThumbnailUploadAllowed: true },
+    { key: "fr", supportLangs: ["FR"], customThumbnailUploadAllowed: true },
+  ];
+  // AZ has 47 remaining (4 poly + 43 ord), FR has 54 remaining (4 poly + 50 ord),
+  // DE has 4 remaining (4 poly + 0 ord) -> DE must NOT be bundled with AZ/FR as DE:0.
+  const cooldowns = {
+    AZ: { free: false, waitMinutes: 60, uploadedInWindow: 53 },
+    DE: { free: false, waitMinutes: 60, uploadedInWindow: 96 },
+    FR: { free: false, waitMinutes: 60, uploadedInWindow: 46 },
+  };
+  const res = selectBestCampaignWave({
+    channels,
+    ordPubs: [],
+    polyPubs: [],
+    cooldowns,
+    setId: "core_time_days_a1_a2",
+    confirmedDailyLimit: 100,
+  });
+  assert.ok(res.wave);
+  assert.deepEqual(res.wave.supports, ["AZ", "FR"]);
+  assert.equal(res.wave.ordinaryPerChannel, 50);
+  assert.equal(res.wave.ordinaryOverrides, "AZ:43");
+  assert.equal(res.wave.polyglotPerChannel, 4);
+
+  // When only DE (wantOrd=0, wantPoly=4) is eligible, it forms a clean polyglot-only wave with empty overrides.
+  const polyOnly = selectBestCampaignWave({
+    channels: [channels[1]],
+    ordPubs: [],
+    polyPubs: [],
+    cooldowns,
+    setId: "core_time_days_a1_a2",
+    confirmedDailyLimit: 100,
+  });
+  assert.ok(polyOnly.wave);
+  assert.deepEqual(polyOnly.wave.supports, ["DE"]);
+  assert.equal(polyOnly.wave.ordinaryPerChannel, 0);
+  assert.equal(polyOnly.wave.ordinaryOverrides, "");
+  assert.equal(polyOnly.wave.polyglotPerChannel, 4);
+});
