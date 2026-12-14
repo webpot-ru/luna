@@ -261,17 +261,19 @@ export function selectBestCampaignWave({
     return { wave: null, waiting };
   }
 
-  // Group by wantPoly because fast-lane requires a uniform campaign_polyglot_per_channel.
+  // Group by (wantPoly, hasOrd) because fast-lane requires a uniform campaign_polyglot_per_channel
+  // AND rejects :0 in campaign_ordinary_count_overrides (ordinary overrides must be within 1..50).
   const groups = new Map();
   for (const c of candidates) {
-    const list = groups.get(c.wantPoly) || [];
-    list.push(c);
-    groups.set(c.wantPoly, list);
+    const key = `${c.wantPoly}|${c.wantOrd > 0 ? 1 : 0}`;
+    const entry = groups.get(key) || { polyCount: c.wantPoly, list: [] };
+    entry.list.push(c);
+    groups.set(key, entry);
   }
 
   let bestGroup = null;
   let bestScore = -1;
-  for (const [polyCount, list] of groups.entries()) {
+  for (const { polyCount, list } of groups.values()) {
     const totalVideos = list.reduce((sum, x) => sum + x.wantOrd + x.wantPoly, 0);
     // Slight preference for closing polyglots/larger waves first.
     const score = totalVideos * 10 + polyCount;
