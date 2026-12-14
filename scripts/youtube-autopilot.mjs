@@ -601,11 +601,13 @@ export function canAutoResumePartialReconciliation({ failedRun, previousComplete
     const finMs = Date.parse(c.finalizedAt || "");
     if (!Number.isFinite(finMs) || Math.abs(finMs - runUpdatedMs) > 20 * 60 * 1000) return false;
     const s = c.finalizeSummary || {};
+    // Allow partial-success auto-resume even when failed jobs recorded receipt errors
+    // (e.g. transient Edge TTS 429 on a few channels), while still blocking zero-progress
+    // runs, duplicates, unexpected publications, and consecutive failures.
     return Number(s.completedCount || 0) > 0
       && Number(s.duplicateAssignmentCount || 0) === 0
       && Number(s.duplicateVideoIdCount || 0) === 0
-      && Number(s.unexpectedPublicationCount || 0) === 0
-      && Number(s.receiptErrorCount || 0) === 0;
+      && Number(s.unexpectedPublicationCount || 0) === 0;
   });
 }
 
