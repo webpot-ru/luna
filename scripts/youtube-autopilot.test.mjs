@@ -354,6 +354,15 @@ test("canAutoResumePartialReconciliation allows 1 clean partial-success recovery
     }),
     false,
   );
+  // Transient job receipt errors (e.g. Edge TTS 429 on a few channels) still auto-resume when integrity is clean
+  assert.equal(
+    canAutoResumePartialReconciliation({
+      failedRun,
+      previousCompletedRun: { conclusion: "success" },
+      campaigns: [{ ...cleanCampaign, finalizeSummary: { ...cleanCampaign.finalizeSummary, receiptErrorCount: 3 } }],
+    }),
+    true,
+  );
   // Integrity error -> pause
   assert.equal(
     canAutoResumePartialReconciliation({
