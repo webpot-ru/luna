@@ -1,9 +1,12 @@
 #!/usr/bin/env node
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 
 import {
   courseSetBySlug,
+  getAccessToken,
   inferPublicationFromDescription,
   isRetryableYoutubeReadStatus,
   isYoutubeDeletedTombstone,
@@ -302,4 +305,44 @@ assert.equal(reviewed.reviewedNonProduct, true);
 const productionCourseLinks = JSON.parse(fs.readFileSync(new URL("../config/video-public-course-links.json", import.meta.url), "utf8"));
 assert.equal(productionCourseLinks.publishedCourseSlugBySetId.home_office_desk_a1_a2, "home-office-desk");
 assert.equal(courseSetBySlug(productionCourseLinks).get("home-office-desk"), "home_office_desk_a1_a2");
+
+{
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "luna-audit-oauth-"));
+  const clientFile = path.join(tmpDir, "client.json");
+  const tokenFile = path.join(tmpDir, "token.json");
+  fs.writeFileSync(clientFile, JSON.stringify({
+    installed: {
+      client_id: "test-client",
+      client_secret: "test-secret",
+      token_uri: "https://oauth2.googleapis.com/token",
+    },
+  }));
+  fs.writeFileSync(tokenFile, JSON.stringify({
+    refresh_token: "test-refresh",
+    access_token: "expired",
+    expires_at: 0,
+  }));
+  let calls = 0;
+  const warnings = [];
+  const token = await getAccessToken({
+    clientFile,
+    tokenFile,
+    forceRefresh: true,
+    retryBaseMs: 0,
+    maxAttempts: 4,
+    sleepImpl: async () => {},
+    warnImpl: (msg) => warnings.push(msg),
+    fetchImpl: async () => {
+      calls += 1;
+      if (calls === 1) throw new TypeError("fetch failed");
+      if (calls === 2) return { ok: false, status: 503, json: async () => ({ error: "temporarily_unavailable" }) };
+      return { ok: true, status: 200, json: async () => ({ access_token: "fresh-token", expires_in: 3600 }) };
+    },
+  });
+  assert.equal(token, "fresh-token");
+  assert.equal(calls, 3);
+  assert.equal(warnings.length, 2);
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+}
+
 console.log("youtube live publication audit classification tests passed");

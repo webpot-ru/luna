@@ -161,7 +161,16 @@ function tokenFileFor(channelRegistry, channel) {
   return path.join(defaults.tokenDir || ".local/youtube-oauth/tokens", `${channel.key}.json`);
 }
 
-async function getAccessToken({ clientFile, tokenFile, forceRefresh = false }) {
+async function getAccessToken({
+  clientFile,
+  tokenFile,
+  forceRefresh = false,
+  fetchImpl = globalThis.fetch,
+  sleepImpl = (delayMs) => new Promise((resolve) => setTimeout(resolve, delayMs)),
+  warnImpl = console.warn,
+  maxAttempts = DEFAULT_YOUTUBE_READ_ATTEMPTS,
+  retryBaseMs = DEFAULT_YOUTUBE_READ_RETRY_BASE_MS,
+}) {
   const client = loadOAuthClient(clientFile);
   const token = readJson(tokenFile, "OAuth token");
   if (!forceRefresh && token.access_token && Number(token.expires_at || 0) > Date.now() + 60_000) return token.access_token;
@@ -173,12 +182,34 @@ async function getAccessToken({ clientFile, tokenFile, forceRefresh = false }) {
     grant_type: "refresh_token",
     refresh_token: token.refresh_token,
   });
-  const response = await fetch(client.tokenUri, {
-    method: "POST",
-    headers: { "content-type": "application/x-www-form-urlencoded" },
-    body,
-  });
-  if (!response.ok) {
+  const attempts = Math.max(1, Number(maxAttempts) || DEFAULT_YOUTUBE_READ_ATTEMPTS);
+  const baseDelayMs = Math.max(0, Number(retryBaseMs) || 0);
+  let response;
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try {
+      response = await fetchImpl(client.tokenUri, {
+        method: "POST",
+        headers: { "content-type": "application/x-www-form-urlencoded" },
+        body,
+      });
+    } catch (error) {
+      if (attempt >= attempts) throw error;
+      const delayMs = baseDelayMs * (2 ** (attempt - 1));
+      warnImpl(
+        `[YOUTUBE_OAUTH_RETRY] OAuth token refresh attempt ${attempt}/${attempts} failed before response; retrying in ${delayMs}ms: ${boundedErrorMessage(error)}`,
+      );
+      await sleepImpl(delayMs);
+      continue;
+    }
+    if (response.ok) break;
+    if (isRetryableYoutubeReadStatus(response.status) && attempt < attempts) {
+      const delayMs = baseDelayMs * (2 ** (attempt - 1));
+      warnImpl(
+        `[YOUTUBE_OAUTH_RETRY] OAuth token refresh attempt ${attempt}/${attempts} returned HTTP ${response.status}; retrying in ${delayMs}ms.`,
+      );
+      await sleepImpl(delayMs);
+      continue;
+    }
     let reason = "unclassified";
     try {
       const payload = await response.json();
@@ -873,6 +904,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 export {
   courseSetBySlug,
   earliestAuditWindowStart,
+  getAccessToken,
   inferPublicationFromDescription,
   isRetryableYoutubeReadStatus,
   isYoutubeDeletedTombstone,
