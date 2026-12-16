@@ -1,0 +1,1350 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T21:51:24.418Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_practical_action_verbs_a1_a2",
+  "inputs": {
+    "supports": "HY,IT,NL",
+    "supportCount": 3,
+    "ordinarySupportCount": 3,
+    "polyglotSupportCount": 0,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 5,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 0,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-16T21:51:23.864Z",
+    "snapshotAgeMinutes": 0.009233333333333333,
+    "playlistDiscoveryGeneratedAt": "2026-12-16T21:51:24.222Z",
+    "playlistDiscoveryAgeMinutes": 0.003266666666666667,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "b2b1ad5792ff0a1d21e5c83b17dddf9e030151361ce16d437ecad6dbfe63cb4d"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "116863bc14d56f2a32d8a90b486d90733f1b5d80475c53c47dcfcf88495000b2"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "5afe600f5c64bde30009a59e7150ec5adaccd5e5fecf9d94d4dcaac953559e63"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "15feacac1cfeef117d0132eab859489796a6222aadfa662ade91001f13c4275c"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "8683612577886e81c018a38813489b25f9d465dc737420442ada7c9d62426fec"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_practical_action_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "af55e78d9aeae44893daa77ac111426f81d5436529d8dc543e43e8d274f0e870"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "3c16e97bdf241606a115dee191c2578e8d9131471e539bad46d3352dda1afa9d"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "96e3c0d20e95fcafced5482b69bd6f0bfa5629e3e4b8b9194ef86391b125378b"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "2ba7c01f031bb282aa28b87755575fe541ffa4d41fcfb1b27295541820c28aef"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 7,
+    "supportCount": 3,
+    "scheduledSupportCount": 3,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 15,
+    "polyglotCount": 0,
+    "fullPolyglotCount": 0,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 15,
+    "firstPublishAt": "2027-01-23T19:30:00.000Z",
+    "lastPublishAt": "2027-01-25T04:30:00.000Z",
+    "customThumbnailCount": 15,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 15,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 0,
+      "youtube-2": 5,
+      "youtube-3": 0,
+      "youtube-4": 10,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 15,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4385,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 750,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 750,
+    "estimatedGeneralQuotaUnitsMaximum": 1500,
+    "estimatedQuotaUnitsMaximum": 1515,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 5,
+        "estimatedPlaylistItemInsertUnits": 250,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 250,
+        "estimatedGeneralQuotaUnitsMaximum": 500,
+        "estimatedQuotaUnitsMaximum": 505
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 10,
+        "estimatedPlaylistItemInsertUnits": 500,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 500,
+        "estimatedGeneralQuotaUnitsMaximum": 1000,
+        "estimatedQuotaUnitsMaximum": 1010
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 3,
+    "directGeminiRequestsCampaignRouteBatchSize5": 3,
+    "directGeminiRequestsCampaignWideBatchSize5": 3,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 3,
+    "metadataMaximumOpenAiAttempts": 3,
+    "metadataMaximumDirectGeminiAttempts": 6,
+    "metadataMaximumVectorEngineAttempts": 9,
+    "metadataMaximumProviderAttempts": 18,
+    "renderJobCount": 15,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 36,
+      "ordinaryRequestsPerSupportMaximum": 222,
+      "ordinaryRequestsMaximum": 666,
+      "polyglotRequestsMaximum": 0,
+      "totalRequestsMaximum": 666,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_practical_action_verbs_a1_a2|HY|TE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|HY|TH: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|HY|TL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|HY|TR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|IT|TA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|IT|TE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|IT|TH: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HY",
+      "targetLang": "TA",
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TA",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TA|hy",
+      "publishAt": "2027-01-24T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-24",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "hy|2027-01-24T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hy__HY__LunaCardsArmenian/TA__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "51f51c0f9e36040a10398264d06972ce8a28eb4d7743239fb7c09326e117a3c6"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HY__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLIfG7HgzqKBI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Թամիլերեն A1: Everyday: բառ",
+        "description": "Սովորում ենք Թամիլերեն։ Դասի թեման է՝ FlashcardsLuna։ Լսեք կրողների արտասանությունը և կրկնեք բառերը դադարների ժամանակ: Վերջում ձեզ սպասում է ինտերակտիվ մինի-թեստ: Մարզեք հավաքածուները անվճար մեր կայքում",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HY",
+      "targetLang": "TE",
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TE",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TE|hy",
+      "publishAt": "2027-01-24T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-24",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "hy|2027-01-24T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hy__HY__LunaCardsArmenian/TE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "74b61ce6a1c4d8846352b21d800f74e01999ed6f49387dd212328a09df04354f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HY__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLZIFfNsXh2oY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Թելուգու A1: Everyday: բառ",
+        "description": "Սովորում ենք Թելուգու։ Դասի թեման է՝ FlashcardsLuna։ Լսեք կրողների արտասանությունը և կրկնեք բառերը դադարների ժամանակ: Վերջում ձեզ սպասում է ինտերակտիվ մինի-թեստ: Մարզեք հավաքածուները անվճար մեր կայքում",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HY",
+      "targetLang": "TH",
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TH",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TH|hy",
+      "publishAt": "2027-01-24T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-24",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "hy|2027-01-24T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hy__HY__LunaCardsArmenian/TH__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "e7ec49f203eafa5108d7662bd06ba633c00c29cd2d39e347977ba767a3cc3267"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HY__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLGzGLXvBCh5I",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Թայերեն A1: Everyday: բառ",
+        "description": "Սովորում ենք Թայերեն։ Դասի թեման է՝ FlashcardsLuna։ Լսեք կրողների արտասանությունը և կրկնեք բառերը դադարների ժամանակ: Վերջում ձեզ սպասում է ինտերակտիվ մինի-թեստ: Մարզեք հավաքածուները անվճար մեր կայքում",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HY",
+      "targetLang": "TL",
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TL",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TL|hy",
+      "publishAt": "2027-01-24T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-24",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "hy|2027-01-24T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hy__HY__LunaCardsArmenian/TL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "01b681f3ecae2b9dc6b75bed9d80dee9b3afb3245140869aabfa1856c0d0ca5d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HY__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLSom9z_AudTE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Ֆիլիպիներեն A1: Everyday: բառ",
+        "description": "Սովորում ենք Ֆիլիպիներեն։ Դասի թեման է՝ FlashcardsLuna։ Լսեք կրողների արտասանությունը և կրկնեք բառերը դադարների ժամանակ: Վերջում ձեզ սպասում է ինտերակտիվ մինի-թեստ: Մարզեք հավաքածուները անվճար մեր կայքում",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HY",
+      "targetLang": "TR",
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TR",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HY|TR|hy",
+      "publishAt": "2027-01-25T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-25",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "hy|2027-01-25T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-26T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-28T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-01T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-24T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hy__HY__LunaCardsArmenian/TR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "a47a6b61d443c8ca509300d36141b970464eb60e3face656bdf57b2823b5e6b3"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HY__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLLwGv_9Oxo9U",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Թուրքերեն A1: Everyday: բառ",
+        "description": "Սովորում ենք Թուրքերեն։ Դասի թեման է՝ FlashcardsLuna։ Լսեք կրողների արտասանությունը և կրկնեք բառերը դադարների ժամանակ: Վերջում ձեզ սպասում է ինտերակտիվ մինի-թեստ: Մարզեք հավաքածուները անվճար մեր կայքում",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "IT",
+      "targetLang": "TA",
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TA",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TA|it",
+      "publishAt": "2027-01-23T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-23",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "it|2027-01-23T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/it__IT__LunaCardsItaliano/TA__Tamil/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "a43fd7886b3225deff2fc2ba977e5f62abdcf10fa488814ad90e6bb5daf5599c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "IT__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJs74k25N8f0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tamil A1: Everyday: parole",
+        "description": "Impariamo il Tamil. Argomento della lezione: FlashcardsLuna. Ascolta attentamente la pronuncia dei madrelingua e ripeti le parole durante le pause. Alla fine ti aspetta un mini-test interattivo! Esercitati gratis con i mazzi sul nostro sito",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "IT",
+      "targetLang": "TE",
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TE",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TE|it",
+      "publishAt": "2027-01-24T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-24",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "it|2027-01-24T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/it__IT__LunaCardsItaliano/TE__Telugu/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "884bfcc2fb57512459e94a792d3d29b25de75f947bfcaf4758a6bf6419afd951"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "IT__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLCyGuktMWmew",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: Everyday: parole",
+        "description": "Impariamo il Telugu. Argomento della lezione: FlashcardsLuna. Ascolta attentamente la pronuncia dei madrelingua e ripeti le parole durante le pause. Alla fine ti aspetta un mini-test interattivo! Esercitati gratis con i mazzi sul nostro sito",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "IT",
+      "targetLang": "TH",
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TH",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TH|it",
+      "publishAt": "2027-01-24T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-24",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "it|2027-01-24T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/it__IT__LunaCardsItaliano/TH__Thailandese/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "33c9874355b99143a8f51fa0e2a4a4a8f637867b890af99ab42002b8cb17b156"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "IT__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLH1ZMlTtIsGE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thailandese A1: Everyday: parole",
+        "description": "Impariamo il Thailandese. Argomento della lezione: FlashcardsLuna. Ascolta attentamente la pronuncia dei madrelingua e ripeti le parole durante le pause. Alla fine ti aspetta un mini-test interattivo! Esercitati gratis con i mazzi sul nostro sito",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "IT",
+      "targetLang": "TL",
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TL",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TL|it",
+      "publishAt": "2027-01-24T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-24",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "it|2027-01-24T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/it__IT__LunaCardsItaliano/TL__Filippino/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "1d385135bc68066d8857c438e67465500a7994cd9c6037d16aba3b53d11ecd0c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "IT__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLBUZ66VO9UbY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filippino A1: Everyday: parole",
+        "description": "Impariamo il Filippino. Argomento della lezione: FlashcardsLuna. Ascolta attentamente la pronuncia dei madrelingua e ripeti le parole durante le pause. Alla fine ti aspetta un mini-test interattivo! Esercitati gratis con i mazzi sul nostro sito",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "IT",
+      "targetLang": "TR",
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TR",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|IT|TR|it",
+      "publishAt": "2027-01-24T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-24",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "it|2027-01-24T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/it__IT__LunaCardsItaliano/TR__Turco/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "f101877fa931d56f53e7399370894bb55f8677e86fa66421bb79acc1683aa42c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "IT__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYexkALtClNU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turco A1: Everyday: parole",
+        "description": "Impariamo il Turco. Argomento della lezione: FlashcardsLuna. Ascolta attentamente la pronuncia dei madrelingua e ripeti le parole durante le pause. Alla fine ti aspetta un mini-test interattivo! Esercitati gratis con i mazzi sul nostro sito",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "NL",
+      "targetLang": "TA",
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TA",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TA|nl",
+      "publishAt": "2027-01-23T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-23",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "nl|2027-01-23T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/nl__NL__LunaCardsNederlands/TA__Tamil/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "91496ee4ce3fff64ab8c13dee680a3d8af9342b05a53da53706fdb9f082ce859"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "NL__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHSZ7YMaA1PU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tamil A1: woordenschat en uitspraak",
+        "description": "FlashcardsLuna-video's voor Nederlandstaligen die Tamil leren: flashcards, uitspraak, pauzes om te herhalen en korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "NL",
+      "targetLang": "TE",
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TE",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TE|nl",
+      "publishAt": "2027-01-23T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-23",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "nl|2027-01-23T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/nl__NL__LunaCardsNederlands/TE__Telugu/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "2b3d5873b73122c74d1a4cbf5ade9207b21d47480bf84515ada0287f4ed919f5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "NL__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHYMPgMEbx4Q",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: woordenschat en uitspraak",
+        "description": "FlashcardsLuna-video's voor Nederlandstaligen die Telugu leren: flashcards, uitspraak, pauzes om te herhalen en korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "NL",
+      "targetLang": "TH",
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TH",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TH|nl",
+      "publishAt": "2027-01-24T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-24",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "nl|2027-01-24T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/nl__NL__LunaCardsNederlands/TH__Thai/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "0544c0ea3d2e79df852648be0f6dddc84e7f0b3385bc39d180d9911ba57a7fd5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "NL__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLCdpTYcF5e3Y",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thai A1: woordenschat en uitspraak",
+        "description": "FlashcardsLuna-video's voor Nederlandstaligen die Thai leren: flashcards, uitspraak, pauzes om te herhalen en korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "NL",
+      "targetLang": "TL",
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TL",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TL|nl",
+      "publishAt": "2027-01-24T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-24",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "nl|2027-01-24T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/nl__NL__LunaCardsNederlands/TL__Filipijns/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "83869fd6a43feb62d8141f603d783365f70e101ffd17e63567e6613f99a66349"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "NL__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLUhUqWcjir94",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipijns A1: woordenschat en uitspraak",
+        "description": "FlashcardsLuna-video's voor Nederlandstaligen die Filipijns leren: flashcards, uitspraak, pauzes om te herhalen en korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "NL",
+      "targetLang": "TR",
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TR",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|NL|TR|nl",
+      "publishAt": "2027-01-24T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-24",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "nl|2027-01-24T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/nl__NL__LunaCardsNederlands/TR__Turks/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-20261213/manifest.json",
+        "sha256": "396a179e9c9d4a504138ff152b324b3eb382728ce5cfdea665823d3b1dfe1139"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "NL__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLLgjzMmgIyls",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turks A1: woordenschat en uitspraak",
+        "description": "FlashcardsLuna-video's voor Nederlandstaligen die Turks leren: flashcards, uitspraak, pauzes om te herhalen en korte mini-tests.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T21:51:24.222Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_practical_action_verbs_a1_a2-2026-12-16-805a6e151406",
+  "manifestHash": "af0b1a0c29080dceced8f5d25aa0cf1799151885660c72458844ff399dcf4316"
+}
