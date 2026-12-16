@@ -1,0 +1,2102 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T16:26:51.264Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_question_words_a1",
+  "inputs": {
+    "supports": "CS,DE,HY,IT,NL,PL,VI",
+    "supportCount": 7,
+    "ordinarySupportCount": 0,
+    "polyglotSupportCount": 7,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 0,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 3,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-16T16:26:50.720Z",
+    "snapshotAgeMinutes": 0.009066666666666667,
+    "playlistDiscoveryGeneratedAt": "2026-12-16T16:26:51.074Z",
+    "playlistDiscoveryAgeMinutes": 0.0031666666666666666,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "9a89c458751f1dddf7de5d7a923a81ebbb4a7080d889a233f290081f4b53d51e"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "fa356fec1ce765c8080e73560d1afcc9a98899e3b917c1915daaf4bfaa8e6324"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "9068cf967364172f883149163ea7345df0750aa5b27189ec19b5730eeb8f6af4"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "15feacac1cfeef117d0132eab859489796a6222aadfa662ade91001f13c4275c"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "8683612577886e81c018a38813489b25f9d465dc737420442ada7c9d62426fec"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_question_words_a1.json",
+        "exists": true,
+        "sha256": "33948f6e48988beb5fb70a65de9b433dce2a97624eec7b575a3c35e4f9125f29"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "3c16e97bdf241606a115dee191c2578e8d9131471e539bad46d3352dda1afa9d"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "96e3c0d20e95fcafced5482b69bd6f0bfa5629e3e4b8b9194ef86391b125378b"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "fb68529f50cec5bcf8661391f1d1d92c5c3e3a611bc4b6db65dfa0163e268b77"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 4,
+    "supportCount": 7,
+    "scheduledSupportCount": 7,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 0,
+    "polyglotCount": 21,
+    "fullPolyglotCount": 21,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 21,
+    "firstPublishAt": "2027-01-23T07:30:00.000Z",
+    "lastPublishAt": "2027-01-26T07:30:00.000Z",
+    "customThumbnailCount": 21,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 21,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 3,
+      "youtube-2": 12,
+      "youtube-3": 0,
+      "youtube-4": 6,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 21,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4379,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 1050,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 1050,
+    "estimatedGeneralQuotaUnitsMaximum": 2100,
+    "estimatedQuotaUnitsMaximum": 2121,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 3,
+        "estimatedPlaylistItemInsertUnits": 150,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 150,
+        "estimatedGeneralQuotaUnitsMaximum": 300,
+        "estimatedQuotaUnitsMaximum": 303
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 12,
+        "estimatedPlaylistItemInsertUnits": 600,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 600,
+        "estimatedGeneralQuotaUnitsMaximum": 1200,
+        "estimatedQuotaUnitsMaximum": 1212
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 6,
+        "estimatedPlaylistItemInsertUnits": 300,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 300,
+        "estimatedGeneralQuotaUnitsMaximum": 600,
+        "estimatedQuotaUnitsMaximum": 606
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 21,
+    "directGeminiRequestsCampaignRouteBatchSize5": 6,
+    "directGeminiRequestsCampaignWideBatchSize5": 5,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 6,
+    "metadataMaximumOpenAiAttempts": 6,
+    "metadataMaximumDirectGeminiAttempts": 12,
+    "metadataMaximumVectorEngineAttempts": 13,
+    "metadataMaximumProviderAttempts": 31,
+    "renderJobCount": 21,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 18,
+      "ordinaryRequestsPerSupportMaximum": 19,
+      "ordinaryRequestsMaximum": 0,
+      "polyglotRequestsMaximum": 1806,
+      "totalRequestsMaximum": 1806,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "polyglot|core_question_words_a1|DE|east_asia_core|69af08ca98ea|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_question_words_a1|HY|romance_core|f34a59a474f1|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_question_words_a1|HY|east_asia_core|69af08ca98ea|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_question_words_a1|HY|slavic_core|93d499d62441|full: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "CS",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_cs-CZ-VlastaNeural",
+        "supportLang": "CS"
+      },
+      "channelKey": "cs",
+      "youtubeChannelId": "UCgPMgF6HAG8mOqYRnIG65hQ",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:CS:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_question_words_a1|CS|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|CS|romance_core|full|cs",
+      "publishAt": "2027-01-24T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Prague",
+      "localDate": "2027-01-24",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "cs|2027-01-24T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/cs__CS__LunaCardsCesky/CS__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "0dd99ee6acca933d79d6652e1688738f4436a348094f03070004a9f8817e7db9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__CS__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLdHDsdN53Mv4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: španělština, francouzština, italština, portugalština",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: španělština, francouzština, italština, portugalština. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "CS",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_cs-CZ-VlastaNeural",
+        "supportLang": "CS"
+      },
+      "channelKey": "cs",
+      "youtubeChannelId": "UCgPMgF6HAG8mOqYRnIG65hQ",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:CS:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_question_words_a1|CS|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|CS|east_asia_core|full|cs",
+      "publishAt": "2027-01-24T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Prague",
+      "localDate": "2027-01-24",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "cs|2027-01-24T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/cs__CS__LunaCardsCesky/CS__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "bfb9b14a5e62eb4134b0102f65d534ba3d4370968715b4aaf09724f76cc2bb2b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__CS__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLBoFmP00_BZI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: čínština, japonština, korejština",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: čínština, japonština, korejština. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "CS",
+      "targetLang": "RU,PL,SK,BG",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "SK",
+        "BG"
+      ],
+      "targetLangsCsv": "RU,PL,SK,BG",
+      "targetLangsHash": "68ca88a08548",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_cs-CZ-VlastaNeural",
+        "supportLang": "CS"
+      },
+      "channelKey": "cs",
+      "youtubeChannelId": "UCgPMgF6HAG8mOqYRnIG65hQ",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:CS:slavic_core:68ca88a08548:full",
+      "assignmentKey": "polyglot|core_question_words_a1|CS|slavic_core|68ca88a08548|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|CS|slavic_core|full|cs",
+      "publishAt": "2027-01-24T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Prague",
+      "localDate": "2027-01-24",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "cs|2027-01-24T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/cs__CS__LunaCardsCesky/CS__slavic_core__68ca88a08548__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "5c2aa18852f04e6f068fb8a1f7484e91bb2eeed70a3cf1fd06df053126927aa8"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__CS__slavic-core__68ca88a08548",
+        "youtubePlaylistId": "PLaWGbx2RCQvk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: ruština, polština, slovenština, bulharština",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: ruština, polština, slovenština, bulharština. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "DE",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_de-DE-KatjaNeural",
+        "supportLang": "DE"
+      },
+      "channelKey": "de",
+      "youtubeChannelId": "UCxWOoYT2yaJze-nCX55Cpgw",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_question_words_a1:DE:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_question_words_a1|DE|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|DE|romance_core|full|de",
+      "publishAt": "2027-01-23T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Berlin",
+      "localDate": "2027-01-23",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "de|2027-01-23T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/de__DE__LunaCardsDeutsch/DE__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "7a8c7391dba6b42dc374905bbd83d3720aab730b78d426ec5e3d46b8d79c3183"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__DE__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLFCYj_l3O6x8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglott-Modus: Spanisch, Französisch, Italienisch, Portugiesisch",
+        "description": "FlashcardsLuna: Playlist für den Polyglott-Modus. Lerne mehrere Sprachen gleichzeitig: Spanisch, Französisch, Italienisch, Portugiesisch. Thematische Decks, Karten, Aussprache und Wiederholung. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "DE",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_de-DE-KatjaNeural",
+        "supportLang": "DE"
+      },
+      "channelKey": "de",
+      "youtubeChannelId": "UCxWOoYT2yaJze-nCX55Cpgw",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_question_words_a1:DE:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_question_words_a1|DE|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|DE|east_asia_core|full|de",
+      "publishAt": "2027-01-23T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Berlin",
+      "localDate": "2027-01-23",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "de|2027-01-23T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/de__DE__LunaCardsDeutsch/DE__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "1f0de7721af64a69d845e70b3106d5a302f4eccd0dfde4b52c9da8777ffc4ea8"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__DE__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLDF_BBUp4ZPw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglott-Modus: Chinesisch, Japanisch, Koreanisch",
+        "description": "FlashcardsLuna: Playlist für den Polyglott-Modus. Lerne mehrere Sprachen gleichzeitig: Chinesisch, Japanisch, Koreanisch. Thematische Decks, Karten, Aussprache und Wiederholung. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "DE",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_de-DE-KatjaNeural",
+        "supportLang": "DE"
+      },
+      "channelKey": "de",
+      "youtubeChannelId": "UCxWOoYT2yaJze-nCX55Cpgw",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_question_words_a1:DE:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_question_words_a1|DE|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|DE|slavic_core|full|de",
+      "publishAt": "2027-01-23T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Berlin",
+      "localDate": "2027-01-23",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "de|2027-01-23T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/de__DE__LunaCardsDeutsch/DE__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "f6a9851547d836dfcecafd1e19c6809f47a12cd8b0e4c8edd26e2299c4100536"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__DE__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLQNWswdPGlys",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglott-Modus: Russisch, Polnisch, Tschechisch, Slowakisch",
+        "description": "FlashcardsLuna: Playlist für den Polyglott-Modus. Lerne mehrere Sprachen gleichzeitig: Russisch, Polnisch, Tschechisch, Slowakisch. Thematische Decks, Karten, Aussprache und Wiederholung. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "HY",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "polyglotKey": "polyglot:core_question_words_a1:HY:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_question_words_a1|HY|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|HY|romance_core|full|hy",
+      "publishAt": "2027-01-23T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-23",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "hy|2027-01-23T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/hy__HY__LunaCardsArmenian/HY__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "b4aa112ed3f3e796865dce84d6c90c2ae67dc88589c35c5d90f51f7681e195c2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__HY__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLNNG4atqK29E",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: իսպաներեն, ֆրանսերեն, իտալերեն, պորտուգալերեն",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: իսպաներեն, ֆրանսերեն, իտալերեն, պորտուգալերեն. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "HY",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "polyglotKey": "polyglot:core_question_words_a1:HY:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_question_words_a1|HY|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|HY|east_asia_core|full|hy",
+      "publishAt": "2027-01-24T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-24",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "hy|2027-01-24T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/hy__HY__LunaCardsArmenian/HY__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "7baeba304a01dd7c043e10ac0f68d76dd0272906f5982e87239b7310f422d84d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__HY__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLSVAd7Udis6I",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: չինարեն, ճապոներեն, կորեերեն",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: չինարեն, ճապոներեն, կորեերեն. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "HY",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "polyglotKey": "polyglot:core_question_words_a1:HY:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_question_words_a1|HY|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|HY|slavic_core|full|hy",
+      "publishAt": "2027-01-24T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Asia/Yerevan",
+      "localDate": "2027-01-24",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "hy|2027-01-24T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/hy__HY__LunaCardsArmenian/HY__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "fab7053cd3919b84b1c829221e79694d7419d413398e09c0756bfe78a83d447f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__HY__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLCi_UeDggzIs",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: ռուսերեն, լեհերեն, չեխերեն, սլովակերեն",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: ռուսերեն, լեհերեն, չեխերեն, սլովակերեն. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "IT",
+      "targetLang": "ES,FR,PT,EN",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "PT",
+        "EN"
+      ],
+      "targetLangsCsv": "ES,FR,PT,EN",
+      "targetLangsHash": "485042fedf7f",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "polyglotKey": "polyglot:core_question_words_a1:IT:romance_core:485042fedf7f:full",
+      "assignmentKey": "polyglot|core_question_words_a1|IT|romance_core|485042fedf7f|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|IT|romance_core|full|it",
+      "publishAt": "2027-01-23T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-23",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "it|2027-01-23T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/it__IT__LunaCardsItaliano/IT__romance_core__485042fedf7f__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "4e72f615f4447ed7c7d93f88e21834858a18b16e377ef3a88a99dd4be209f4b7"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__IT__romance-core__485042fedf7f",
+        "youtubePlaylistId": "PLYKawjwO_Jp0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: spagnolo, francese, portoghese, inglese",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: spagnolo, francese, portoghese, inglese. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "IT",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "polyglotKey": "polyglot:core_question_words_a1:IT:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_question_words_a1|IT|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|IT|east_asia_core|full|it",
+      "publishAt": "2027-01-23T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-23",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "it|2027-01-23T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/it__IT__LunaCardsItaliano/IT__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "e1ea32b9eba104067c219a73afcde629f68d68cbdebd09276488c7dcb92a828e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__IT__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLdhiYbZqOB3M",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: cinese, giapponese, coreano",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: cinese, giapponese, coreano. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "IT",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_it-IT-IsabellaNeural",
+        "supportLang": "IT"
+      },
+      "channelKey": "it",
+      "youtubeChannelId": "UCOFZxCVdm4FqhFgMvKsAlOw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "polyglotKey": "polyglot:core_question_words_a1:IT:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_question_words_a1|IT|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|IT|slavic_core|full|it",
+      "publishAt": "2027-01-23T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Rome",
+      "localDate": "2027-01-23",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "it|2027-01-23T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/it__IT__LunaCardsItaliano/IT__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "426131e62996abbbdcb72dfa75a3774e4fa7a8d5a82626fb2a83d80a349f3800"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__IT__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLFBhdhoA7uog",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: russo, polacco, ceco, slovacco",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: russo, polacco, ceco, slovacco. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "NL",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:NL:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_question_words_a1|NL|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|NL|romance_core|full|nl",
+      "publishAt": "2027-01-23T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-23",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "nl|2027-01-23T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/nl__NL__LunaCardsNederlands/NL__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "c75f512cee302d870d5ba300fa31553c9cfbf5c9c9f2049ad39de87aa43aad0c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__NL__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLBzLgy6kET8Q",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Spaans, Frans, Italiaans, Portugees",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Spaans, Frans, Italiaans, Portugees. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "NL",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:NL:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_question_words_a1|NL|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|NL|east_asia_core|full|nl",
+      "publishAt": "2027-01-23T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-23",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "nl|2027-01-23T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/nl__NL__LunaCardsNederlands/NL__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "156ddef3021c0d20c00f6ec1bb63a899382c7e05f59162a92b69ae95af5b9bc9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__NL__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLWxTrUNwk6Q8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Chinees, Japans, Koreaans",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Chinees, Japans, Koreaans. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "NL",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nl-NL-ColetteNeural",
+        "supportLang": "NL"
+      },
+      "channelKey": "nl",
+      "youtubeChannelId": "UCjinhTDSmgEvx0_4YNTo0Zg",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:NL:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_question_words_a1|NL|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|NL|slavic_core|full|nl",
+      "publishAt": "2027-01-23T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Amsterdam",
+      "localDate": "2027-01-23",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "nl|2027-01-23T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/nl__NL__LunaCardsNederlands/NL__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "d2d131736c23db4cb578128955bf05281b3c94f820c6d83960cb51ffd65542d9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__NL__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLVjr6JKBXlBk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Russisch, Pools, Tsjechisch, Slowaaks",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Russisch, Pools, Tsjechisch, Slowaaks. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "PL",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_pl-PL-ZofiaNeural",
+        "supportLang": "PL"
+      },
+      "channelKey": "pl",
+      "youtubeChannelId": "UCvwHEuWlEdVZ8YLVOJbigyw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:PL:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_question_words_a1|PL|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|PL|romance_core|full|pl",
+      "publishAt": "2027-01-24T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Warsaw",
+      "localDate": "2027-01-24",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "pl|2027-01-24T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/pl__PL__LunaCardsPolski/PL__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "638e94ee4258943f414b5928aa904ebd5bfe9e450a018901cf355a9a0feca899"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__PL__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLNC-PrKq9lEc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: hiszpański, francuski, włoski, portugalski",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: hiszpański, francuski, włoski, portugalski. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "PL",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_pl-PL-ZofiaNeural",
+        "supportLang": "PL"
+      },
+      "channelKey": "pl",
+      "youtubeChannelId": "UCvwHEuWlEdVZ8YLVOJbigyw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:PL:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_question_words_a1|PL|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|PL|east_asia_core|full|pl",
+      "publishAt": "2027-01-24T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Warsaw",
+      "localDate": "2027-01-24",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "pl|2027-01-24T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/pl__PL__LunaCardsPolski/PL__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "81f5ee656f5926f58ea3b120bf07d5212494743b3fbd0021699d076c8e244276"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__PL__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLL2w82Yg4Xws",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: chiński, japoński, koreański",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: chiński, japoński, koreański. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "PL",
+      "targetLang": "RU,CS,SK,BG",
+      "targetLangs": [
+        "RU",
+        "CS",
+        "SK",
+        "BG"
+      ],
+      "targetLangsCsv": "RU,CS,SK,BG",
+      "targetLangsHash": "46049b3b3e49",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_pl-PL-ZofiaNeural",
+        "supportLang": "PL"
+      },
+      "channelKey": "pl",
+      "youtubeChannelId": "UCvwHEuWlEdVZ8YLVOJbigyw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:PL:slavic_core:46049b3b3e49:full",
+      "assignmentKey": "polyglot|core_question_words_a1|PL|slavic_core|46049b3b3e49|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|PL|slavic_core|full|pl",
+      "publishAt": "2027-01-24T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-16",
+      "timeZone": "Europe/Warsaw",
+      "localDate": "2027-01-24",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "pl|2027-01-24T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/pl__PL__LunaCardsPolski/PL__slavic_core__46049b3b3e49__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "5cccbc2c9dd938d84286158a81fc5efdbdbfe758a3ec6de53c89073f6fbb5933"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__PL__slavic-core__46049b3b3e49",
+        "youtubePlaylistId": "PLbdDJ9oyqf7M",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: rosyjski, czeski, słowacki, bułgarski",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: rosyjski, czeski, słowacki, bułgarski. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "VI",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_vi-VN-HoaiMyNeural",
+        "supportLang": "VI"
+      },
+      "channelKey": "vi",
+      "youtubeChannelId": "UCuDc2oBQPppV8Br78CAiKTA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:VI:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_question_words_a1|VI|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|VI|romance_core|full|vi",
+      "publishAt": "2027-01-26T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Ho_Chi_Minh",
+      "localDate": "2027-01-26",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "vi|2027-01-26T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-27T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-29T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-02T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-25T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/vi__VI__LunaCardsTiengViet/VI__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "2f437f5062ac71f7345f37bfa78f7b51f3b90c5b70fdecdcee3acd809fb0c907"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__VI__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLH-4sdI4zKuc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Tiếng Tây Ban Nha, Tiếng Pháp, Tiếng Italy, Tiếng Bồ Đào Nha",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Tiếng Tây Ban Nha, Tiếng Pháp, Tiếng Italy, Tiếng Bồ Đào Nha. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "VI",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_vi-VN-HoaiMyNeural",
+        "supportLang": "VI"
+      },
+      "channelKey": "vi",
+      "youtubeChannelId": "UCuDc2oBQPppV8Br78CAiKTA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:VI:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_question_words_a1|VI|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|VI|east_asia_core|full|vi",
+      "publishAt": "2027-01-26T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Ho_Chi_Minh",
+      "localDate": "2027-01-26",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "vi|2027-01-26T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-27T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-29T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-02T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-25T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/vi__VI__LunaCardsTiengViet/VI__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "1ee98f96c33cac7f53d4a2eb9d7f02c27b542255c14126501812a064f1630237"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__VI__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLcVPsL_dngUs",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Tiếng Trung, Tiếng Nhật, Tiếng Hàn",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Tiếng Trung, Tiếng Nhật, Tiếng Hàn. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "VI",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_vi-VN-HoaiMyNeural",
+        "supportLang": "VI"
+      },
+      "channelKey": "vi",
+      "youtubeChannelId": "UCuDc2oBQPppV8Br78CAiKTA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:VI:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_question_words_a1|VI|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|VI|slavic_core|full|vi",
+      "publishAt": "2027-01-26T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-17",
+      "timeZone": "Asia/Ho_Chi_Minh",
+      "localDate": "2027-01-26",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "vi|2027-01-26T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-29T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-02T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-25T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-20261210/video/by-set/core_question_words_a1/polyglot/by-channel/vi__VI__LunaCardsTiengViet/VI__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-20261210/manifest.json",
+        "sha256": "ae5cddb02be3026828906e60a49e8cf2bf256758238d96fc419f5dd0bc8d09a5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__VI__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLRqITlx5vjw0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: Tiếng Nga, Tiếng Ba Lan, Tiếng Séc, Tiếng Slovak",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: Tiếng Nga, Tiếng Ba Lan, Tiếng Séc, Tiếng Slovak. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T16:26:51.074Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_question_words_a1-2026-12-16-f7225c09aae1",
+  "manifestHash": "efd42037f59f844a7806fe51e240dca297753675bebed6763a3074132f9abe69"
+}
