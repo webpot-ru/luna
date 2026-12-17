@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T06:16:34.526Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_pronouns_people_basics_a1",
+  "inputs": {
+    "supports": "DE,HY",
+    "supportCount": 2,
+    "ordinarySupportCount": 0,
+    "polyglotSupportCount": 2,
+    "ordinaryPerChannel": 0,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 2,
+    "allowPartialPolyglotTail": true,
+    "assignmentKeys": [
+      "polyglot|core_pronouns_people_basics_a1|DE|slavic_core|93d499d62441|full",
+      "polyglot|core_pronouns_people_basics_a1|DE|east_asia_core|69af08ca98ea|full",
+      "polyglot|core_pronouns_people_basics_a1|HY|east_asia_core|69af08ca98ea|full"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_pronouns_people_basics_a1-2026-12-11-76d4665082b5",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_pronouns_people_basics_a1-2026-12-11-76d4665082b5",
+      "manifestHash": "21762bee52641d75693abea682cb2095ab49177054de42589478e5934023dbd7",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-1",
+        "generatedAt": "2026-12-17T06:07:02.791Z",
+        "ageMinutes": 9.528916666666667,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      },
+      {
+        "routeKey": "youtube-4",
+        "generatedAt": "2026-12-17T06:02:04.775Z",
+        "ageMinutes": 14.49585,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "85de4c683dacc625835ea862699ec16449e502f4762ffcdf2a5897f9732871a1"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "5fdfc87d13d551a1a13262811ec4d7931c8afdba80ebeeaf1799e545f9ee22f0"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "eec9d4dd220eb6a03323e52b7d4badd7b5143cf5ac5a9997693db6ecfef88d89"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "97f7bc463c82c2f2cb54ca8110daa21af06e4a62c9fa04a3f605962668e013f1"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "d2e3adfd4a14048a9a85dd4b1916abcbe495fe7ed1219630f2f2c7947167f729"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_pronouns_people_basics_a1.json",
+        "exists": true,
+        "sha256": "63fa0078e811a080260b9899f791a20cf91b06f7e2173e5f143d721dc039886a"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "310e5899380e02a9b4bf0a24a74644004136c072bd53325fb9fbfb525baf942c"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "689f77053ac254ce207817e8285fe614bf2ca9305265f2778573d0e68b7c197a"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "529839b72d62da2215b2bd60758f5ecd09378e9e6f38453a0ca8254127039b14"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "supportCount": 2,
+    "ordinaryCount": 0,
+    "polyglotCount": 3,
+    "assignmentCount": 3,
+    "firstPublishAt": "2026-12-19T10:30:00.000Z",
+    "lastPublishAt": "2026-12-20T04:30:00.000Z",
+    "customThumbnailCount": 3,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 3,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 2,
+      "youtube-4": 1
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 3,
+    "estimatedPlaylistItemInsertUnits": 150,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 150,
+    "estimatedGeneralQuotaUnitsMaximum": 300,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 2,
+        "estimatedGeneralQuotaUnitsMaximum": 200
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 1,
+        "estimatedGeneralQuotaUnitsMaximum": 100
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [],
+  "assignments": [
+    {
+      "assignmentKey": "polyglot|core_pronouns_people_basics_a1|DE|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_pronouns_people_basics_a1|DE|slavic_core|full|de",
+      "videoType": "polyglot",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DE",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "sourceAssignmentKey": "polyglot|core_pronouns_people_basics_a1|DE|slavic_core|93d499d62441|full",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_pronouns_people_basics_a1:DE:slavic_core:93d499d62441:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_de-DE-KatjaNeural",
+        "supportLang": "DE"
+      },
+      "channelKey": "de",
+      "youtubeChannelId": "UCxWOoYT2yaJze-nCX55Cpgw",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-19T10:30:00.000Z",
+      "localDate": "2026-12-19",
+      "localTime": "11:30",
+      "timeZone": "Europe/Berlin",
+      "slotKey": "de|2026-12-19T10:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck18-pronouns-people-de-20261201/video/by-set/core_pronouns_people_basics_a1/polyglot/by-channel/de__DE__LunaCardsDeutsch/DE__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck18-pronouns-people-de-20261201/manifest.json",
+        "sha256": "4d2e2259f21728106ac5373214949daedd308656bb8ef03e344bbf852a71c77e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__DE__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLQNWswdPGlys",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglott-Modus: Russisch, Polnisch, Tschechisch, Slowakisch",
+        "description": "FlashcardsLuna: Playlist für den Polyglott-Modus. Lerne mehrere Sprachen gleichzeitig: Russisch, Polnisch, Tschechisch, Slowakisch. Thematische Decks, Karten, Aussprache und Wiederholung. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-10T01:14:46.884Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "polyglot|core_pronouns_people_basics_a1|DE|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_pronouns_people_basics_a1|DE|east_asia_core|full|de",
+      "videoType": "polyglot",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "DE",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "sourceAssignmentKey": "polyglot|core_pronouns_people_basics_a1|DE|east_asia_core|69af08ca98ea|full",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_pronouns_people_basics_a1:DE:east_asia_core:69af08ca98ea:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_de-DE-KatjaNeural",
+        "supportLang": "DE"
+      },
+      "channelKey": "de",
+      "youtubeChannelId": "UCxWOoYT2yaJze-nCX55Cpgw",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2026-12-19T13:30:00.000Z",
+      "localDate": "2026-12-19",
+      "localTime": "14:30",
+      "timeZone": "Europe/Berlin",
+      "slotKey": "de|2026-12-19T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck18-pronouns-people-de-20261201/video/by-set/core_pronouns_people_basics_a1/polyglot/by-channel/de__DE__LunaCardsDeutsch/DE__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck18-pronouns-people-de-20261201/manifest.json",
+        "sha256": "688bf1fd8f405d2e75dafdfeee010657feaf5469a64a67630cdc7491db0bb46d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__DE__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLDF_BBUp4ZPw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglott-Modus: Chinesisch, Japanisch, Koreanisch",
+        "description": "FlashcardsLuna: Playlist für den Polyglott-Modus. Lerne mehrere Sprachen gleichzeitig: Chinesisch, Japanisch, Koreanisch. Thematische Decks, Karten, Aussprache und Wiederholung. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-10T01:14:46.884Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "polyglot|core_pronouns_people_basics_a1|HY|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_pronouns_people_basics_a1|HY|east_asia_core|full|hy",
+      "videoType": "polyglot",
+      "setId": "core_pronouns_people_basics_a1",
+      "supportLang": "HY",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "sourceAssignmentKey": "polyglot|core_pronouns_people_basics_a1|HY|east_asia_core|69af08ca98ea|full",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_pronouns_people_basics_a1:HY:east_asia_core:69af08ca98ea:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "ready",
+        "reason": "user_confirmed_ai33_generation",
+        "checkedAt": "2026-07-26",
+        "provider": "ai33",
+        "voiceId": "ai33_elevenlabs_qJBO8ZmKp4te7NTtYgzz",
+        "supportLang": "HY"
+      },
+      "channelKey": "hy",
+      "youtubeChannelId": "UC5WPu4yUJK56oyPI_g7sHRw",
+      "sourceRouteKey": "youtube-4",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "publishAt": "2026-12-20T04:30:00.000Z",
+      "localDate": "2026-12-20",
+      "localTime": "08:30",
+      "timeZone": "Asia/Yerevan",
+      "slotKey": "hy|2026-12-20T04:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck18-pronouns-people-hy-20261201/video/by-set/core_pronouns_people_basics_a1/polyglot/by-channel/hy__HY__LunaCardsArmenian/HY__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck18-pronouns-people-hy-20261201/manifest.json",
+        "sha256": "c8013c6bcc18c4775f7368ee9e789625fc501597b8a4e449109379caca5762ce"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__HY__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLSVAd7Udis6I",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: չինարեն, ճապոներեն, կորեերեն",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: չինարեն, ճապոներեն, կորեերեն. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-10T01:14:46.884Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 0
+    }
+  ],
+  "campaignId": "yt-core_pronouns_people_basics_a1-2026-12-17-f03586ae4c11",
+  "manifestHash": "175453095016d1f0228c980815802d052afbed2e691d13991a8750027a372963"
+}
