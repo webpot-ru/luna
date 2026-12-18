@@ -618,14 +618,35 @@ function earliestAuditWindowStart(publicationRegistry, { setId, channelSupportLa
   return dates[0] || "";
 }
 
-function markPotentialCurrentSetUnmatched(row, { auditWindowStart, exclusionByVideoId }) {
+// Video IDs that live in archived (history) registry files are already-known publications,
+// not unclassified uploads. Missing/unreadable archives are ignored (fail-safe: the blocker stays).
+function loadArchivedVideoIds(registryPath, registry) {
+  const ids = new Set();
+  const baseDir = path.dirname(registryPath);
+  for (const archive of registry?.publicationArchives || []) {
+    const rel = typeof archive === "string" ? archive : archive?.path;
+    if (!rel) continue;
+    const file = path.resolve(baseDir, rel);
+    if (!fs.existsSync(file)) continue;
+    let parsed;
+    try { parsed = JSON.parse(fs.readFileSync(file, "utf8")); } catch { continue; }
+    const rows = Array.isArray(parsed) ? parsed : (Array.isArray(parsed?.publications) ? parsed.publications : Object.values(parsed?.publications || {}));
+    for (const row of rows) if (isActivePublication(row)) ids.add(String(row.youtubeVideoId));
+  }
+  return ids;
+}
+
+function markPotentialCurrentSetUnmatched(row, { auditWindowStart, exclusionByVideoId, archivedVideoIds = new Set() }) {
   const exclusion = exclusionByVideoId.get(row.youtubeVideoId);
+  const archived = archivedVideoIds.has(String(row.youtubeVideoId));
   row.auditWindowStart = auditWindowStart || "";
   row.reviewedNonProduct = Boolean(exclusion);
   row.reviewReason = exclusion?.reason || "";
+  row.knownInArchivedRegistry = archived;
   const statusReturned = String(row.youtubeStatus?.uploadStatus || "").toLowerCase() !== "not_returned";
   row.potentialCurrentSet = Boolean(
     !exclusion
+    && !archived
     && statusReturned
     && auditWindowStart
     && Number.isFinite(Date.parse(row.uploadedAt || ""))
@@ -668,7 +689,7 @@ function markDuplicateAssignmentRowsNonPersistable(rows) {
   }
 }
 
-async function auditSupport({ options, channelRegistry, publicationRegistry, courseSetLookup, exclusionByVideoId, supportLang }) {
+async function auditSupport({ options, channelRegistry, publicationRegistry, courseSetLookup, exclusionByVideoId, archivedVideoIds = new Set(), supportLang }) {
   const channel = findChannelForSupport(channelRegistry.channels, supportLang);
   if (!channel) fail(`No YouTube channel configured for support=${supportLang}`);
   if (!channel.channelId) fail(`Configured channel for support=${supportLang} has no channelId`);
@@ -776,7 +797,7 @@ async function auditSupport({ options, channelRegistry, publicationRegistry, cou
     matchedPublications,
   });
   for (const row of unmatchedVideos) {
-    markPotentialCurrentSetUnmatched(row, { auditWindowStart, exclusionByVideoId });
+    markPotentialCurrentSetUnmatched(row, { auditWindowStart, exclusionByVideoId, archivedVideoIds });
   }
 
   return {
@@ -827,6 +848,10 @@ async function main() {
     ? readJson(options.auditExclusions, "YouTube live-audit exclusions")
     : { entries: [] };
   const exclusionByVideoId = validateAuditExclusions(exclusions);
+  const archivedVideoIds = new Set([
+    ...loadArchivedVideoIds(options.publicationRegistry, ordinaryPublicationRegistry),
+    ...loadArchivedVideoIds(options.polyglotPublicationRegistry, polyglotPublicationRegistry),
+  ]);
 
   const supports = [...new Set(options.supports.map(normalizeCode).filter(Boolean))];
   const supportReports = [];
@@ -837,6 +862,7 @@ async function main() {
       publicationRegistry,
       courseSetLookup,
       exclusionByVideoId,
+      archivedVideoIds,
       supportLang,
     }));
   }
@@ -908,6 +934,7 @@ export {
   inferPublicationFromDescription,
   isRetryableYoutubeReadStatus,
   isYoutubeDeletedTombstone,
+  loadArchivedVideoIds,
   markPotentialCurrentSetUnmatched,
   publicationFromRegistryItem,
   readUploadPlaylistItems,

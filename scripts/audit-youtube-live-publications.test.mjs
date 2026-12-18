@@ -10,6 +10,7 @@ import {
   inferPublicationFromDescription,
   isRetryableYoutubeReadStatus,
   isYoutubeDeletedTombstone,
+  loadArchivedVideoIds,
   markPotentialCurrentSetUnmatched,
   publicationFromRegistryItem,
   readUploadPlaylistItems,
@@ -305,6 +306,35 @@ assert.equal(reviewed.reviewedNonProduct, true);
 const productionCourseLinks = JSON.parse(fs.readFileSync(new URL("../config/video-public-course-links.json", import.meta.url), "utf8"));
 assert.equal(productionCourseLinks.publishedCourseSlugBySetId.home_office_desk_a1_a2, "home-office-desk");
 assert.equal(courseSetBySlug(productionCourseLinks).get("home-office-desk"), "home_office_desk_a1_a2");
+
+{
+  // Videos known only from archived registry history must not block as unclassified recent uploads.
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "luna-audit-archive-"));
+  fs.mkdirSync(path.join(dir, "hist"));
+  fs.writeFileSync(path.join(dir, "hist", "a.json"), JSON.stringify({ publications: [
+    { youtubeVideoId: "archived-live", publicationStatus: "live_youtube_upload_detected" },
+    { youtubeVideoId: "archived-deleted", publicationStatus: "deleted_on_youtube" },
+  ] }));
+  const registryPath = path.join(dir, "reg.json");
+  const ids = loadArchivedVideoIds(registryPath, {
+    publicationArchives: [{ path: "hist/a.json" }, { path: "hist/missing.json" }],
+  });
+  assert.deepEqual([...ids], ["archived-live"]);
+  const archivedRow = markPotentialCurrentSetUnmatched({
+    youtubeVideoId: "archived-live",
+    uploadedAt: "2026-07-11T10:00:00Z",
+    youtubeStatus: { uploadStatus: "processed" },
+  }, { auditWindowStart: "2026-07-10T00:00:00Z", exclusionByVideoId: new Map(), archivedVideoIds: ids });
+  assert.equal(archivedRow.potentialCurrentSet, false);
+  assert.equal(archivedRow.knownInArchivedRegistry, true);
+  const unknownRow = markPotentialCurrentSetUnmatched({
+    youtubeVideoId: "never-seen",
+    uploadedAt: "2026-07-11T10:00:00Z",
+    youtubeStatus: { uploadStatus: "processed" },
+  }, { auditWindowStart: "2026-07-10T00:00:00Z", exclusionByVideoId: new Map(), archivedVideoIds: ids });
+  assert.equal(unknownRow.potentialCurrentSet, true);
+  fs.rmSync(dir, { recursive: true, force: true });
+}
 
 {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "luna-audit-oauth-"));
