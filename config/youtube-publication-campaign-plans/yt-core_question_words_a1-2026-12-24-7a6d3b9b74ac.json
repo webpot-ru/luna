@@ -1,0 +1,2775 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T02:55:43.516Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_question_words_a1",
+  "inputs": {
+    "supports": "FI,HI,HR,ID,KN,ML,MS,SK,SV",
+    "supportCount": 9,
+    "ordinarySupportCount": 9,
+    "polyglotSupportCount": 0,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 4,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 0,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-24T02:55:43.009Z",
+    "snapshotAgeMinutes": 0.00845,
+    "playlistDiscoveryGeneratedAt": "2026-12-24T02:55:43.338Z",
+    "playlistDiscoveryAgeMinutes": 0.0029666666666666665,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "827e936af823db6c78da81423e031d088c1dc5a199c16965bbf12bb2f8c93eb5"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "48022aed52696657e05025ec316810ea07e72a242f208d4f3d5c806d2351ef93"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "54611dda9580608ad6f929f40f02476cdf83ef0e23a08475c49b3f193144cd3c"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_question_words_a1.json",
+        "exists": true,
+        "sha256": "33948f6e48988beb5fb70a65de9b433dce2a97624eec7b575a3c35e4f9125f29"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "2507657050a176d918e5c54e2dca1b59cdb9a3a368afb0c046bbdf50798a6935"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 14,
+    "supportCount": 9,
+    "scheduledSupportCount": 9,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 36,
+    "polyglotCount": 0,
+    "fullPolyglotCount": 0,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 36,
+    "firstPublishAt": "2026-12-27T19:30:00.000Z",
+    "lastPublishAt": "2026-12-28T15:30:00.000Z",
+    "customThumbnailCount": 0,
+    "automaticThumbnailCount": 36,
+    "existingPlaylistCount": 36,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 8,
+      "youtube-2": 16,
+      "youtube-3": 4,
+      "youtube-4": 8,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 36,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4364,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 1800,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 0,
+    "estimatedGeneralQuotaUnitsMaximum": 1800,
+    "estimatedQuotaUnitsMaximum": 1836,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 8,
+        "estimatedPlaylistItemInsertUnits": 400,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 400,
+        "estimatedQuotaUnitsMaximum": 408
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 16,
+        "estimatedPlaylistItemInsertUnits": 800,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 800,
+        "estimatedQuotaUnitsMaximum": 816
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 4,
+        "estimatedPlaylistItemInsertUnits": 200,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 200,
+        "estimatedQuotaUnitsMaximum": 204
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 8,
+        "estimatedPlaylistItemInsertUnits": 400,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 400,
+        "estimatedQuotaUnitsMaximum": 408
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 9,
+    "directGeminiRequestsCampaignRouteBatchSize5": 9,
+    "directGeminiRequestsCampaignWideBatchSize5": 8,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 9,
+    "metadataMaximumOpenAiAttempts": 9,
+    "metadataMaximumDirectGeminiAttempts": 18,
+    "metadataMaximumVectorEngineAttempts": 22,
+    "metadataMaximumProviderAttempts": 49,
+    "renderJobCount": 36,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 18,
+      "ordinaryRequestsPerSupportMaximum": 95,
+      "ordinaryRequestsMaximum": 855,
+      "polyglotRequestsMaximum": 0,
+      "totalRequestsMaximum": 855,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_question_words_a1|HI|TR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|HR|TE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|HR|TH: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|HR|TL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|HR|TR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|ID|TH: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|ID|TL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|ID|TR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KN|TH: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KN|TL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KN|TR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|ML|TH: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|ML|TL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|ML|TR: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "FI",
+      "targetLang": "TE",
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|FI|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|FI|TE|fi",
+      "publishAt": "2026-12-27T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Helsinki",
+      "localDate": "2026-12-27",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "fi|2026-12-27T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "FI__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLEIZWEvdbe9Y",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Telugu: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "FI",
+      "targetLang": "TH",
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|FI|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|FI|TH|fi",
+      "publishAt": "2026-12-28T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Helsinki",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "fi|2026-12-28T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "FI__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYDHSsuxE6IU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thai A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Thai: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "FI",
+      "targetLang": "TL",
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|FI|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|FI|TL|fi",
+      "publishAt": "2026-12-28T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Helsinki",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "fi|2026-12-28T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "FI__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLCQLDDjdjbos",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipino A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Filipino: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "FI",
+      "targetLang": "TR",
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|FI|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|FI|TR|fi",
+      "publishAt": "2026-12-28T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Helsinki",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "fi|2026-12-28T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "FI__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLY2cH-7aKPQQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turkki A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Turkki: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HI",
+      "targetLang": "TE",
+      "channelKey": "hi",
+      "youtubeChannelId": "UCRWc-CxGQSN_pbC42scuQHA",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hi-IN-SwaraNeural",
+        "supportLang": "HI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HI|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HI|TE|hi",
+      "publishAt": "2026-12-28T03:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "hi|2026-12-28T03:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T03:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HI__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLc8wmwu42Tkg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "तेलुगू A1: Everyday: शब्द",
+        "description": "हम तेलुगू सीख रहे हैं। पाठ का विषय है: FlashcardsLuna। मूल उच्चारण को ध्यान से सुनें और ठहराव में शब्दों को दोहराएं। अंत में एक इंटरैक्टिव मिनी-टेस्ट आपका इंतजार कर रहा है! हमारी वेबसाइट पर मुफ़्त में अभ्यास करें",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HI",
+      "targetLang": "TH",
+      "channelKey": "hi",
+      "youtubeChannelId": "UCRWc-CxGQSN_pbC42scuQHA",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hi-IN-SwaraNeural",
+        "supportLang": "HI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HI|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HI|TH|hi",
+      "publishAt": "2026-12-28T06:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "hi|2026-12-28T06:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T06:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HI__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLaZICeLNZRAA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "थाई A1: Everyday: शब्द",
+        "description": "हम थाई सीख रहे हैं। पाठ का विषय है: FlashcardsLuna। मूल उच्चारण को ध्यान से सुनें और ठहराव में शब्दों को दोहराएं। अंत में एक इंटरैक्टिव मिनी-टेस्ट आपका इंतजार कर रहा है! हमारी वेबसाइट पर मुफ़्त में अभ्यास करें",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HI",
+      "targetLang": "TL",
+      "channelKey": "hi",
+      "youtubeChannelId": "UCRWc-CxGQSN_pbC42scuQHA",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hi-IN-SwaraNeural",
+        "supportLang": "HI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HI|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HI|TL|hi",
+      "publishAt": "2026-12-28T09:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "hi|2026-12-28T09:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T09:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HI__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLVGy_tYJcHwc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "फ़िलिपीनो A1: Everyday: शब्द",
+        "description": "हम फ़िलिपीनो सीख रहे हैं। पाठ का विषय है: FlashcardsLuna। मूल उच्चारण को ध्यान से सुनें और ठहराव में शब्दों को दोहराएं। अंत में एक इंटरैक्टिव मिनी-टेस्ट आपका इंतजार कर रहा है! हमारी वेबसाइट पर मुफ़्त में अभ्यास करें",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HI",
+      "targetLang": "TR",
+      "channelKey": "hi",
+      "youtubeChannelId": "UCRWc-CxGQSN_pbC42scuQHA",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hi-IN-SwaraNeural",
+        "supportLang": "HI"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HI|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HI|TR|hi",
+      "publishAt": "2026-12-28T12:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "hi|2026-12-28T12:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T12:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HI__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLcLfVhSJKMTU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "तुर्की A1: Everyday: शब्द",
+        "description": "हम तुर्की सीख रहे हैं। पाठ का विषय है: FlashcardsLuna। मूल उच्चारण को ध्यान से सुनें और ठहराव में शब्दों को दोहराएं। अंत में एक इंटरैक्टिव मिनी-टेस्ट आपका इंतजार कर रहा है! हमारी वेबसाइट पर मुफ़्त में अभ्यास करें",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HR",
+      "targetLang": "TE",
+      "channelKey": "hr",
+      "youtubeChannelId": "UCYUDLf-qwJLx6Z8etHxhvfg",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hr-HR-GabrijelaNeural",
+        "supportLang": "HR"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HR|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HR|TE|hr",
+      "publishAt": "2026-12-27T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Zagreb",
+      "localDate": "2026-12-27",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "hr|2026-12-27T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HR__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLRfDKqs_eMS8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Teluški A1: rječnik i izgovor",
+        "description": "FlashcardsLuna videozapisi za govornike hrvatskog koji uče Teluški: kartice, izgovor, pauze za ponavljanje i kratki mini testovi.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HR",
+      "targetLang": "TH",
+      "channelKey": "hr",
+      "youtubeChannelId": "UCYUDLf-qwJLx6Z8etHxhvfg",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hr-HR-GabrijelaNeural",
+        "supportLang": "HR"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HR|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HR|TH|hr",
+      "publishAt": "2026-12-28T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Zagreb",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "hr|2026-12-28T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HR__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLR9seJhn5KyM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tajlandski A1: rječnik i izgovor",
+        "description": "FlashcardsLuna videozapisi za govornike hrvatskog koji uče Tajlandski: kartice, izgovor, pauze za ponavljanje i kratki mini testovi.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HR",
+      "targetLang": "TL",
+      "channelKey": "hr",
+      "youtubeChannelId": "UCYUDLf-qwJLx6Z8etHxhvfg",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hr-HR-GabrijelaNeural",
+        "supportLang": "HR"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HR|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HR|TL|hr",
+      "publishAt": "2026-12-28T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Zagreb",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "hr|2026-12-28T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HR__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLfcMpT1n1-D8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipinski A1: rječnik i izgovor",
+        "description": "FlashcardsLuna videozapisi za govornike hrvatskog koji uče Filipinski: kartice, izgovor, pauze za ponavljanje i kratki mini testovi.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HR",
+      "targetLang": "TR",
+      "channelKey": "hr",
+      "youtubeChannelId": "UCYUDLf-qwJLx6Z8etHxhvfg",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hr-HR-GabrijelaNeural",
+        "supportLang": "HR"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|HR|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HR|TR|hr",
+      "publishAt": "2026-12-28T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Zagreb",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "hr|2026-12-28T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HR__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLEtAgjliRb74",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turski A1: rječnik i izgovor",
+        "description": "FlashcardsLuna videozapisi za govornike hrvatskog koji uče Turski: kartice, izgovor, pauze za ponavljanje i kratki mini testovi.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ID",
+      "targetLang": "TE",
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ID|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ID|TE|id",
+      "publishAt": "2026-12-28T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Jakarta",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "id|2026-12-28T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "ID__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdp8BJ3DjLco",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: Everyday: kata",
+        "description": "Belajar Telugu. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ID",
+      "targetLang": "TH",
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ID|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ID|TH|id",
+      "publishAt": "2026-12-28T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Jakarta",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "id|2026-12-28T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLcfNEas_mDAM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thai A1: Everyday: kata",
+        "description": "Belajar Thai. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ID",
+      "targetLang": "TL",
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ID|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ID|TL|id",
+      "publishAt": "2026-12-28T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Jakarta",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "id|2026-12-28T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdu5-e3Kibdc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipino A1: Everyday: kata",
+        "description": "Belajar Filipino. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ID",
+      "targetLang": "TR",
+      "channelKey": "id",
+      "youtubeChannelId": "UCn1USCTagnirdXvWTbADqEQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_id-ID-GadisNeural",
+        "supportLang": "ID"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ID|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ID|TR|id",
+      "publishAt": "2026-12-28T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Jakarta",
+      "localDate": "2026-12-28",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "id|2026-12-28T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ID__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJ8bNMcClD-0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turki A1: Everyday: kata",
+        "description": "Belajar Turki. Topik pelajaran: FlashcardsLuna. Dengarkan baik-baik pengucapan penutur asli dan ulangi kata-kata dalam jeda. Tes mini interaktif menanti Anda di akhir video! Latih dek kartu gratis di situs web kami",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KN",
+      "targetLang": "TE",
+      "channelKey": "kn",
+      "youtubeChannelId": "UCQwFwnfrYboBi5SzRM4hMdQ",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_kn-IN-SapnaNeural",
+        "supportLang": "KN"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KN|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KN|TE|kn",
+      "publishAt": "2026-12-28T03:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "kn|2026-12-28T03:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T03:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KN__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLDcur4ObhG9g",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ತೆಲುಗು A1: Everyday: ಪದಗಳು",
+        "description": "ನಾವು ತೆಲುಗು ಕಲಿಯುತ್ತಿದ್ದೇವೆ. ಪಾಠದ ವಿಷಯ: FlashcardsLuna. ಸ್ಥಳೀಯ ಉಚ್ಚಾರಣೆಯನ್ನು ಗಮನವಿಟ್ಟು ಕೇಳಿ ಮತ್ತು ವಿರಾಮಗಳಲ್ಲಿ ಪದಗಳನ್ನು ಪುನರಾವರ್ತಿಸಿ. ಕೊನೆಯಲ್ಲಿ ಸಂವಾದಾತ್ಮಕ ಮಿನಿ-ಟೆಸ್ಟ್ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ! ನಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಉಚಿತವಾಗಿ ಅಭ್ಯಾಸ ಮಾಡಿ",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KN",
+      "targetLang": "TH",
+      "channelKey": "kn",
+      "youtubeChannelId": "UCQwFwnfrYboBi5SzRM4hMdQ",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_kn-IN-SapnaNeural",
+        "supportLang": "KN"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KN|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KN|TH|kn",
+      "publishAt": "2026-12-28T06:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "kn|2026-12-28T06:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T06:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KN__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLPbOmNsCq4mc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ಥಾಯ್ A1: Everyday: ಪದಗಳು",
+        "description": "ನಾವು ಥಾಯ್ ಕಲಿಯುತ್ತಿದ್ದೇವೆ. ಪಾಠದ ವಿಷಯ: FlashcardsLuna. ಸ್ಥಳೀಯ ಉಚ್ಚಾರಣೆಯನ್ನು ಗಮನವಿಟ್ಟು ಕೇಳಿ ಮತ್ತು ವಿರಾಮಗಳಲ್ಲಿ ಪದಗಳನ್ನು ಪುನರಾವರ್ತಿಸಿ. ಕೊನೆಯಲ್ಲಿ ಸಂವಾದಾತ್ಮಕ ಮಿನಿ-ಟೆಸ್ಟ್ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ! ನಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಉಚಿತವಾಗಿ ಅಭ್ಯಾಸ ಮಾಡಿ",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KN",
+      "targetLang": "TL",
+      "channelKey": "kn",
+      "youtubeChannelId": "UCQwFwnfrYboBi5SzRM4hMdQ",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_kn-IN-SapnaNeural",
+        "supportLang": "KN"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KN|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KN|TL|kn",
+      "publishAt": "2026-12-28T09:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "kn|2026-12-28T09:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T09:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KN__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLBSMoWonTIwY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ಫಿಲಿಪಿನೊ A1: Everyday: ಪದಗಳು",
+        "description": "ನಾವು ಫಿಲಿಪಿನೊ ಕಲಿಯುತ್ತಿದ್ದೇವೆ. ಪಾಠದ ವಿಷಯ: FlashcardsLuna. ಸ್ಥಳೀಯ ಉಚ್ಚಾರಣೆಯನ್ನು ಗಮನವಿಟ್ಟು ಕೇಳಿ ಮತ್ತು ವಿರಾಮಗಳಲ್ಲಿ ಪದಗಳನ್ನು ಪುನರಾವರ್ತಿಸಿ. ಕೊನೆಯಲ್ಲಿ ಸಂವಾದಾತ್ಮಕ ಮಿನಿ-ಟೆಸ್ಟ್ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ! ನಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಉಚಿತವಾಗಿ ಅಭ್ಯಾಸ ಮಾಡಿ",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KN",
+      "targetLang": "TR",
+      "channelKey": "kn",
+      "youtubeChannelId": "UCQwFwnfrYboBi5SzRM4hMdQ",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_kn-IN-SapnaNeural",
+        "supportLang": "KN"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KN|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KN|TR|kn",
+      "publishAt": "2026-12-28T12:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "kn|2026-12-28T12:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T12:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KN__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLeHgkgavY3Qc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ಟರ್ಕಿಶ್ A1: Everyday: ಪದಗಳು",
+        "description": "ನಾವು ಟರ್ಕಿಶ್ ಕಲಿಯುತ್ತಿದ್ದೇವೆ. ಪಾಠದ ವಿಷಯ: FlashcardsLuna. ಸ್ಥಳೀಯ ಉಚ್ಚಾರಣೆಯನ್ನು ಗಮನವಿಟ್ಟು ಕೇಳಿ ಮತ್ತು ವಿರಾಮಗಳಲ್ಲಿ ಪದಗಳನ್ನು ಪುನರಾವರ್ತಿಸಿ. ಕೊನೆಯಲ್ಲಿ ಸಂವಾದಾತ್ಮಕ ಮಿನಿ-ಟೆಸ್ಟ್ ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿದೆ! ನಮ್ಮ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಉಚಿತವಾಗಿ ಅಭ್ಯಾಸ ಮಾಡಿ",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ML",
+      "targetLang": "TE",
+      "channelKey": "ml",
+      "youtubeChannelId": "UC9Y3EC5dqHPMqyYh4FkisXw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ml-IN-SobhanaNeural",
+        "supportLang": "ML"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ML|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ML|TE|ml",
+      "publishAt": "2026-12-28T03:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ml|2026-12-28T03:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T03:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T03:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "ML__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTbB9fkNhAm0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "തെലുങ്ക് A1: Everyday: വാക്കുകൾ",
+        "description": "നാം തെലുങ്ക് പഠിക്കുന്നു. പാഠഭാഗം: FlashcardsLuna. ഉച്ചാരണം ശ്രദ്ധാപൂർവ്വം കേൾക്കുക, ഇടവേളകളിൽ വാക്കുകൾ ആവർത്തിക്കുക. അവസാനം ഒരു ഇന്ററാക്ടീവ് മിനി-ടെസ്റ്റ് നിങ്ങൾക്കായി കാത്തിരിക്കുന്നു! ഞങ്ങളുടെ വെബ്‌സൈറ്റിൽ സൗജന്യമായി പരിശീലിക്കുക",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ML",
+      "targetLang": "TH",
+      "channelKey": "ml",
+      "youtubeChannelId": "UC9Y3EC5dqHPMqyYh4FkisXw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ml-IN-SobhanaNeural",
+        "supportLang": "ML"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ML|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ML|TH|ml",
+      "publishAt": "2026-12-28T06:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ml|2026-12-28T06:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T06:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T06:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ML__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLDfZSl_r_wJA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "തായ് A1: Everyday: വാക്കുകൾ",
+        "description": "നാം തായ് പഠിക്കുന്നു. പാഠഭാഗം: FlashcardsLuna. ഉച്ചാരണം ശ്രദ്ധാപൂർവ്വം കേൾക്കുക, ഇടവേളകളിൽ വാക്കുകൾ ആവർത്തിക്കുക. അവസാനം ഒരു ഇന്ററാക്ടീവ് മിനി-ടെസ്റ്റ് നിങ്ങൾക്കായി കാത്തിരിക്കുന്നു! ഞങ്ങളുടെ വെബ്‌സൈറ്റിൽ സൗജന്യമായി പരിശീലിക്കുക",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ML",
+      "targetLang": "TL",
+      "channelKey": "ml",
+      "youtubeChannelId": "UC9Y3EC5dqHPMqyYh4FkisXw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ml-IN-SobhanaNeural",
+        "supportLang": "ML"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ML|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ML|TL|ml",
+      "publishAt": "2026-12-28T09:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ml|2026-12-28T09:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T09:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T09:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ML__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLW21pZWWyUdI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ഫിലിപ്പിനോ A1: Everyday: വാക്കുകൾ",
+        "description": "നാം ഫിലിപ്പിനോ പഠിക്കുന്നു. പാഠഭാഗം: FlashcardsLuna. ഉച്ചാരണം ശ്രദ്ധാപൂർവ്വം കേൾക്കുക, ഇടവേളകളിൽ വാക്കുകൾ ആവർത്തിക്കുക. അവസാനം ഒരു ഇന്ററാക്ടീവ് മിനി-ടെസ്റ്റ് നിങ്ങൾക്കായി കാത്തിരിക്കുന്നു! ഞങ്ങളുടെ വെബ്‌സൈറ്റിൽ സൗജന്യമായി പരിശീലിക്കുക",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "ML",
+      "targetLang": "TR",
+      "channelKey": "ml",
+      "youtubeChannelId": "UC9Y3EC5dqHPMqyYh4FkisXw",
+      "youtubeEnvironment": "youtube-api-youtube-4",
+      "routeKey": "youtube-4",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ml-IN-SobhanaNeural",
+        "supportLang": "ML"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|ML|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|ML|TR|ml",
+      "publishAt": "2026-12-28T12:00:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kolkata",
+      "localDate": "2026-12-28",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ml|2026-12-28T12:00:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T12:00:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T12:00:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "ML__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLPviZ4LfWU5M",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ടർക്കിഷ് A1: Everyday: വാക്കുകൾ",
+        "description": "നാം ടർക്കിഷ് പഠിക്കുന്നു. പാഠഭാഗം: FlashcardsLuna. ഉച്ചാരണം ശ്രദ്ധാപൂർവ്വം കേൾക്കുക, ഇടവേളകളിൽ വാക്കുകൾ ആവർത്തിക്കുക. അവസാനം ഒരു ഇന്ററാക്ടീവ് മിനി-ടെസ്റ്റ് നിങ്ങൾക്കായി കാത്തിരിക്കുന്നു! ഞങ്ങളുടെ വെബ്‌സൈറ്റിൽ സൗജന്യമായി പരിശീലിക്കുക",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "MS",
+      "targetLang": "TE",
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|MS|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|MS|TE|ms",
+      "publishAt": "2026-12-28T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ms|2026-12-28T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "MS__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLeH6PRkUvLbw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Telugu: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "MS",
+      "targetLang": "TH",
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|MS|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|MS|TH|ms",
+      "publishAt": "2026-12-28T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "localDate": "2026-12-28",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ms|2026-12-28T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "MS__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLSCcSGX2R1aw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thai A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Thai: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "MS",
+      "targetLang": "TL",
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|MS|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|MS|TL|ms",
+      "publishAt": "2026-12-28T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "localDate": "2026-12-28",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ms|2026-12-28T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "MS__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLd98l45pB8Dg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipina A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Filipina: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "MS",
+      "targetLang": "TR",
+      "channelKey": "ms",
+      "youtubeChannelId": "UCPINbpQTI50h-zjN6jGyy7Q",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ms-MY-YasminNeural",
+        "supportLang": "MS"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|MS|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|MS|TR|ms",
+      "publishAt": "2026-12-28T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Asia/Kuala_Lumpur",
+      "localDate": "2026-12-28",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ms|2026-12-28T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "MS__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLaXsul0NSSb0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turki A1: kosa kata dan sebutan",
+        "description": "Video FlashcardsLuna untuk penutur bahasa Melayu yang belajar Turki: kad imbas, sebutan, jeda ulang sebut dan ujian mini ringkas.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SK",
+      "targetLang": "TE",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SK|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SK|TE|sk",
+      "publishAt": "2026-12-27T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2026-12-27",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "sk|2026-12-27T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLN3YUcm_cz80",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Telugčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SK",
+      "targetLang": "TH",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SK|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SK|TH|sk",
+      "publishAt": "2026-12-27T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2026-12-27",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "sk|2026-12-27T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLB4bLP5bHfHk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thajčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Thajčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SK",
+      "targetLang": "TL",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SK|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SK|TL|sk",
+      "publishAt": "2026-12-28T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "sk|2026-12-28T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLcW5uE6QVOYc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipínčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Filipínčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SK",
+      "targetLang": "TR",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SK|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SK|TR|sk",
+      "publishAt": "2026-12-28T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "sk|2026-12-28T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLDHvAkoU1lEM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turečtina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Turečtina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SV",
+      "targetLang": "TE",
+      "channelKey": "sv",
+      "youtubeChannelId": "UC1JztX4RUpFZ-x8TxQjM-4w",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sv-SE-SofieNeural",
+        "supportLang": "SV"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SV|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SV|TE|sv",
+      "publishAt": "2026-12-27T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Stockholm",
+      "localDate": "2026-12-27",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "sv|2026-12-27T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SV__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLd_HseZxwlCk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: ordförråd och uttal",
+        "description": "FlashcardsLuna-videor för svensktalande som lär sig Telugu: flashcards, uttal, pauser för upprepning och korta minitest.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SV",
+      "targetLang": "TH",
+      "channelKey": "sv",
+      "youtubeChannelId": "UC1JztX4RUpFZ-x8TxQjM-4w",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sv-SE-SofieNeural",
+        "supportLang": "SV"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SV|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SV|TH|sv",
+      "publishAt": "2026-12-27T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Stockholm",
+      "localDate": "2026-12-27",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "sv|2026-12-27T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SV__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLK7c13qIPBy4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thailändska A1: ordförråd och uttal",
+        "description": "FlashcardsLuna-videor för svensktalande som lär sig Thailändska: flashcards, uttal, pauser för upprepning och korta minitest.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SV",
+      "targetLang": "TL",
+      "channelKey": "sv",
+      "youtubeChannelId": "UC1JztX4RUpFZ-x8TxQjM-4w",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sv-SE-SofieNeural",
+        "supportLang": "SV"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SV|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SV|TL|sv",
+      "publishAt": "2026-12-28T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Stockholm",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "sv|2026-12-28T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SV__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLaeR6cAyYn-o",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filippinska A1: ordförråd och uttal",
+        "description": "FlashcardsLuna-videor för svensktalande som lär sig Filippinska: flashcards, uttal, pauser för upprepning och korta minitest.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "SV",
+      "targetLang": "TR",
+      "channelKey": "sv",
+      "youtubeChannelId": "UC1JztX4RUpFZ-x8TxQjM-4w",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sv-SE-SofieNeural",
+        "supportLang": "SV"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|SV|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|SV|TR|sv",
+      "publishAt": "2026-12-28T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Stockholm",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "sv|2026-12-28T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SV__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLcONMtthnhdo",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turkiska A1: ordförråd och uttal",
+        "description": "FlashcardsLuna-videor för svensktalande som lär sig Turkiska: flashcards, uttal, pauser för upprepning och korta minitest.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T02:55:43.338Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_question_words_a1-2026-12-24-7a6d3b9b74ac",
+  "manifestHash": "9aa4c796e3f53731f87049367d97ef10d3ef929ad29122fdf2f11eb8b8dbf99c"
+}
