@@ -1,0 +1,626 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T23:18:44.871Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_basic_verbs_a1_a2",
+  "inputs": {
+    "supports": "BG",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 0,
+    "ordinaryPerChannel": 7,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 0,
+    "allowPartialPolyglotTail": false,
+    "assignmentKeys": [
+      "ordinary|core_basic_verbs_a1_a2|BG|LV",
+      "ordinary|core_basic_verbs_a1_a2|BG|ML",
+      "ordinary|core_basic_verbs_a1_a2|BG|MS",
+      "ordinary|core_basic_verbs_a1_a2|BG|MY",
+      "ordinary|core_basic_verbs_a1_a2|BG|NE",
+      "ordinary|core_basic_verbs_a1_a2|BG|NL",
+      "ordinary|core_basic_verbs_a1_a2|BG|NO"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_basic_verbs_a1_a2-2026-12-23-9af802c408b7",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_basic_verbs_a1_a2-2026-12-23-9af802c408b7",
+      "manifestHash": "0345a8237f3c083f163b63c941da1fabb4c39c7ef71762233f90982c13026fed",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-3",
+        "generatedAt": "2026-12-24T23:10:57.776Z",
+        "ageMinutes": 7.784916666666667,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "8290b722d28cfd37632ae50f88f613030d7a56d8c1fead43abeebaab2937f50d"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "e37a1f47cdb53fd0bd4b4c9a66aed82ca0112c7da749cd64b610a841b8bce0a1"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "263b7c1681a3d925b845cc3ba5769153ab2dbff51df3868a5ad0d3bd8396499e"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_basic_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "025de3d70063cc87a45370a23bad18b5ee524cc027c0e35ba446f6055d9a20f1"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "d66ef59ba427148c8c9d1da4e23269056664cd29c4f7a990ab0260be1d047c06"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "supportCount": 1,
+    "ordinaryCount": 7,
+    "polyglotCount": 0,
+    "assignmentCount": 7,
+    "firstPublishAt": "2027-01-11T21:30:00.000Z",
+    "lastPublishAt": "2027-01-13T09:30:00.000Z",
+    "customThumbnailCount": 7,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 7,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-3": 7
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 7,
+    "estimatedPlaylistItemInsertUnits": 350,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 350,
+    "estimatedGeneralQuotaUnitsMaximum": 700,
+    "byRoute": {
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 7,
+        "estimatedGeneralQuotaUnitsMaximum": 700
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [],
+  "assignments": [
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|LV",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|LV|bg",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "BG",
+      "targetLang": "LV",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|LV",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-11T21:30:00.000Z",
+      "localDate": "2027-01-11",
+      "localTime": "23:30",
+      "timeZone": "Europe/Sofia",
+      "slotKey": "bg|2027-01-11T21:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/bg__BG__LunaCardsBulgarski/LV__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "af2a2f24c43b3c369c1f43438238f4c678ada26c4e999793d44d24c6c32679db"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__LV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLErMSq4gtklI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Латвийски A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Латвийски: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-22T09:18:24.528Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|ML",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|ML|bg",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "BG",
+      "targetLang": "ML",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|ML",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-12T09:30:00.000Z",
+      "localDate": "2027-01-12",
+      "localTime": "11:30",
+      "timeZone": "Europe/Sofia",
+      "slotKey": "bg|2027-01-12T09:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/bg__BG__LunaCardsBulgarski/ML__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "022a434f8c81f7f03d63be8f8f347b97266a092c8e1e690bf1d5e6bf9712b165"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__ML__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLaKZQRSzR_rE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Малаялам A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Малаялам: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-22T09:18:24.528Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|MS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|MS|bg",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "BG",
+      "targetLang": "MS",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|MS",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-12T12:30:00.000Z",
+      "localDate": "2027-01-12",
+      "localTime": "14:30",
+      "timeZone": "Europe/Sofia",
+      "slotKey": "bg|2027-01-12T12:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/bg__BG__LunaCardsBulgarski/MS__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "eeba4595c10e9985a6ef290de9783ced5c470459221274f58e51ed6a22b361be"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__MS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLb_w26q-319Q",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Малайски A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Малайски: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-22T09:18:24.528Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|MY",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|MY|bg",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "BG",
+      "targetLang": "MY",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|MY",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-12T15:30:00.000Z",
+      "localDate": "2027-01-12",
+      "localTime": "17:30",
+      "timeZone": "Europe/Sofia",
+      "slotKey": "bg|2027-01-12T15:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/bg__BG__LunaCardsBulgarski/MY__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "05512554e51ad89ff6fc978baaa48eb228c04b5e2c00ec9b1311be1af3ca269a"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__MY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHkewbwUD200",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Бирмански A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Бирмански: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-22T09:18:24.528Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NE|bg",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "BG",
+      "targetLang": "NE",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NE",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-12T18:30:00.000Z",
+      "localDate": "2027-01-12",
+      "localTime": "20:30",
+      "timeZone": "Europe/Sofia",
+      "slotKey": "bg|2027-01-12T18:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/bg__BG__LunaCardsBulgarski/NE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "a343d42f0346e764b9a6d05fbb0d729ded0fb0416f394febe1c932895f145184"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__NE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLIPJGvWdBKFs",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Непалски A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Непалски: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-22T09:18:24.528Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NL|bg",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "BG",
+      "targetLang": "NL",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NL",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-12T21:30:00.000Z",
+      "localDate": "2027-01-12",
+      "localTime": "23:30",
+      "timeZone": "Europe/Sofia",
+      "slotKey": "bg|2027-01-12T21:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/bg__BG__LunaCardsBulgarski/NL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "47471a260438d90f095f3d84aa8d48a7a9b291ddcfa5cc125a47bb617e744751"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__NL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLPuMMCt8yzvg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Нидерландски A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Нидерландски: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-22T09:18:24.528Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NO|bg",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "BG",
+      "targetLang": "NO",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|BG|NO",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-13T09:30:00.000Z",
+      "localDate": "2027-01-13",
+      "localTime": "11:30",
+      "timeZone": "Europe/Sofia",
+      "slotKey": "bg|2027-01-13T09:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/bg__BG__LunaCardsBulgarski/NO__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "4b29df06652c25ed581559d7cf920a2103b7dde6817edb41017fc1bb5169864c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__NO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLawjuBJhA4PY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Норвежки A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Норвежки: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-22T09:18:24.528Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    }
+  ],
+  "campaignId": "yt-core_basic_verbs_a1_a2-2026-12-24-af05e47bdab3",
+  "manifestHash": "4e9d157ace0140edd60004ed9436af5a0db5bd9fa617d4475e959e90f21c879a"
+}
