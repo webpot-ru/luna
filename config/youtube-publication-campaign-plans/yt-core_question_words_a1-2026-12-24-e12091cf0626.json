@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T15:52:39.210Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_question_words_a1",
+  "inputs": {
+    "supports": "HU",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "ordinaryPerChannel": 4,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 4,
+    "allowPartialPolyglotTail": true,
+    "assignmentKeys": [
+      "ordinary|core_question_words_a1|HU|TE",
+      "ordinary|core_question_words_a1|HU|TH",
+      "ordinary|core_question_words_a1|HU|TL",
+      "ordinary|core_question_words_a1|HU|TR",
+      "polyglot|core_question_words_a1|HU|global_europe_core|7a4233775927|full",
+      "polyglot|core_question_words_a1|HU|romance_core|f34a59a474f1|full",
+      "polyglot|core_question_words_a1|HU|slavic_core|93d499d62441|full",
+      "polyglot|core_question_words_a1|HU|east_asia_core|69af08ca98ea|full"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_question_words_a1-2026-12-23-431b59810813",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_question_words_a1-2026-12-23-431b59810813",
+      "manifestHash": "0937801eaddc3285eb68966e6a9669f47a220581305560d80bf96c6761112dec",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-2",
+        "generatedAt": "2026-12-24T15:46:16.389Z",
+        "ageMinutes": 6.38035,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "637ada19aa4fcc1434cca32ad758c365b65deae392d8fe858f814629cdad3e07"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "eab860fb2a2f9e17e37e433f62841cdf05e69e1e0a22b35176541b1ef0104581"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "26ff2e2e3ce27e7cee2969f382c96f3c08c8cccb6c283562c838036c1e51aa4f"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_question_words_a1.json",
+        "exists": true,
+        "sha256": "33948f6e48988beb5fb70a65de9b433dce2a97624eec7b575a3c35e4f9125f29"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "fab7f0655e340d13f5017480feadd598cff81a3447c7dac9db1dec3cfd97d04e"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "supportCount": 1,
+    "ordinaryCount": 4,
+    "polyglotCount": 4,
+    "assignmentCount": 8,
+    "firstPublishAt": "2027-01-25T13:30:00.000Z",
+    "lastPublishAt": "2027-01-26T16:30:00.000Z",
+    "customThumbnailCount": 8,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 8,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-2": 8
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 8,
+    "estimatedPlaylistItemInsertUnits": 400,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 400,
+    "estimatedGeneralQuotaUnitsMaximum": 800,
+    "byRoute": {
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 8,
+        "estimatedGeneralQuotaUnitsMaximum": 800
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [],
+  "assignments": [
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|HU|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HU|TE|hu",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "TE",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|HU|TE",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-25T13:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "14:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-25T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/hu__HU__LunaCardsMagyar/TE__Telugu/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "31b30153ea5134580aa5e41acefddbbe71f68faa8e187b46d996fe25178dd079"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HU__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJev40pOIukI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Telugu nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|HU|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HU|TH|hu",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "TH",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|HU|TH",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-25T16:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "17:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-25T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/hu__HU__LunaCardsMagyar/TH__Thai/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "c63182b0a1b42db3458558996bc1f3bfe835e899636cc4fa74442cbe23ae68ab"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HU__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLF--02AuyHUc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thai A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Thai nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|HU|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HU|TL|hu",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "TL",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|HU|TL",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-25T19:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "20:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-25T19:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/hu__HU__LunaCardsMagyar/TL__Filipp_n/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "6b835e5e42c9c3b5d428f30ee74ab78e12a75c6b3f6e345352ee3f3ce1d417f6"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HU__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLbonEqfyJxzc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filippínó A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Filippínó nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|HU|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|HU|TR|hu",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "TR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|HU|TR",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-25T22:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "23:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-25T22:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/hu__HU__LunaCardsMagyar/TR__T_r_k/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "293e67fef349ab70424c994d1653ba2f399414390991f008f4859e7492015831"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HU__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLFCuz0K0VcIw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Török A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Török nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "polyglot|core_question_words_a1|HU|global_europe_core|7a4233775927|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|HU|global_europe_core|full|hu",
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "sourceAssignmentKey": "polyglot|core_question_words_a1|HU|global_europe_core|7a4233775927|full",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_question_words_a1:HU:global_europe_core:7a4233775927:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-26T07:30:00.000Z",
+      "localDate": "2027-01-26",
+      "localTime": "08:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-26T07:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/polyglot/by-channel/hu__HU__LunaCardsMagyar/HU__global_europe_core__7a4233775927__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "ff99c3042cf2599f0da6fb77fcd591b40f0e31b21337ee8fb0cae39ed4f121c5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__HU__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLLVrbV16aXT0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: angol, spanyol, francia, német",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: angol, spanyol, francia, német. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "polyglot|core_question_words_a1|HU|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|HU|romance_core|full|hu",
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "sourceAssignmentKey": "polyglot|core_question_words_a1|HU|romance_core|f34a59a474f1|full",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_question_words_a1:HU:romance_core:f34a59a474f1:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-26T10:30:00.000Z",
+      "localDate": "2027-01-26",
+      "localTime": "11:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-26T10:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/polyglot/by-channel/hu__HU__LunaCardsMagyar/HU__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "febe54b1dcd9df9a698cc64281d3a9046e205ba47c92018a33ba95c0ac6118fe"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__HU__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLcaUXiflzk3g",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: spanyol, francia, olasz, portugál",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: spanyol, francia, olasz, portugál. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "polyglot|core_question_words_a1|HU|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|HU|slavic_core|full|hu",
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "sourceAssignmentKey": "polyglot|core_question_words_a1|HU|slavic_core|93d499d62441|full",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_question_words_a1:HU:slavic_core:93d499d62441:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-26T13:30:00.000Z",
+      "localDate": "2027-01-26",
+      "localTime": "14:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-26T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/polyglot/by-channel/hu__HU__LunaCardsMagyar/HU__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "111a36b1eb1ebf485f4b0336ed0190c30ac539c3d58cecb737591b863b176cba"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__HU__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLBudj2uvPegw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: orosz, lengyel, cseh, szlovák",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: orosz, lengyel, cseh, szlovák. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "polyglot|core_question_words_a1|HU|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|HU|east_asia_core|full|hu",
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "HU",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "sourceAssignmentKey": "polyglot|core_question_words_a1|HU|east_asia_core|69af08ca98ea|full",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_question_words_a1:HU:east_asia_core:69af08ca98ea:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-26T16:30:00.000Z",
+      "localDate": "2027-01-26",
+      "localTime": "17:30",
+      "timeZone": "Europe/Budapest",
+      "slotKey": "hu|2027-01-26T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/polyglot/by-channel/hu__HU__LunaCardsMagyar/HU__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "09d85989bbc8719290f80edcf25bea994c15acb5a6630d2b4115d24f1e5ee786"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__HU__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLFMw6azc3xes",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: kínai, japán, koreai",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: kínai, japán, koreai. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-21T06:05:54.947Z"
+      },
+      "status": "planned",
+      "localSlotIndex": 3
+    }
+  ],
+  "campaignId": "yt-core_question_words_a1-2026-12-24-e12091cf0626",
+  "manifestHash": "ee89084f04b8b1111bdfe34f1b614f9f2822285e43940ebd3e3df558ac269c04"
+}
