@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T17:35:56.814Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_practical_action_verbs_a1_a2",
+  "inputs": {
+    "supports": "HU",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 0,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 7,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 0,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-24T17:35:56.255Z",
+    "snapshotAgeMinutes": 0.009316666666666666,
+    "playlistDiscoveryGeneratedAt": "2026-12-24T17:35:56.623Z",
+    "playlistDiscoveryAgeMinutes": 0.003183333333333333,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "d6a458d70bf6db626509e3424909f940cd7bd404de8716c8e47458cb7113d603"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "d540ae48736fd3ddd0041d5094975552f142109c96c7a7e71222171f7f832431"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "fcb21af83eb6000aafef4d1f1e42484f6d95ef3c5d36edc45a7fa7d0c93e72ab"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_practical_action_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "af55e78d9aeae44893daa77ac111426f81d5436529d8dc543e43e8d274f0e870"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "cd32bbeb44490d93f686f9651efa6b09a54bb0a682999949f2d722a9d624b222"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 3,
+    "supportCount": 1,
+    "scheduledSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 7,
+    "polyglotCount": 0,
+    "fullPolyglotCount": 0,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 7,
+    "firstPublishAt": "2027-01-27T22:30:00.000Z",
+    "lastPublishAt": "2027-01-28T22:30:00.000Z",
+    "customThumbnailCount": 7,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 7,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 0,
+      "youtube-2": 7,
+      "youtube-3": 0,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 7,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4393,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 350,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 350,
+    "estimatedGeneralQuotaUnitsMaximum": 700,
+    "estimatedQuotaUnitsMaximum": 707,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 7,
+        "estimatedPlaylistItemInsertUnits": 350,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 350,
+        "estimatedGeneralQuotaUnitsMaximum": 700,
+        "estimatedQuotaUnitsMaximum": 707
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 2,
+    "directGeminiRequestsCampaignRouteBatchSize5": 2,
+    "directGeminiRequestsCampaignWideBatchSize5": 2,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 2,
+    "metadataMaximumOpenAiAttempts": 2,
+    "metadataMaximumDirectGeminiAttempts": 4,
+    "metadataMaximumVectorEngineAttempts": 4,
+    "metadataMaximumProviderAttempts": 10,
+    "renderJobCount": 7,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 36,
+      "ordinaryRequestsPerSupportMaximum": 296,
+      "ordinaryRequestsMaximum": 296,
+      "polyglotRequestsMaximum": 0,
+      "totalRequestsMaximum": 296,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_practical_action_verbs_a1_a2|HU|SV: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|HU|SW: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_practical_action_verbs_a1_a2|HU|TL: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HU",
+      "targetLang": "SV",
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|SV",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|SV|hu",
+      "publishAt": "2027-01-27T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Budapest",
+      "localDate": "2027-01-27",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "hu|2027-01-27T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-28T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-30T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-03T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-26T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hu__HU__LunaCardsMagyar/SV__Sv_d/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "513b2482e552bb915697b4495297bffc46ecbdfc0f38b81c2f0bbae2832b4ad0"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HU__SV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLFCHoEPtl1TY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Svéd A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Svéd nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T17:35:56.623Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HU",
+      "targetLang": "SW",
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|SW",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|SW|hu",
+      "publishAt": "2027-01-28T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Budapest",
+      "localDate": "2027-01-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "hu|2027-01-28T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-29T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-04T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-27T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hu__HU__LunaCardsMagyar/SW__Szuah_li/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "e54d6ea57955b8c1514af8013f4650298360271359e9646cda2a807b23be7174"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HU__SW__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLNFT8dvFdi68",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Szuahéli A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Szuahéli nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T17:35:56.623Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HU",
+      "targetLang": "TA",
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TA",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TA|hu",
+      "publishAt": "2027-01-28T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Budapest",
+      "localDate": "2027-01-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "hu|2027-01-28T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-29T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-04T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-27T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hu__HU__LunaCardsMagyar/TA__Tamil/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "310058bd092dfff7351c5453bc52e29af37a5338cf635b53885edd90c2684f67"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HU__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYbE0ElMKKDY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tamil A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Tamil nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T17:35:56.623Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HU",
+      "targetLang": "TE",
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TE",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TE|hu",
+      "publishAt": "2027-01-28T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Budapest",
+      "localDate": "2027-01-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "hu|2027-01-28T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-29T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-31T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-04T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-27T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hu__HU__LunaCardsMagyar/TE__Telugu/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "c3c1b485a7ab6ccad8ee4ce0fad115883b7a71ca3ec93fc7bff1d6efecb65959"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HU__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJev40pOIukI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Telugu nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T17:35:56.623Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HU",
+      "targetLang": "TH",
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TH",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TH|hu",
+      "publishAt": "2027-01-28T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Budapest",
+      "localDate": "2027-01-28",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "hu|2027-01-28T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-29T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-31T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-04T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-27T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hu__HU__LunaCardsMagyar/TH__Thai/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "78bc78be2c86a1007b6470f2c99ada14f3a2f01a232053301ae16bae6747b93f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HU__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLF--02AuyHUc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thai A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Thai nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T17:35:56.623Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HU",
+      "targetLang": "TL",
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TL",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TL|hu",
+      "publishAt": "2027-01-28T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Budapest",
+      "localDate": "2027-01-28",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "hu|2027-01-28T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-29T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-31T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-04T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-27T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hu__HU__LunaCardsMagyar/TL__Filipp_n/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "eac49f6ec1483f50851976ce8eb757f5e44600adf2acbbfe91502a734353210a"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "HU__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLbonEqfyJxzc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filippínó A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Filippínó nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T17:35:56.623Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "HU",
+      "targetLang": "TR",
+      "channelKey": "hu",
+      "youtubeChannelId": "UCTcNExukG4ceYxY7bs7l1iA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_hu-HU-NoemiNeural",
+        "supportLang": "HU"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TR",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|HU|TR|hu",
+      "publishAt": "2027-01-28T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-24",
+      "timeZone": "Europe/Budapest",
+      "localDate": "2027-01-28",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "hu|2027-01-28T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-29T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-31T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-04T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-27T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/hu__HU__LunaCardsMagyar/TR__T_r_k/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-hu-bg-20261213/manifest.json",
+        "sha256": "0a57fa891c5f0058927b676d9759c34bb2e3d8518111937171d9d51ffe9e21ef"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "HU__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLFCuz0K0VcIw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Török A1: szókincs és kiejtés",
+        "description": "FlashcardsLuna videók magyar anyanyelvű tanulóknak, akik Török nyelvet tanulnak: szókártyák, kiejtés, ismétlési szünetek és rövid mini tesztek.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-24T17:35:56.623Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_practical_action_verbs_a1_a2-2026-12-24-8bc09197c16d",
+  "manifestHash": "ffe5f2e0782ac43b2dcbc354fc836dbdca4c6f64be5643421ab909c4a07b8a76"
+}
