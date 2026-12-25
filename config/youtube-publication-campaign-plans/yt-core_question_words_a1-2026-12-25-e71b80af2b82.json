@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T03:47:11.797Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_question_words_a1",
+  "inputs": {
+    "supports": "BG",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 0,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 5,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 0,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-25T03:47:11.079Z",
+    "snapshotAgeMinutes": 0.011966666666666667,
+    "playlistDiscoveryGeneratedAt": "2026-12-25T03:47:11.475Z",
+    "playlistDiscoveryAgeMinutes": 0.005366666666666666,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "a1acc0310d71a74d74d07f39c629982ab6f2d3e61646d03aa3886bf2a3953816"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "ec8b4a247d57467b3aa68c322d002f67ff65e8d7405ab34d7b06c0e60b3d764a"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "40448a65036e9261339a77d046fed66d0eb3cef92ba520d84c483b263de4240e"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_question_words_a1.json",
+        "exists": true,
+        "sha256": "33948f6e48988beb5fb70a65de9b433dce2a97624eec7b575a3c35e4f9125f29"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "6f3ece3f02c5ba427507c3af4287e3127672ad9f416aadeed423f082d6384f13"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "supportCount": 1,
+    "scheduledSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 5,
+    "polyglotCount": 0,
+    "fullPolyglotCount": 0,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 5,
+    "firstPublishAt": "2027-01-25T06:30:00.000Z",
+    "lastPublishAt": "2027-01-25T18:30:00.000Z",
+    "customThumbnailCount": 5,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 5,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 0,
+      "youtube-2": 0,
+      "youtube-3": 5,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 5,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4395,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 250,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 250,
+    "estimatedGeneralQuotaUnitsMaximum": 500,
+    "estimatedQuotaUnitsMaximum": 505,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 5,
+        "estimatedPlaylistItemInsertUnits": 250,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 250,
+        "estimatedGeneralQuotaUnitsMaximum": 500,
+        "estimatedQuotaUnitsMaximum": 505
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 1,
+    "directGeminiRequestsCampaignRouteBatchSize5": 1,
+    "directGeminiRequestsCampaignWideBatchSize5": 1,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 1,
+    "metadataMaximumOpenAiAttempts": 1,
+    "metadataMaximumDirectGeminiAttempts": 2,
+    "metadataMaximumVectorEngineAttempts": 3,
+    "metadataMaximumProviderAttempts": 6,
+    "renderJobCount": 5,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 18,
+      "ordinaryRequestsPerSupportMaximum": 114,
+      "ordinaryRequestsMaximum": 114,
+      "polyglotRequestsMaximum": 0,
+      "totalRequestsMaximum": 114,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "BG",
+      "targetLang": "TA",
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|BG|TA",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|BG|TA|bg",
+      "publishAt": "2027-01-25T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Sofia",
+      "localDate": "2027-01-25",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "bg|2027-01-25T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-26T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-28T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-01T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-24T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/bg__BG__LunaCardsBulgarski/TA__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "c628a1c8e18acb3fb0c5cfd4f08778d39cb8de57e154fb44d33b60a30b068c7d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJNLEfBWlvZ0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Тамилски A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Тамилски: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T03:47:11.475Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "BG",
+      "targetLang": "TE",
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|BG|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|BG|TE|bg",
+      "publishAt": "2027-01-25T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Sofia",
+      "localDate": "2027-01-25",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "bg|2027-01-25T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-26T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-28T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-01T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-24T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/bg__BG__LunaCardsBulgarski/TE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "73cbdf45544d018eb60d8592da9e8ba9878ebd0180eabd3b20c1c2b9d391b1ad"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLLO36qhSEk0M",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Телугу A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Телугу: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T03:47:11.475Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "BG",
+      "targetLang": "TH",
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|BG|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|BG|TH|bg",
+      "publishAt": "2027-01-25T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Sofia",
+      "localDate": "2027-01-25",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "bg|2027-01-25T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-26T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-28T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-01T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-24T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/bg__BG__LunaCardsBulgarski/TH__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "d1e3a16204c77cd210ee92cba25a10b672445683825648d4c3acf8a7057ccc13"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLXeM9swXJRyg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Тайски A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Тайски: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T03:47:11.475Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "BG",
+      "targetLang": "TL",
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|BG|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|BG|TL|bg",
+      "publishAt": "2027-01-25T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Sofia",
+      "localDate": "2027-01-25",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "bg|2027-01-25T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-26T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-28T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-01T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-24T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/bg__BG__LunaCardsBulgarski/TL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "a185bbb5be18b27ba30f9751f4f98ea606a96445e4f4ac409020935d92c5b75d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLComUrfupY3w",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Филипински A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Филипински: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T03:47:11.475Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "BG",
+      "targetLang": "TR",
+      "channelKey": "bg",
+      "youtubeChannelId": "UC4SzVEpoXGu16igGcTyhu6g",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_bg-BG-KalinaNeural",
+        "supportLang": "BG"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|BG|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|BG|TR|bg",
+      "publishAt": "2027-01-25T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Sofia",
+      "localDate": "2027-01-25",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "bg|2027-01-25T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-26T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-28T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-02-01T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-24T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/video/by-set/core_question_words_a1/ordinary/by-channel/bg__BG__LunaCardsBulgarski/TR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-hu-bg-20261213/manifest.json",
+        "sha256": "1daa625e1e8fc4db47df853011fbfa4dc4051d9b7cc87caa71d6361e3bead39f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "BG__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLZtKHoQSpQz8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Турски A1: думи и произношение",
+        "description": "FlashcardsLuna видеа за българскоговорящи, които учат Турски: карти с думи, произношение, паузи за повторение и кратки мини тестове.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T03:47:11.475Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_question_words_a1-2026-12-25-e71b80af2b82",
+  "manifestHash": "3756a092dfadc5074ecacb2999c4ffa42320869285421b0906407d792fcc1d27"
+}
