@@ -1,0 +1,4311 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T11:11:46.369Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_basic_verbs_a1_a2",
+  "inputs": {
+    "supports": "RO",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 50,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 4,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-25T11:11:45.476Z",
+    "snapshotAgeMinutes": 0.014883333333333333,
+    "playlistDiscoveryGeneratedAt": "2026-12-25T11:11:46.121Z",
+    "playlistDiscoveryAgeMinutes": 0.0041333333333333335,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "5918816d1f3ba8bd561de32e63945037292c51002c040309fa5130f0463d2eed"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "602f14ae4b3acf99228f91fa6e4d91b110ecb20f0eb85f2ff35f0a1e4246dbff"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "211e341c3b4bba511af9c2b14146c2111b2c0cccceb210311b7e062ec5e6dc2f"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_basic_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "025de3d70063cc87a45370a23bad18b5ee524cc027c0e35ba446f6055d9a20f1"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "073142d12833961c3f27cd0eb8ca5bd30e58462a5f9a1b06bd3660cefcd193e1"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 37,
+    "supportCount": 1,
+    "scheduledSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 50,
+    "polyglotCount": 4,
+    "fullPolyglotCount": 4,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 54,
+    "firstPublishAt": "2026-12-25T15:30:00.000Z",
+    "lastPublishAt": "2027-01-03T12:30:00.000Z",
+    "customThumbnailCount": 54,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 54,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 0,
+      "youtube-2": 54,
+      "youtube-3": 0,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 54,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4346,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 2700,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 2700,
+    "estimatedGeneralQuotaUnitsMaximum": 5400,
+    "estimatedQuotaUnitsMaximum": 5454,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 54,
+        "estimatedPlaylistItemInsertUnits": 2700,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 2700,
+        "estimatedGeneralQuotaUnitsMaximum": 5400,
+        "estimatedQuotaUnitsMaximum": 5454
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 14,
+    "directGeminiRequestsCampaignRouteBatchSize5": 11,
+    "directGeminiRequestsCampaignWideBatchSize5": 11,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 11,
+    "metadataMaximumOpenAiAttempts": 11,
+    "metadataMaximumDirectGeminiAttempts": 22,
+    "metadataMaximumVectorEngineAttempts": 32,
+    "metadataMaximumProviderAttempts": 65,
+    "renderJobCount": 54,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 36,
+      "ordinaryRequestsPerSupportMaximum": 1887,
+      "ordinaryRequestsMaximum": 1887,
+      "polyglotRequestsMaximum": 692,
+      "totalRequestsMaximum": 2579,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_basic_verbs_a1_a2|RO|AZ: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|BG: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|BN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|CS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|DA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|DE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|EN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|EN-GB: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|ES: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|ES-419: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|ET: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|FI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|FR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|HI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|HR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|HU: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|HY: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|ID: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|IS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|IT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|JA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|KA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|KK: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|KM: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|KN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|KO: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|LO: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|LT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|LV: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|MS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|MY: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|NE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|NL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|PL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|PT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|PT-BR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|RO|RU: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "AZ",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|AZ",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|AZ|ro",
+      "publishAt": "2026-12-25T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-25",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2026-12-25T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-26T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-28T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-01T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-24T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/AZ__Azer/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "1428274e33191e2805b7262c949de69ec2854c32ea05dd71baf2a4ecbbb11962"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__AZ__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUKGOlQ1KqIdio2YlI5XtwRu",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Azeră A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Azeră: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "BG",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|BG",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|BG|ro",
+      "publishAt": "2026-12-25T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-25",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2026-12-25T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-26T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-28T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-01T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-24T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/BG__Bulgar/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "749a646e54d4b7aa77678b3f54b63421706381f798a36b969d3d25e10bacf333"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__BG__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUJyoKO75eAQMIU3s8jpxmvl",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Bulgară A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Bulgară: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "BN",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|BN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|BN|ro",
+      "publishAt": "2026-12-25T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-25",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2026-12-25T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-26T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-28T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-01T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-24T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/BN__Bengalez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "3173cb9e2eb618040d3539c859ed50ba7d42c70eba133ef46ba54eb8ea91725b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__BN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XULgtQmJOsX19oYFYnkFRycz",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Bengaleză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Bengaleză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "CS",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|CS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|CS|ro",
+      "publishAt": "2026-12-26T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-26",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2026-12-26T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-27T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-29T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-02T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-25T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/CS__Ceh/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "4beb09d9b8a13eef772b95902524f28744c2db4ff205610d5d2b3b9cd408c24b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__CS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUJSEsRIDgVhhM-clTc-Pzr_",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Cehă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Cehă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "DA",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|DA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|DA|ro",
+      "publishAt": "2026-12-26T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-26",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2026-12-26T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-27T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-29T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-02T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-25T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/DA__Danez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "7b40e770bf2c28f85d91b5f81ff8bb96b59b7419ccaf3fbe7b9887fc06172c9b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__DA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUJGSDGssz0z5uWx9oXZ0NLH",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Daneză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Daneză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "DE",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|DE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|DE|ro",
+      "publishAt": "2026-12-26T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-26",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2026-12-26T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-27T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-29T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-02T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-25T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/DE__German/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "77dc78e8934e13e42b020a19bf7277096f739a1568272ba5176ec75dfe56af6d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__DE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XULKVO8baME3TOzgzs_oX1jM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Germană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Germană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "EN",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|EN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|EN|ro",
+      "publishAt": "2026-12-26T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-26",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2026-12-26T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-27T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-29T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-02T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-25T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/EN__Englez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "fb7f41ec48a6d1f90d414a760b3f7682f5844ccdb81958c53960304f71f36a73"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__EN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUJXUv89H71kpr1sV3lAXEHi",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Engleză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Engleză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "EN-GB",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|EN-GB",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|EN-GB|ro",
+      "publishAt": "2026-12-26T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-26",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2026-12-26T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-27T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-29T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-02T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-25T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/EN-GB__Englez_Regatul_Unit/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "90fe7c262613a5b70e7a6d87c09770d05d38aee7486145e51c82a4f2ad41e776"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__EN-GB__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUIUaXeV1vyjbVrqf8eavUB_",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Engleză (Regatul Unit) A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Engleză (Regatul Unit): carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "ES",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ES",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ES|ro",
+      "publishAt": "2026-12-26T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-26",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2026-12-26T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-27T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-29T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-02T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-25T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/ES__Spaniol/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "e316380a943000ff241197b5af09b0cae1c4a26b7fab024da7fb69986ce5ebe0"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__ES__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUIhD7sJdpOz03YYqOwx-mOl",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Spaniolă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Spaniolă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "ES-419",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ES-419",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ES-419|ro",
+      "publishAt": "2026-12-27T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-27",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2026-12-27T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/ES-419__Spaniol_America_Latin/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "88d5a5ecf1d2d9de994d2b1f8003c850fbda8c15a541cb35f4eb58fb50fd525e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__ES-419__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUIW6ja1snPYGr5WcOtpkCsG",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Spaniolă (America Latină) A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Spaniolă (America Latină): carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "ET",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ET",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ET|ro",
+      "publishAt": "2026-12-27T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-27",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2026-12-27T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/ET__Eston/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "5e90f8f15fff27b1d204f650c73033460a99692bc59d29ea4ffe7dee0e2a05b9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__ET__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUIgKrK3exqV0Q3QboaRtukO",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Estonă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Estonă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "FI",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|FI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|FI|ro",
+      "publishAt": "2026-12-27T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-27",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2026-12-27T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/FI__Finlandez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "93e1e6bb3dcc7323fc9f23449fd2c5edf90f3b073c140ede6c754b221e738da5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__FI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XULtNTrYGrBpP1K29QyNtyLQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Finlandeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Finlandeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "FR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|FR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|FR|ro",
+      "publishAt": "2026-12-27T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-27",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2026-12-27T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/FR__Francez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "538f689e4b2c3308816e6f04320975853c8ad8d2c0182c58d71bb652cfc94bba"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__FR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUIg0pSB0My3ouWLsxRPIQAg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Franceză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Franceză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "HI",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HI|ro",
+      "publishAt": "2026-12-27T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-27",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2026-12-27T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/HI__Hindi/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d6afde0aa7f9b0f720e3bb8ba167a9cb5f00ce29d311dc64aed27b814b4415c3"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__HI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUKAHdoyEwoyu_EijASmm_Do",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Hindi A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Hindi: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "HR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HR|ro",
+      "publishAt": "2026-12-27T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-27",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2026-12-27T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-28T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-30T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-03T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-26T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/HR__Croat/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "ecb313f9343cb78d9dab726618c9f542e2c3ffdc289a8992b5096bc21b8aaf9d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__HR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLNNbenDeskco",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Croată A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Croată: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "HU",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HU",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HU|ro",
+      "publishAt": "2026-12-28T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-28",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2026-12-28T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/HU__Maghiar/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "e53f824e76141b0750b5a745ccb62aa7415a65dd4c993387a4e05d13bba34006"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__HU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdJ9ROm9KiRM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Maghiară A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Maghiară: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "HY",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HY",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|HY|ro",
+      "publishAt": "2026-12-28T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-28",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2026-12-28T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/HY__Armean/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d4cc3460c920a3bf8f1510efff91a147d9d204b9ccf5dc479acd33accbb8f8c2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__HY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTXulhVPrpo8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Armeană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Armeană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "ID",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ID",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ID|ro",
+      "publishAt": "2026-12-28T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-28",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2026-12-28T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/ID__Indonezian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "602abd83137d222102a3d0e9aa5d937f2eee0256cd393996fb9f15b6c0fc0218"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__ID__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJBWSBUCV5Fg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Indoneziană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Indoneziană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "IS",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|IS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|IS|ro",
+      "publishAt": "2026-12-28T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-28",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2026-12-28T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/IS__Islandez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "361aa9567951fe1b3fd5e4fbc3b85dba1543610b95ff4bf05df2cd8e6ba49a31"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__IS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTWg3HtxCS84",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Islandeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Islandeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "IT",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|IT",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|IT|ro",
+      "publishAt": "2026-12-28T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-28",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2026-12-28T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/IT__Italian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "24d04a1e4c109ebbc82ab644ab2f33bed36774ff596a8caf0a4c868db813c877"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__IT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUJxX17pwuuZwBQndp4lfetv",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Italiană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Italiană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "JA",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|JA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|JA|ro",
+      "publishAt": "2026-12-28T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-28",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2026-12-28T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-29T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2026-12-31T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-04T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-27T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/JA__Japonez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "5f9bb1bc70cef679c299c7f0231133c25f131f279f3e6c2785cbca0afd619aed"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__JA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJpHUhb9ii10",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Japoneză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Japoneză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "KA",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KA|ro",
+      "publishAt": "2026-12-29T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-29",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2026-12-29T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-30T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-01T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-05T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-28T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/KA__Georgian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "eadb5b80d3f689e8553989003c35db60ffc8b123324c431b91ea025ade768fae"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__KA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLKKw5tFi-Gdw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Georgiană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Georgiană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "KK",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KK",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KK|ro",
+      "publishAt": "2026-12-29T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-29",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2026-12-29T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-30T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-01T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-05T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-28T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/KK__Kazah/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "7e34e4feeec606f58faa244382b3dc4e608dce9fca286446575b4f953d1230bd"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__KK__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLUQIYgQ3u8ts",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Kazahă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Kazahă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "KM",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KM",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KM|ro",
+      "publishAt": "2026-12-29T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-29",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2026-12-29T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-30T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-01T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-05T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-28T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/KM__Khmer/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "044802afcadfdc5973678b54fdbf7e8da44b14c1a82229454e91255ae1d163b7"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__KM__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLJib3acwD6FI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Khmeră A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Khmeră: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "KN",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KN|ro",
+      "publishAt": "2026-12-29T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-29",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2026-12-29T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-30T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-01T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-05T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-28T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/KN__Kannada/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "929d4031eb52d4128bc097d65c0935d37eb6d15918d4b43050749d2ee0213f31"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__KN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLa8b_nDD1w64",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Kannada A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Kannada: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "KO",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|KO|ro",
+      "publishAt": "2026-12-29T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-29",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2026-12-29T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-30T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-01T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-05T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-28T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/KO__Coreean/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "9cf3b634732b10d0c23cfdf8f042b07540b51231aa8d542ea170fbba1b48e826"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__KO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLeC4JL44HBgc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Coreeană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Coreeană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "LO",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|LO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|LO|ro",
+      "publishAt": "2026-12-29T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-29",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2026-12-29T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-30T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-01T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-05T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-28T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/LO__Lao_ian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "f69ca03cd06e2e0a35f2193d90307460f622cebce787dce269f20c32c1abf31d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__LO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLNpTiASgugXk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Laoțiană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Laoțiană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "LT",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|LT",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|LT|ro",
+      "publishAt": "2026-12-30T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-30",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2026-12-30T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-31T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-02T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-06T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-29T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/LT__Lituanian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "e1dc64888c1dabc5f5760addab527eed3f21ed6afab53dc2c4b5bff8ee88afc2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__LT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLKem64ftPhbE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Lituaniană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Lituaniană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "LV",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|LV",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|LV|ro",
+      "publishAt": "2026-12-30T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-30",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2026-12-30T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-31T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-02T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-06T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-29T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/LV__Leton/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "e08f7b174532fd7d7953c138fcc911277d1a33e16a84c0ceb021ba99a675bb2e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__LV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLfOmMtwKx-ko",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Letonă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Letonă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "ML",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ML",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|ML|ro",
+      "publishAt": "2026-12-30T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-30",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2026-12-30T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-31T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-02T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-06T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-29T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/ML__Malayalam/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "913a6e61df8788c65b59148191c1993caa7db57d99b4defe0f63668cfe174d2a"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__ML__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLexGb2N_FphQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Malayalam A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Malayalam: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "MS",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|MS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|MS|ro",
+      "publishAt": "2026-12-30T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-30",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2026-12-30T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-31T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-02T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-06T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-29T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/MS__Malaez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d9e475558bd7adb7e65c7c5cdb599593d9e89c2080ce9762859fda81bdbadff2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__MS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLZ_D8PAdnRDM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Malaeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Malaeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "MY",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|MY",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|MY|ro",
+      "publishAt": "2026-12-30T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-30",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2026-12-30T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-31T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-02T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-06T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-29T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/MY__Birman/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "9a3b2e529f5edb89ed82f436a89377e9789b223925a1ce67b96f3c292145aae3"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__MY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLb-lVcIxCtLQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Birmană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Birmană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "NE",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|NE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|NE|ro",
+      "publishAt": "2026-12-30T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-30",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2026-12-30T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2026-12-31T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-02T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-06T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-29T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/NE__Nepalez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "463544ca509dd41ec8b5af808ff9656953aba61e2c9db3b410caca275557034d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__NE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHKEAcin7LCE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Nepaleză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Nepaleză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "NL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|NL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|NL|ro",
+      "publishAt": "2026-12-31T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-31",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2026-12-31T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/NL__Neerlandez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "86e5da46537354b34493930f52af96ed5c7383a3e66ba2fde43f39fad15139fc"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__NL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLd4Lj8fPN2KU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Neerlandeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Neerlandeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "NO",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|NO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|NO|ro",
+      "publishAt": "2026-12-31T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-31",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2026-12-31T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/NO__Norvegian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "fa0aec2af86718f6480478547fe44a362a20d78c5f45940b036c341ea9da141b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__NO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLafvR0WBbBE8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Norvegiană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Norvegiană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "PL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|PL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|PL|ro",
+      "publishAt": "2026-12-31T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-31",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2026-12-31T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/PL__Polonez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "becaeb5cdc4b6629c5ba8ea7cf7e17cb47fa128cb8c5c23bc635070d73ac663b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__PL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLAAA5lxXnuQI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Poloneză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Poloneză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "PT",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|PT",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|PT|ro",
+      "publishAt": "2026-12-31T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-31",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2026-12-31T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/PT__Portughez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "45b6bebf988d6abf3d1ac2c9059c945d8660940664c02f956a4ffac1c090ec93"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__PT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUKzMOXQvXxBBNkBopH05IBJ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Portugheză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Portugheză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "PT-BR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|PT-BR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|PT-BR|ro",
+      "publishAt": "2026-12-31T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-31",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2026-12-31T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/PT-BR__Portughez_Brazilia/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "38a46b444b50a2c8a376d9b826583333826a253cd65cc3c5f7edcb4303b0a54e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__PT-BR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLAivCJ-M4qYg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Portugheză (Brazilia) A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Portugheză (Brazilia): carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "RU",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|RU",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|RU|ro",
+      "publishAt": "2026-12-31T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2026-12-31",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2026-12-31T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/RU__Rus/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "3b52ec4044a1c2abb30e99e2b453c87223e11080ff02c218ed291bf34ec8ba64"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__RU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUKWoMX9s8X7brUi-SlIHujy",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Rusă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Rusă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "SI",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SI|ro",
+      "publishAt": "2027-01-01T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-01",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2027-01-01T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/SI__Singhalez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "5d2d067c4f5d4a46a22172d68a43a12f311c0025a71296996f44e6c2455d32fb"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLRpYQYGfwo2o",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Singhaleză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Singhaleză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "SK",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SK",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SK|ro",
+      "publishAt": "2027-01-01T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-01",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2027-01-01T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/SK__Slovac/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "7e6d05c7e849a1bf68c899d4624238fd14f8e07cb60fea8121329c3d2bfaa558"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SK__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLb3MySKgIlhU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Slovacă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Slovacă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "SL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SL|ro",
+      "publishAt": "2027-01-01T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-01",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2027-01-01T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/SL__Sloven/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "85e40bb342bee3432ac92ff89834687a7855722914416a15f07098390ec3abc7"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYYVu_zjhemo",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Slovenă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Slovenă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "SR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SR|ro",
+      "publishAt": "2027-01-01T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-01",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2027-01-01T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/SR__S_rb/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "15937855c794d32004973b21b9892a83e9250d73b3bf100b089bab34d879a3e2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLUSNTcNNh1qY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Sârbă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Sârbă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "SV",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SV",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SV|ro",
+      "publishAt": "2027-01-01T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-01",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2027-01-01T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/SV__Suedez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "1c80cd87ac50bb69c951dbb93d9641b78433962e65aeeee40796e8f057ad38a2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLXzAZH-aU01c",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Suedeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Suedeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "SW",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SW",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|SW|ro",
+      "publishAt": "2027-01-01T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-01",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2027-01-01T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/SW__Swahili/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "fc555c1ccf52bb151f999263f0b8283ec014c1e9221e1327d80f7ba0605c9596"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SW__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHbyvWJhZv44",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Swahili A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Swahili: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "TA",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TA|ro",
+      "publishAt": "2027-01-02T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-02",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2027-01-02T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-03T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-05T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-09T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-01T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/TA__Tamil/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "abcb76169e30e1b53d1f30c01f94eeb80113e25f333cfe018124774e1711a610"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLSz8aJTn0BHA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tamilă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Tamilă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "TE",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TE|ro",
+      "publishAt": "2027-01-02T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-02",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2027-01-02T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-03T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-05T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-09T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-01T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/TE__Telugu/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d6072bebec881c9901937a33dcce916c055f774c2f928ac45b29843938d58da4"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLCgry9LZxzMM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Telugu: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "TH",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TH",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TH|ro",
+      "publishAt": "2027-01-02T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-02",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2027-01-02T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-03T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-05T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-09T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-01T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/TH__Thailandez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "7fe73614297c6a06aa05bc5df23bf716a904c938239d9e0af52c7afa5526360d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLXJbf-yz-pvc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thailandeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Thailandeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "TL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TL|ro",
+      "publishAt": "2027-01-02T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-02",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2027-01-02T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-03T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-05T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-09T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-01T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/TL__Filipinez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "be5b016d4d472d2d6eb48133c96cf702edac36d2afe7f946f7e17106d0466b04"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLSPSTIfMP6Hg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipineză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Filipineză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "TR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|RO|TR|ro",
+      "publishAt": "2027-01-02T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-02",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2027-01-02T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-03T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-05T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-09T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-01T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ro__RO__LunaCardsRomana/TR__Turc/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "726b9475bb8faf992041c1a4dfe3533218dff34e0723f26e82554e26eb661e4e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLKaQo3af13CM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turcă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Turcă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsCsv": "EN,ES,FR,DE",
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:RO:global_europe_core:7a4233775927:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|RO|global_europe_core|7a4233775927|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|RO|global_europe_core|full|ro",
+      "publishAt": "2027-01-02T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-02",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2027-01-02T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-03T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-05T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-09T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-01T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ro__RO__LunaCardsRomana/RO__global_europe_core__7a4233775927__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "0bd692b1c70af4540b0684adfb9d855cac5e734db4e19d9f15300f1ab0c00dae"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__RO__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLRrQ2sqPZ3aM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: engleză, spaniolă, franceză, germană",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: engleză, spaniolă, franceză, germană. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:RO:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|RO|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|RO|romance_core|full|ro",
+      "publishAt": "2027-01-03T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-03",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2027-01-03T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-04T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-06T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-10T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-02T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ro__RO__LunaCardsRomana/RO__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "78b5af6a997c9ec84b58618e1f0e888301775725fcf24d406d240f59f41bc23f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__RO__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLBWFERce3NB0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: spaniolă, franceză, italiană, portugheză",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: spaniolă, franceză, italiană, portugheză. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:RO:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|RO|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|RO|east_asia_core|full|ro",
+      "publishAt": "2027-01-03T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-03",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2027-01-03T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-04T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-06T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-10T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-02T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ro__RO__LunaCardsRomana/RO__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "38d3d98a1b45e06e389206d530d7fe74e8ca2ed1b5d516e37f7f2d7546a79b72"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__RO__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLMwrg2r_KkGc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: chineză, japoneză, coreeană",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: chineză, japoneză, coreeană. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "RO",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:RO:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|RO|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|RO|slavic_core|full|ro",
+      "publishAt": "2027-01-03T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-03",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2027-01-03T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-04T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-06T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-10T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-02T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ro__RO__LunaCardsRomana/RO__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "f8b619d675771ad7d45139dda65113b32ec3b529e8a030c13003dee33175e852"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__RO__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLIQGN9qSsgAU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: rusă, poloneză, cehă, slovacă",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: rusă, poloneză, cehă, slovacă. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T11:11:46.121Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_basic_verbs_a1_a2-2026-12-25-bbc59d27a66f",
+  "manifestHash": "d345a96f27ded600070d8369ac2d1a1c5e0334d539d2456710eca89718558a4d"
+}
