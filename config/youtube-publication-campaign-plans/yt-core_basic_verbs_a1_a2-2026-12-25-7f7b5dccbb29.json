@@ -1,0 +1,985 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T19:54:58.891Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_basic_verbs_a1_a2",
+  "inputs": {
+    "supports": "NO",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 9,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 1,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-25T19:54:58.352Z",
+    "snapshotAgeMinutes": 0.008983333333333333,
+    "playlistDiscoveryGeneratedAt": "2026-12-25T19:54:58.700Z",
+    "playlistDiscoveryAgeMinutes": 0.003183333333333333,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "a592d732dba34c93a1b0865013f12dac26e4a75af4b156ee31752cfbafd7275b"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "91db0d0577ed5d033dccc360debc12f92b71986f7a5048cb8b45afa91e6da144"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "b2c9434ac8e1101d00167fc6c69af343bd58d6e7c0aa1b5e8b5117198abd37c3"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_basic_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "025de3d70063cc87a45370a23bad18b5ee524cc027c0e35ba446f6055d9a20f1"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "3cb451d726ae284f86f840bbe0c458f2fcd08d782d0e435cfb836316f9ba3b5e"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 10,
+    "supportCount": 1,
+    "scheduledSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 9,
+    "polyglotCount": 1,
+    "fullPolyglotCount": 0,
+    "shortUnverifiedPolyglotCount": 1,
+    "assignmentCount": 10,
+    "firstPublishAt": "2026-12-31T07:30:00.000Z",
+    "lastPublishAt": "2027-01-01T16:30:00.000Z",
+    "customThumbnailCount": 0,
+    "automaticThumbnailCount": 10,
+    "existingPlaylistCount": 10,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 0,
+      "youtube-2": 10,
+      "youtube-3": 0,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 10,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4390,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 500,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 0,
+    "estimatedGeneralQuotaUnitsMaximum": 500,
+    "estimatedQuotaUnitsMaximum": 510,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 10,
+        "estimatedPlaylistItemInsertUnits": 500,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 500,
+        "estimatedQuotaUnitsMaximum": 510
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 3,
+    "directGeminiRequestsCampaignRouteBatchSize5": 2,
+    "directGeminiRequestsCampaignWideBatchSize5": 2,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 2,
+    "metadataMaximumOpenAiAttempts": 2,
+    "metadataMaximumDirectGeminiAttempts": 4,
+    "metadataMaximumVectorEngineAttempts": 6,
+    "metadataMaximumProviderAttempts": 12,
+    "renderJobCount": 10,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 36,
+      "ordinaryRequestsPerSupportMaximum": 370,
+      "ordinaryRequestsMaximum": 370,
+      "polyglotRequestsMaximum": 182,
+      "totalRequestsMaximum": 552,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_basic_verbs_a1_a2|NO|AZ: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|BG: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|BN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|CS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|DA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|DE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|EN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|EN-GB: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|NO|ES: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|NO|global_europe_core|7a4233775927|short_unverified: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "AZ",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|AZ",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|AZ|no",
+      "publishAt": "2026-12-31T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2026-12-31",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "no|2026-12-31T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__AZ__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9SMZD7YDHlB799_0kVxWoyN",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Aserbajdsjansk A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Aserbajdsjansk: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "BG",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|BG",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|BG|no",
+      "publishAt": "2026-12-31T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2026-12-31",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "no|2026-12-31T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__BG__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9QN6ZtA3XS5GxItdp3ma1GK",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Bulgarsk A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Bulgarsk: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "BN",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|BN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|BN|no",
+      "publishAt": "2026-12-31T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2026-12-31",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "no|2026-12-31T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__BN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9S0cVHJ8Dnm_ZjlWD2VTNkF",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Bengali A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Bengali: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "CS",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|CS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|CS|no",
+      "publishAt": "2026-12-31T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2026-12-31",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "no|2026-12-31T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__CS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9T-qzNyba5F91i4oVAk9pBZ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tsjekkisk A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Tsjekkisk: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "DA",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|DA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|DA|no",
+      "publishAt": "2026-12-31T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2026-12-31",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "no|2026-12-31T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__DA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9S5cdBVYHEwFycTTV53Bcqe",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Dansk A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Dansk: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "DE",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|DE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|DE|no",
+      "publishAt": "2026-12-31T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2026-12-31",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "no|2026-12-31T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-01T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-03T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-07T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-30T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__DE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9QghZ99s5CJ2G0FWmDh8zzS",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tysk A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Tysk: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "EN",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|EN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|EN|no",
+      "publishAt": "2027-01-01T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2027-01-01",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "no|2027-01-01T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__EN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9TQeabvQ7FOVFkWAgUf-w2W",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Engelsk A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Engelsk: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "EN-GB",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|EN-GB",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|EN-GB|no",
+      "publishAt": "2027-01-01T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2027-01-01",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "no|2027-01-01T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__EN-GB__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9TmN8Us0m3TD-0eIpgUWDA5",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Engelsk (Storbritannia) A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Engelsk (Storbritannia): flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "ES",
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|ES",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|NO|ES|no",
+      "publishAt": "2027-01-01T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2027-01-01",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "no|2027-01-01T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "NO__ES__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLqIsPmxIZy9RgD_TGr8jF8xKeLXCP6udJ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Spansk A1: ordforråd og uttale",
+        "description": "FlashcardsLuna-videoer for norsktalende som lærer Spansk: flashcards, uttale, pauser for repetisjon og korte minitester.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "NO",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsCsv": "EN,ES,FR,DE",
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "requestedContentScope": "full",
+      "contentScope": "short_unverified",
+      "cardLimit": 0,
+      "maxDurationSeconds": 895,
+      "longVideoUploadAllowed": false,
+      "autoFallbackReason": "long_video_upload_not_confirmed",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_nb-NO-PernilleNeural",
+        "supportLang": "NO"
+      },
+      "channelKey": "no",
+      "youtubeChannelId": "UCK2IIhxCoPUW3wI6xBPYkfA",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:NO:global_europe_core:7a4233775927:short_unverified",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|NO|global_europe_core|7a4233775927|short_unverified",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|NO|global_europe_core|short_unverified|no",
+      "publishAt": "2027-01-01T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-25",
+      "timeZone": "Europe/Oslo",
+      "localDate": "2027-01-01",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "no|2027-01-01T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-02T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-04T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-08T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-01-31T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__NO__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLEUqIxiJyC1A",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: engelsk, spansk, fransk, tysk",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: engelsk, spansk, fransk, tysk. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T19:54:58.700Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_basic_verbs_a1_a2-2026-12-25-7f7b5dccbb29",
+  "manifestHash": "f3206a760e708c3404e805e4f2151ffed65f32943c6a7926d961fcb134d01eb7"
+}
