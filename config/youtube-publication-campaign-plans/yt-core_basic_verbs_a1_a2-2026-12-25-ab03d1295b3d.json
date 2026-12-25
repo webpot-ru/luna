@@ -1,0 +1,3744 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T17:14:33.512Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_basic_verbs_a1_a2",
+  "inputs": {
+    "supports": "KM",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 42,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 4,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-25T17:14:32.781Z",
+    "snapshotAgeMinutes": 0.012183333333333332,
+    "playlistDiscoveryGeneratedAt": "2026-12-25T17:14:33.261Z",
+    "playlistDiscoveryAgeMinutes": 0.004183333333333333,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "9ab91c465597683ee467dd340acdc47b07af23bc0d0e043abbc2e99f6b764b33"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "232550fb2dcaa08647189df609c3bd87b5835a12d25e73bc3e05c7ae00b4971b"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "d8f8423b9a8a1ee5a4519e2e66b46f1e45a8bccdb65d69be386c4b9090f0bcff"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_basic_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "025de3d70063cc87a45370a23bad18b5ee524cc027c0e35ba446f6055d9a20f1"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "32402f53fdf06496d832397cb7212525fa705e9c258523f43c3cc8ad5956ab1a"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 40,
+    "supportCount": 1,
+    "scheduledSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 42,
+    "polyglotCount": 4,
+    "fullPolyglotCount": 4,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 46,
+    "firstPublishAt": "2027-01-04T07:30:00.000Z",
+    "lastPublishAt": "2027-01-11T16:30:00.000Z",
+    "customThumbnailCount": 46,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 46,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 0,
+      "youtube-2": 0,
+      "youtube-3": 46,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 46,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4354,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 2300,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 2300,
+    "estimatedGeneralQuotaUnitsMaximum": 4600,
+    "estimatedQuotaUnitsMaximum": 4646,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 46,
+        "estimatedPlaylistItemInsertUnits": 2300,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 2300,
+        "estimatedGeneralQuotaUnitsMaximum": 4600,
+        "estimatedQuotaUnitsMaximum": 4646
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 13,
+    "directGeminiRequestsCampaignRouteBatchSize5": 10,
+    "directGeminiRequestsCampaignWideBatchSize5": 10,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 10,
+    "metadataMaximumOpenAiAttempts": 10,
+    "metadataMaximumDirectGeminiAttempts": 20,
+    "metadataMaximumVectorEngineAttempts": 28,
+    "metadataMaximumProviderAttempts": 58,
+    "renderJobCount": 46,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 36,
+      "ordinaryRequestsPerSupportMaximum": 1591,
+      "ordinaryRequestsMaximum": 1591,
+      "polyglotRequestsMaximum": 692,
+      "totalRequestsMaximum": 2283,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_basic_verbs_a1_a2|KM|AZ: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|BG: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|BN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|CS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|DA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|DE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|EN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|EN-GB: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|ES: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|ES-419: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|ET: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|FI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|FR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|HI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|HR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|HU: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|ID: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|IS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|IT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|JA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|KA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|KO: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|LO: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|LT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|LV: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|ML: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|MS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|MY: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|NE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|NL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|PL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|PT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|PT-BR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|RO: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|RU: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KM|SI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|KM|global_europe_core|7a4233775927|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|KM|romance_core|f34a59a474f1|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|KM|east_asia_core|69af08ca98ea|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|KM|slavic_core|93d499d62441|full: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "AZ",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|AZ",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|AZ|km",
+      "publishAt": "2027-01-04T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-04",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-04T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-05T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-07T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-11T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-03T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/AZ__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "ca5626057953e1c659efc82bdaa9cac22b20144c5e94a0c94c7cd07a905fb5e3"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__AZ__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2SsLH1lB46nE6lLha5oknb8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អាស៊ែបៃហ្សង់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អាស៊ែបៃហ្សង់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "BG",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|BG",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|BG|km",
+      "publishAt": "2027-01-04T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-04",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-04T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-05T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-07T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-11T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-03T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/BG__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "c1016daaae3b8b157a68e36aa52cccc8b040545701bdc06349a13de6471b4aa9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__BG__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2T2ppHVCuoF08WazhUbjWVw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ប៊ុលហ្ការី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ប៊ុលហ្ការី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "BN",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|BN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|BN|km",
+      "publishAt": "2027-01-04T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-04",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-04T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-05T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-07T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-11T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-03T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/BN__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "6f9b0a715081c127077b7d7e16db7e446a3794d11dccd1be4fc9bb8308c670d0"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__BN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2SU8Sn1nSv4sgvdxDzuHK22",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "បង់ក្លា A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន បង់ក្លា: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "CS",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|CS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|CS|km",
+      "publishAt": "2027-01-04T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-04",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-04T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-05T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-07T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-11T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-03T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/CS__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "6498ce6eb3a7fb7ce0c56b46dcf9b8f38957a1df721b6dc21a539a7d666a2ea1"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__CS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2SYf1r4a3XDyu7PtEfWaPmE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ឆែក A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ឆែក: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "DA",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|DA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|DA|km",
+      "publishAt": "2027-01-05T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-05",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "km|2027-01-05T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-06T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-08T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-12T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-04T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/DA__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "2a92c273f4b1dfe3e74d10e096c85244fd3d3b8e967a7aa6ccfa4ccf21382925"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__DA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2Svz0V_BwLDc9eUvNlK60Rm",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ដាណឺម៉ាក A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ដាណឺម៉ាក: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "DE",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|DE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|DE|km",
+      "publishAt": "2027-01-05T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-05",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "km|2027-01-05T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-06T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-08T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-12T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-04T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/DE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d4119cd24f30a913f71cff211ea4f4024acaeede814cc4ccfe2c8200c39d2091"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__DE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2TR6dWRNjC3NQ4VcXMQeTyZ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អាល្លឺម៉ង់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អាល្លឺម៉ង់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "EN",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|EN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|EN|km",
+      "publishAt": "2027-01-05T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-05",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-05T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-06T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-08T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-12T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-04T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/EN__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "a99b029808dbd6ab76429ee129b5b6476db9844d771cab41672a051a5f1548b3"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__EN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2R3Dxr1GGHj0OTmSlzzf6RN",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អង់គ្លេស A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អង់គ្លេស: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "EN-GB",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|EN-GB",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|EN-GB|km",
+      "publishAt": "2027-01-05T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-05",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-05T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-06T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-08T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-12T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-04T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/EN-GB__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "4b60c4fb51c6782856074edf7ad18bb687111b603a0347de9255dd2d09734fc1"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__EN-GB__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2TlLbYaGALpiFws9bLHTSl2",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អង់គ្លេស (ចក្រភព​អង់គ្លេស) A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អង់គ្លេស (ចក្រភព​អង់គ្លេស): កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "ES",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ES",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ES|km",
+      "publishAt": "2027-01-05T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-05",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-05T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-06T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-08T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-12T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-04T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/ES__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "6ca0755a3c8e1fc4775a2e55b1845e4bbc01beda50007672535697120a3fc332"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ES__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2RofauNMPBviCN1tYd0WGKp",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អេស្ប៉ាញ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អេស្ប៉ាញ: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "ES-419",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ES-419",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ES-419|km",
+      "publishAt": "2027-01-05T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-05",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-05T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-06T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-08T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-12T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-04T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/ES-419__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "4c68c88910cd3f2efd53c5021c7058b09424ca2f5f67bb719e2c168f284cf37e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ES-419__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2RZaxaOIBm9AFYMMUJA0TZA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អេស្ប៉ាញ (អាមេរិក​ឡាទីន) A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អេស្ប៉ាញ (អាមេរិក​ឡាទីន): កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "ET",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ET",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ET|km",
+      "publishAt": "2027-01-06T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-06",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "km|2027-01-06T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-07T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-09T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-13T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-05T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/ET__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "0e71a20ac4de2cf13b2657698c0969c0581983ae37fcc29d0f56a41895058158"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ET__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2SdJDKMF5wD5kopxjtbHMN8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អេស្តូនី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អេស្តូនី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "FI",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|FI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|FI|km",
+      "publishAt": "2027-01-06T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-06",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "km|2027-01-06T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-07T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-09T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-13T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-05T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/FI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "571b57d2552b12e77d36eb823ce93f018cdaa8190c5a5c3a237e192e02071285"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__FI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2Ry5z7gsDarQDPgdlD7X5Pc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហ្វាំងឡង់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហ្វាំងឡង់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "FR",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|FR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|FR|km",
+      "publishAt": "2027-01-06T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-06",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-06T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-07T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-09T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-13T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-05T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/FR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "b33cf1cf48758efbbbde650ef8a46eb5e7f6c82654f99c4acc60237aa6b27a90"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__FR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2RDlpq1uTFcUMDnzZy7HzkI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "បារាំង A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន បារាំង: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "HI",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HI|km",
+      "publishAt": "2027-01-06T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-06",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-06T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-07T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-09T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-13T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-05T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/HI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d86ff288258f6d5ecd9fa11c3e9dfe85fad449c72106ee6c64f5973bd7e3d336"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__HI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2S55KmBezYhQJnu7P00Xrwq",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហិណ្ឌី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហិណ្ឌី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "HR",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HR|km",
+      "publishAt": "2027-01-06T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-06",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-06T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-07T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-09T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-13T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-05T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/HR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "c4d53e71b470d86ec753926375cf6c0e4c99c099742f70bd1883b4374ecb607a"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__HR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLT80VedgMGZY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ក្រូអាស៊ី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ក្រូអាស៊ី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "HU",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HU",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HU|km",
+      "publishAt": "2027-01-06T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-06",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-06T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-07T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-09T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-13T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-05T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/HU__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "58c341bd8478dd4732cc392c3cf5615eef324c60727125619c67864511b6698d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__HU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLE7l8GIU_wy4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហុងគ្រី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហុងគ្រី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "HY",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HY",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|HY|km",
+      "publishAt": "2027-01-07T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-07",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "km|2027-01-07T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-08T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-10T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-14T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-06T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/HY__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "f7cccfa3b134ca0aecba8003e4932b16f65f61ad0288dd00b7e6031dbae5fa5d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KM__HY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLNwLWVXG0Ah8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អាមេនី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អាមេនី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "ID",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ID",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ID|km",
+      "publishAt": "2027-01-07T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-07",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "km|2027-01-07T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-08T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-10T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-14T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-06T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/ID__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "e56ba420d9e6c1280b8b70d5156a9a7ac4360b985487a0fcb1aa5b1a9ea36378"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ID__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLE6qyBa7yaf0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ឥណ្ឌូណេស៊ី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ឥណ្ឌូណេស៊ី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "IS",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|IS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|IS|km",
+      "publishAt": "2027-01-07T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-07",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-07T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-08T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-10T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-14T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-06T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/IS__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "6c0344fb2c5b10289dfd50f9e82e2374f675db90bb6f78285a4928f4285cbafc"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__IS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLKlGHczvDE7w",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អ៊ីស្លង់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អ៊ីស្លង់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "IT",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|IT",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|IT|km",
+      "publishAt": "2027-01-07T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-07",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-07T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-08T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-10T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-14T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-06T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/IT__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "7ff4a91e611d1772a17692ef57d25c27ef70ec718d681a2471173f57eceb868a"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__IT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2QZ8n0kQT_GqvbjL9-W729V",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អ៊ីតាលី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អ៊ីតាលី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "JA",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|JA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|JA|km",
+      "publishAt": "2027-01-07T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-07",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-07T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-08T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-10T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-14T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-06T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/JA__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "5cbdc245bac7efb3cc88f21f45a6830343d7db771ee0048038c9d733e41d7834"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__JA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLEtUxsxtOHtE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ជប៉ុន A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ជប៉ុន: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "KA",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KA|km",
+      "publishAt": "2027-01-07T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-07",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-07T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-08T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-10T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-14T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-06T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/KA__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "454c5eb1b525731ea5208f15543085148a73a1ca62c2340429f6f17ec6461f35"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__KA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLIk3S6GQ1Zzg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហ្សក​ហ្ស៊ី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហ្សក​ហ្ស៊ី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "KK",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KK",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KK|km",
+      "publishAt": "2027-01-08T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-08",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "km|2027-01-08T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-09T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-11T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-15T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-07T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/KK__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "beec746e3a60f5d52990d273580e927023b7f9e1275cc809b3d897e3bc7b2473"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KM__KK__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTmUdx3LPrPU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "កាហ្សាក់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន កាហ្សាក់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "KN",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KN|km",
+      "publishAt": "2027-01-08T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-08",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "km|2027-01-08T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-09T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-11T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-15T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-07T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/KN__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "03d8368565cda1d9174286388b8a88d49418e2c2a35909fbd52f14133f57e948"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KM__KN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLO6WvfeyZMs0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ខាណាដា A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ខាណាដា: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "KO",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|KO|km",
+      "publishAt": "2027-01-08T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-08",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-08T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-09T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-11T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-15T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-07T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/KO__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "f439e8aa972c2c482c2d4b85245b4ccfb91d4957a2bee50d7cf942a29114fa5f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__KO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLd7SQ8EEePNU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "កូរ៉េ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន កូរ៉េ: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "LO",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|LO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|LO|km",
+      "publishAt": "2027-01-08T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-08",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-08T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-09T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-11T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-15T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-07T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/LO__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "aa4b4e65cf57c86eb4ef3a325a76f2bdc3221e4b3fdc6920ea44c13a3052a66e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__LO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdVUwcdxxiig",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ឡាវ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ឡាវ: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "LT",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|LT",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|LT|km",
+      "publishAt": "2027-01-08T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-08",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-08T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-09T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-11T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-15T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-07T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/LT__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "32ddb6d2042f2300f800a1b416b482f8ffa3e6ff82e07ceb9570a6fdd8945d7e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__LT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHtsP_Slzphw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "លីទុយអានី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន លីទុយអានី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "LV",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|LV",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|LV|km",
+      "publishAt": "2027-01-08T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-08",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-08T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-09T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-11T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-15T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-07T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/LV__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "feed74dece00b5a7d05f011b7c1fa4c529493fc4adbe5fd2f76ded4b4d47b555"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__LV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLQItlXJM4H3k",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ឡាតវី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ឡាតវី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "ML",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ML",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|ML|km",
+      "publishAt": "2027-01-09T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-09",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "km|2027-01-09T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-10T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-12T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-16T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-08T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/ML__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "182245236cbfdbe943fc18415160d3696430b3cfbfc10493ad5ffbaa67debd72"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ML__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdMdHKl7voV0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ម៉ាឡាយ៉ាឡាម A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ម៉ាឡាយ៉ាឡាម: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "MS",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|MS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|MS|km",
+      "publishAt": "2027-01-09T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-09",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "km|2027-01-09T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-10T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-12T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-16T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-08T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/MS__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "92a01e7447bc7c1e00e7f7a4caa92f5dbd323ad94a9ffbfb65a48827aa84e5f3"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__MS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOtFw5ZbFENw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ម៉ាឡេ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ម៉ាឡេ: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "MY",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|MY",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|MY|km",
+      "publishAt": "2027-01-09T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-09",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-09T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-10T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-12T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-16T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-08T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/MY__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "19b0dfb094fec9b78450df6666d9f61832e404bb498003f08499c0e7d5e790a2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__MY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLG5cQ5TvqjLI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ភូមា A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ភូមា: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "NE",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|NE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|NE|km",
+      "publishAt": "2027-01-09T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-09",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-09T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-10T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-12T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-16T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-08T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/NE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "21fcd80b4c3aa10e490179c80e56885abe706f2e4afdf1592366eeb6cc09e051"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__NE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLM-Cm1wvOYlE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "នេប៉ាល់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន នេប៉ាល់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "NL",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|NL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|NL|km",
+      "publishAt": "2027-01-09T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-09",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-09T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-10T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-12T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-16T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-08T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/NL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "2cbaf69de3c2137932b753948074f7a1b157b10cfac7ed2ed13befa7362d0d78"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__NL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLO3-c9IgCkI0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហូឡង់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហូឡង់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "NO",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|NO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|NO|km",
+      "publishAt": "2027-01-09T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-09",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-09T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-10T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-12T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-16T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-08T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/NO__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "90ce602320cef998db6fe0f53ff9e61149f8e83575f0048e7692e517002eaab5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KM__NO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHqcnfeoZAEg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ន័រវែស A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ន័រវែស: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "PL",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|PL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|PL|km",
+      "publishAt": "2027-01-10T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-10",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "km|2027-01-10T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-11T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-13T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-17T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-09T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/PL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "36654ba8dd702db8202ddcfe3dfb3addd875d4777aa60d2118a6590810fd09aa"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__PL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLNoctiy_qe1g",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ប៉ូឡូញ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ប៉ូឡូញ: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "PT",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|PT",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|PT|km",
+      "publishAt": "2027-01-10T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-10",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "km|2027-01-10T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-11T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-13T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-17T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-09T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/PT__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "2c559e46e8688a96c7247160b3752a6033c2b9317a4af7c182c54259fa0bfe11"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__PT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2RI8a4hk9M-v4PxDrsGuWoU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ព័រទុយហ្គាល់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ព័រទុយហ្គាល់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "PT-BR",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|PT-BR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|PT-BR|km",
+      "publishAt": "2027-01-10T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-10",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-10T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-11T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-13T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-17T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-09T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/PT-BR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "fc236026d7cb34781d9f2f804146bc630d3fb2e3211ce461b2045feab0359aee"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__PT-BR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLMajp1NMCgRA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ព័រទុយហ្គាល់ (ប្រេស៊ីល) A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ព័រទុយហ្គាល់ (ប្រេស៊ីល): កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "RO",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|RO",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|RO|km",
+      "publishAt": "2027-01-10T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-10",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-10T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-11T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-13T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-17T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-09T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/RO__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "10cc5559a9a74d9bf58dc0ebea8d53d628f87f66b95ae5d15174f31155951cce"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__RO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLP5B54S03wJ4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "រូម៉ានី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន រូម៉ានី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "RU",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|RU",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|RU|km",
+      "publishAt": "2027-01-10T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-10",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-10T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-11T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-13T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-17T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-09T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/RU__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "f46a0675f3571997d117f445f4438821f80360770201626fb70edc01744e1a64"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__RU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2TdsXOilLc0j3khUzv7x02l",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "រុស្ស៊ី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន រុស្ស៊ី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "SI",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|SI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|SI|km",
+      "publishAt": "2027-01-10T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-10",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-10T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-11T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-13T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-17T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-09T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/SI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "55cf198a339cc2c9123403cf5222ceff49f77b78e9db880a39d8a45b02eb46d6"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__SI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLbMq2h6QkIs4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ស្រីលង្កា A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ស្រីលង្កា: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "SK",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|SK",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|SK|km",
+      "publishAt": "2027-01-11T01:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-11",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "km|2027-01-11T01:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-12T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-14T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-18T01:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-10T01:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/SK__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "ce15ebbcc5a4ac24f09cbbdc58a57f33538c3f7cc85651da1d129bb4dc0f7a70"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KM__SK__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLLjVzon_esOs",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ស្លូវ៉ាគី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ស្លូវ៉ាគី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "SL",
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|SL",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KM|SL|km",
+      "publishAt": "2027-01-11T04:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-11",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "km|2027-01-11T04:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-12T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-14T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-18T04:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-10T04:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/km__KM__LunaCardsKhmer/SL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "23a9b1669d8caf781e145ffea9f1c57b4b554c583f528478b3aa7c7e769f476c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KM__SL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLL3rfkC1DNOg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ស្លូវ៉ានី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ស្លូវ៉ានី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsCsv": "EN,ES,FR,DE",
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KM:global_europe_core:7a4233775927:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KM|global_europe_core|7a4233775927|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KM|global_europe_core|full|km",
+      "publishAt": "2027-01-11T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-11",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "km|2027-01-11T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-12T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-14T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-18T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-10T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/km__KM__LunaCardsKhmer/KM__global_europe_core__7a4233775927__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "707944ec1ba2f72059391bb1d47177ec1e4cad849453ea41bd2eb724afe38728"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KM__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLeA3naYjsv1E",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: អង់គ្លេស, អេស្ប៉ាញ, បារាំង, អាល្លឺម៉ង់",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: អង់គ្លេស, អេស្ប៉ាញ, បារាំង, អាល្លឺម៉ង់. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KM:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KM|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KM|romance_core|full|km",
+      "publishAt": "2027-01-11T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-11",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "km|2027-01-11T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-12T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-14T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-18T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-10T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/km__KM__LunaCardsKhmer/KM__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "2900b5fee2affa4b51b7ed78fda781df6befd151d7b0a835b445ed86b4b260be"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KM__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLIqtoO7uslVc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: អេស្ប៉ាញ, បារាំង, អ៊ីតាលី, ព័រទុយហ្គាល់",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: អេស្ប៉ាញ, បារាំង, អ៊ីតាលី, ព័រទុយហ្គាល់. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "ZH,JA,KO",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "KO"
+      ],
+      "targetLangsCsv": "ZH,JA,KO",
+      "targetLangsHash": "69af08ca98ea",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KM:east_asia_core:69af08ca98ea:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KM|east_asia_core|69af08ca98ea|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KM|east_asia_core|full|km",
+      "publishAt": "2027-01-11T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-11",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "km|2027-01-11T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-12T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-14T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-18T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-10T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/km__KM__LunaCardsKhmer/KM__east_asia_core__69af08ca98ea__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "6c7a15d6c3e0a99a2feb4d9fd06c90105791267f9f4b0441978a46a0f515f8fe"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KM__east-asia-core__69af08ca98ea",
+        "youtubePlaylistId": "PLfNpaq-VWe8M",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: ចិន, ជប៉ុន, កូរ៉េ",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: ចិន, ជប៉ុន, កូរ៉េ. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KM",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "routeKey": "youtube-3",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KM:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KM|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KM|slavic_core|full|km",
+      "publishAt": "2027-01-11T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-26",
+      "timeZone": "Asia/Phnom_Penh",
+      "localDate": "2027-01-11",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "km|2027-01-11T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-12T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-14T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-18T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-10T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/km__KM__LunaCardsKhmer/KM__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "61890f49109d6458b5be1aeeec198468f7ad253b48fd357247b29d3a959b8de4"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KM__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLPF0Cd7SOTL0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: រុស្ស៊ី, ប៉ូឡូញ, ឆែក, ស្លូវ៉ាគី",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: រុស្ស៊ី, ប៉ូឡូញ, ឆែក, ស្លូវ៉ាគី. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-25T17:14:33.261Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_basic_verbs_a1_a2-2026-12-25-ab03d1295b3d",
+  "manifestHash": "526c43dd804fdfbcba700745c99720b80c6ccddc66e1510902e3906bb5e054a1"
+}
