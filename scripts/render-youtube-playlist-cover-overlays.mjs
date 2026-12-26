@@ -97,6 +97,7 @@ function footerFor(support, videoType) {
     NL: "4 talen • één les", CS: "4 jazyky • jedna lekce",
     IT: "4 lingue • una lezione", PL: "4 języki • jedna lekcja",
     SL: "4 jeziki • ena lekcija",
+    SK: "4 jazyky • jedna lekcia",
   };
   const ordinary = {
     EN: "everyday vocabulary", RU: "повседневные слова", JA: "日常語彙", TR: "günlük kelimeler",
@@ -108,6 +109,7 @@ function footerFor(support, videoType) {
     NL: "dagelijkse woordenschat", CS: "každodenní slovní zásoba",
     IT: "vocabolario quotidiano", PL: "codzienne słownictwo",
     SL: "vsakdanje besedišče",
+    SK: "každodenná slovná zásoba",
   };
   return (videoType === "polyglot" ? poly : ordinary)[support] || (videoType === "polyglot" ? poly.EN : ordinary.EN);
 }
