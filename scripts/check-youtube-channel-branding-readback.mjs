@@ -178,6 +178,7 @@ async function checkChannel(config, channel) {
     channelIdMatches,
     descriptionMatches,
     hasBanner,
+    longUploadsStatus: matched.longUploadsStatus || "",
   };
   const manual = {
     title: matched.title || "",
@@ -250,6 +251,9 @@ async function main() {
     console.log(`readback_ok=${ok}`);
     console.log(`readback_failed=${failed}`);
     console.log(`manual_title_mismatches=${manualTitleMismatches}`);
+    for (const r of report.results) {
+      console.log(`CHANNEL_STATUS ${r.key.toUpperCase()} ${r.manual?.customUrl || ""} longUploadsStatus=${r.checks?.longUploadsStatus || "unknown"} ok=${r.ok}`);
+    }
   }
 
   if (failed > 0) process.exit(1);

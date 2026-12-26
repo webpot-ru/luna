@@ -551,11 +551,11 @@ async function listAuthorizedChannels({ accessToken }) {
       method: "GET",
       pathName: "channels",
       query: {
-        part: "id,snippet,brandingSettings,contentDetails",
+        part: "id,snippet,brandingSettings,contentDetails,status",
         mine: "true",
         maxResults: 50,
         pageToken,
-        fields: "nextPageToken,items(id,snippet(title,customUrl,description,publishedAt,defaultLanguage),brandingSettings(channel(title,description,keywords,defaultLanguage,country),image(bannerExternalUrl)),contentDetails(relatedPlaylists(uploads)))",
+        fields: "nextPageToken,items(id,snippet(title,customUrl,description,publishedAt,defaultLanguage),brandingSettings(channel(title,description,keywords,defaultLanguage,country),image(bannerExternalUrl)),contentDetails(relatedPlaylists(uploads)),status(longUploadsStatus))",
       },
     });
 
@@ -576,6 +576,7 @@ async function listAuthorizedChannels({ accessToken }) {
     hasBanner: Boolean(item.brandingSettings?.image?.bannerExternalUrl),
     uploadsPlaylistId: item.contentDetails?.relatedPlaylists?.uploads || "",
     publishedAt: item.snippet?.publishedAt || "",
+    longUploadsStatus: item.status?.longUploadsStatus || "",
   }));
 }
 
