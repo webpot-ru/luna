@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-27T19:50:54.176Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_question_words_a1",
+  "inputs": {
+    "supports": "KM",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "ordinaryPerChannel": 9,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 1,
+    "allowPartialPolyglotTail": true,
+    "assignmentKeys": [
+      "ordinary|core_question_words_a1|KM|ES-419",
+      "ordinary|core_question_words_a1|KM|ET",
+      "ordinary|core_question_words_a1|KM|FI",
+      "ordinary|core_question_words_a1|KM|FR",
+      "ordinary|core_question_words_a1|KM|HI",
+      "ordinary|core_question_words_a1|KM|HR",
+      "ordinary|core_question_words_a1|KM|HU",
+      "ordinary|core_question_words_a1|KM|HY",
+      "ordinary|core_question_words_a1|KM|ID",
+      "polyglot|core_question_words_a1|KM|romance_core|f34a59a474f1|short_unverified"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_question_words_a1-2026-12-16-f89fc48bb893",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_question_words_a1-2026-12-16-f89fc48bb893",
+      "manifestHash": "9421ff9221c47c32a2e0421b22d614b3e4a2598063808c4467dc894e63df8356",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-3",
+        "generatedAt": "2026-12-27T19:39:47.445Z",
+        "ageMinutes": 11.112183333333334,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "f2cacb822d886961d043f7b4fe4aee2c7b1b95f267788cd3c135356e7bd8d2af"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "bf1db98ec0571c2c8041e8a7c6f67d942bdf2162b8034a913db66f45c20cdad9"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "db220831a0b69992d681947db234ee1f188655a46425f9af87b25be918d93b52"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "15feacac1cfeef117d0132eab859489796a6222aadfa662ade91001f13c4275c"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "8683612577886e81c018a38813489b25f9d465dc737420442ada7c9d62426fec"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_question_words_a1.json",
+        "exists": true,
+        "sha256": "33948f6e48988beb5fb70a65de9b433dce2a97624eec7b575a3c35e4f9125f29"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "3c16e97bdf241606a115dee191c2578e8d9131471e539bad46d3352dda1afa9d"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "96e3c0d20e95fcafced5482b69bd6f0bfa5629e3e4b8b9194ef86391b125378b"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "757b3254c1e115f827bc6b7c219b3196c18711df4145972128fea0d1dc1255ed"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 1,
+    "supportCount": 1,
+    "ordinaryCount": 9,
+    "polyglotCount": 1,
+    "assignmentCount": 10,
+    "firstPublishAt": "2027-01-24T13:30:00.000Z",
+    "lastPublishAt": "2027-01-26T04:30:00.000Z",
+    "customThumbnailCount": 10,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 10,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-3": 10
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 10,
+    "estimatedPlaylistItemInsertUnits": 500,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 500,
+    "estimatedGeneralQuotaUnitsMaximum": 1000,
+    "byRoute": {
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 10,
+        "estimatedGeneralQuotaUnitsMaximum": 1000
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [
+    "KM: short_unverified <=895s"
+  ],
+  "assignments": [
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|ES-419",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|ES-419|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "ES-419",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-24T13:30:00.000Z",
+      "localDate": "2027-01-24",
+      "localTime": "20:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-24T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/ES-419__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "292f17cceb980a9f18a8a07779ceebcfc94362e2a8335266a4c6fff3a1d34d2b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ES-419__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2RZaxaOIBm9AFYMMUJA0TZA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អេស្ប៉ាញ (អាមេរិក​ឡាទីន) A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អេស្ប៉ាញ (អាមេរិក​ឡាទីន): កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|ES-419",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|ET",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|ET|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "ET",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-24T16:30:00.000Z",
+      "localDate": "2027-01-24",
+      "localTime": "23:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-24T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/ET__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "e4da36fd1c85871f9df407cebe184a3307f4bd7ddf5f69825c2175237de8e075"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ET__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2SdJDKMF5wD5kopxjtbHMN8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អេស្តូនី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អេស្តូនី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|ET",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|FI",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|FI|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "FI",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-25T01:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "08:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-25T01:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/FI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "235730d25a1c6c5109a1256b978513d251955a0f2e3bb7c984d26406f0dcdd8e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__FI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2Ry5z7gsDarQDPgdlD7X5Pc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហ្វាំងឡង់ A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហ្វាំងឡង់: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|FI",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|FR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|FR|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "FR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-25T04:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "11:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-25T04:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/FR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "fabcc7c594b98627306e561bc133e0e50eb5cdf14f04224c782b29cee3fcf96d"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__FR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2RDlpq1uTFcUMDnzZy7HzkI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "បារាំង A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន បារាំង: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|FR",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|HI",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|HI|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "HI",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-25T07:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "14:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-25T07:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/HI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "11616a00abf1ff80e54b9b0b0d5ce890fb34621106fb72e2c92df3ee12b9afe4"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__HI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLOhl_fqw6f2S55KmBezYhQJnu7P00Xrwq",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហិណ្ឌី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហិណ្ឌី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|HI",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|HR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|HR|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "HR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-25T10:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "17:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-25T10:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/HR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "5f6c2508b006d0ae2f6858e4039f83d6cc94d48b1d947f13b81be815c24f4b47"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__HR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLT80VedgMGZY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ក្រូអាស៊ី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ក្រូអាស៊ី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|HR",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|HU",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|HU|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "HU",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-25T13:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "20:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-25T13:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/HU__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "6908546cf00f0f7f2298b17ed791ae07c8e5e634ce12976f07ea11fb5bd95c58"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__HU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLE7l8GIU_wy4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ហុងគ្រី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ហុងគ្រី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|HU",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|HY",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|HY|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "HY",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-25T16:30:00.000Z",
+      "localDate": "2027-01-25",
+      "localTime": "23:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-25T16:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/HY__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f67000abb3607ee9b26c6a74574baa426491795ba181fa3ef4ec8dc44541b293"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KM__HY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLNwLWVXG0Ah8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "អាមេនី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន អាមេនី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|HY",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_question_words_a1|KM|ID",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KM|ID|km",
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "ID",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-26T01:30:00.000Z",
+      "localDate": "2027-01-26",
+      "localTime": "08:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-26T01:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/km__KM__LunaCardsKhmer/ID__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "082ebb2f3f5f18b31cbc8ab42edbe2ac7caadcc1b236bbe99ab2c0cf6784fec4"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KM__ID__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLE6qyBa7yaf0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "ឥណ្ឌូណេស៊ី A1: វាក្យសព្ទ និងការបញ្ចេញសំឡេង",
+        "description": "វីដេអូ FlashcardsLuna សម្រាប់អ្នកនិយាយភាសាខ្មែរ ដែលកំពុងរៀន ឥណ្ឌូណេស៊ី: កាតពាក្យ ការបញ្ចេញសំឡេង ពេលសម្រាកសម្រាប់និយាយតាម និងតេស្តខ្លីៗ។",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "ordinary|core_question_words_a1|KM|ID",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "polyglot|core_question_words_a1|KM|romance_core|f34a59a474f1|short_unverified",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|KM|romance_core|short_unverified|km",
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "KM",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "short_unverified",
+      "contentScope": "short_unverified",
+      "cardLimit": 0,
+      "maxDurationSeconds": 895,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_question_words_a1:KM:romance_core:f34a59a474f1:short_unverified",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_km-KH-SreymomNeural",
+        "supportLang": "KM"
+      },
+      "channelKey": "km",
+      "youtubeChannelId": "UCVPNmzYNdmbolICROM6CJag",
+      "routeKey": "youtube-3",
+      "youtubeEnvironment": "youtube-api-youtube-3",
+      "publishAt": "2027-01-26T04:30:00.000Z",
+      "localDate": "2027-01-26",
+      "localTime": "11:30",
+      "timeZone": "Asia/Phnom_Penh",
+      "slotKey": "km|2027-01-26T04:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/polyglot/by-channel/km__KM__LunaCardsKhmer/KM__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f1e48fbf2b2e44c855c78d84c8902dae4dd2836290f036367ac870c055df3ac4"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KM__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLIqtoO7uslVc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: អេស្ប៉ាញ, បារាំង, អ៊ីតាលី, ព័រទុយហ្គាល់",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: អេស្ប៉ាញ, បារាំង, អ៊ីតាលី, ព័រទុយហ្គាល់. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-16T00:36:56.616Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-3",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-3",
+      "sourceAssignmentKey": "polyglot|core_question_words_a1|KM|romance_core|f34a59a474f1|short_unverified",
+      "localSlotIndex": 1
+    }
+  ],
+  "campaignId": "yt-core_question_words_a1-2026-12-27-91639f040c3d",
+  "manifestHash": "2313e268b3743f224e572c2045e0b165e3730e9f6b29ba6f5e40de1a0b4cae62"
+}
