@@ -1,0 +1,3821 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-27T13:30:56.138Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_question_words_a1",
+  "inputs": {
+    "supports": "KO,RO",
+    "supportCount": 2,
+    "ordinarySupportCount": 2,
+    "polyglotSupportCount": 2,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 23,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 1,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-27T13:30:55.382Z",
+    "snapshotAgeMinutes": 0.0126,
+    "playlistDiscoveryGeneratedAt": "2026-12-27T13:30:55.884Z",
+    "playlistDiscoveryAgeMinutes": 0.004233333333333334,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "03ecd5b0762d06c706f382fc84f464b03d199bd7294ef5f0d52443e4b44dd234"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "e8a1d380ae130eae61c9ba80345a986a6191743e2dd276159daee9172fbf0289"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "09dc788760115251ac0466cb3b7ee220a452b87a7808038ab712ebc1f9f65f53"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "1e1a420d58040d46db1bea970a740b1ae5405368f20918e6004de17182b583d0"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "e23df1332f163b8adf06c16d158b43bd3e79f22b1d2b711d100261dc48416724"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_question_words_a1.json",
+        "exists": true,
+        "sha256": "33948f6e48988beb5fb70a65de9b433dce2a97624eec7b575a3c35e4f9125f29"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "531883a73ca6b357b288422ed5da01656dcf2d6d0130b5451118eb1284bdc3d3"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "71468d36661a2d08725753f1b796f09e88959daef329a517a8dd1116c693758b"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "a1b7fafdaf9a3e5dc40694e72012a9419db0a830ddca3c4727916933b05dccaf"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 28,
+    "supportCount": 2,
+    "scheduledSupportCount": 2,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 46,
+    "polyglotCount": 2,
+    "fullPolyglotCount": 2,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 48,
+    "firstPublishAt": "2027-01-14T05:30:00.000Z",
+    "lastPublishAt": "2027-01-24T06:30:00.000Z",
+    "customThumbnailCount": 48,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 48,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 24,
+      "youtube-2": 24,
+      "youtube-3": 0,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 48,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4352,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 2400,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 2400,
+    "estimatedGeneralQuotaUnitsMaximum": 4800,
+    "estimatedQuotaUnitsMaximum": 4848,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 24,
+        "estimatedPlaylistItemInsertUnits": 1200,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 1200,
+        "estimatedGeneralQuotaUnitsMaximum": 2400,
+        "estimatedQuotaUnitsMaximum": 2424
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 24,
+        "estimatedPlaylistItemInsertUnits": 1200,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 1200,
+        "estimatedGeneralQuotaUnitsMaximum": 2400,
+        "estimatedQuotaUnitsMaximum": 2424
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 12,
+    "directGeminiRequestsCampaignRouteBatchSize5": 10,
+    "directGeminiRequestsCampaignWideBatchSize5": 10,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 10,
+    "metadataMaximumOpenAiAttempts": 10,
+    "metadataMaximumDirectGeminiAttempts": 20,
+    "metadataMaximumVectorEngineAttempts": 28,
+    "metadataMaximumProviderAttempts": 58,
+    "renderJobCount": 48,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 18,
+      "ordinaryRequestsPerSupportMaximum": 456,
+      "ordinaryRequestsMaximum": 912,
+      "polyglotRequestsMaximum": 184,
+      "totalRequestsMaximum": 1096,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_question_words_a1|KO|LV: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|ML: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|MS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|MY: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|NE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|NL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|PL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|PT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|PT-BR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|RO: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|RU: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|SI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|SK: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|SL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|TH: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|TL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|KO|TR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_question_words_a1|KO|slavic_core|93d499d62441|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|LT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|LV: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|MS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|MY: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|NE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|NL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|PL: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|PT: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|PT-BR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_question_words_a1|RO|RU: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "LV",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|LV",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|LV|ko",
+      "publishAt": "2027-01-14T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-14",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-14T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-15T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-17T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-21T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-13T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/LV__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "de92cebc6bf650f0e9ba5dda84dc0184cd5db168378454d9bf31de77a13278e4"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__LV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLW6E5wyLpMKA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "라트비아어 A1: Everyday: 단어",
+        "description": "라트비아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "ML",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|ML",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|ML|ko",
+      "publishAt": "2027-01-14T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-14",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-14T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-15T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-17T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-21T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-13T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/ML__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "18ae7cd232e839b8090fb8e104524b8f628e9ef6e4c67b5fc329cb60172bf199"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__ML__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLCOl_6sFeJwY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "말라얄람어 A1: Everyday: 단어",
+        "description": "말라얄람어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "MS",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|MS",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|MS|ko",
+      "publishAt": "2027-01-14T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-14",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-14T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-15T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-17T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-21T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-13T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/MS__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f93ef7e5cb6692e755c9bd5509bb1e63d9442d365f47b903485f8fab1bd5b8c0"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__MS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLU1ahi_RGPLw",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "말레이어 A1: Everyday: 단어",
+        "description": "말레이어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "MY",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|MY",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|MY|ko",
+      "publishAt": "2027-01-14T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-14",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-14T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-15T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-17T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-21T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-13T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/MY__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "1944164c696f5385a4a13d9dec2e4e59d895b971922a2aa738ce6e37747966aa"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__MY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLSrruxRLdRfQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "버마어 A1: Everyday: 단어",
+        "description": "버마어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "NE",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|NE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|NE|ko",
+      "publishAt": "2027-01-14T23:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-15",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ko|2027-01-14T23:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-15T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-17T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-21T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-13T23:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/NE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "0d53d43e56b1a592ee01c15a0ff95d1c35034c82b662c337ebbb79229a11199c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__NE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLVFCwl5kQdjs",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "네팔어 A1: Everyday: 단어",
+        "description": "네팔어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "NL",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|NL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|NL|ko",
+      "publishAt": "2027-01-15T02:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-15",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ko|2027-01-15T02:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-16T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-18T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-22T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-14T02:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/NL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "0490f23aeb33d73291201ebee9576b73fc91d813888d8bbfcd332ca75c36667a"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__NL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLZ3LB5LuOZiU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "네덜란드어 A1: Everyday: 단어",
+        "description": "네덜란드어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "NO",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|NO",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|NO|ko",
+      "publishAt": "2027-01-15T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-15",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-15T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-16T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-18T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-22T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-14T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/NO__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "4934cfe48e771a55b809e03eea2385d961d476b8dbf1f12548f75b4519d12eaa"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__NO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLCh9uT0N3rhE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "노르웨이어 A1: Everyday: 단어",
+        "description": "노르웨이어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "PL",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|PL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|PL|ko",
+      "publishAt": "2027-01-15T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-15",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-15T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-16T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-18T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-22T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-14T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/PL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f9077fe8446103f2fdcfbca78e37d1cd2438d0c6951d53b95f4682958f8269e7"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__PL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLELKC3YWyYo8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "폴란드어 A1: Everyday: 단어",
+        "description": "폴란드어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "PT",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|PT",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|PT|ko",
+      "publishAt": "2027-01-15T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-15",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-15T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-16T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-18T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-22T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-14T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/PT__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "6e73d046908051326846ae8969084c9d839df079f24e3c931ee51d032bba1e47"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__PT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjgsw_P5hugtP6LACpUVlIwH",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "포르투갈어 A1: Everyday: 단어",
+        "description": "포르투갈어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "PT-BR",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|PT-BR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|PT-BR|ko",
+      "publishAt": "2027-01-15T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-15",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-15T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-16T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-18T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-22T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-14T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/PT-BR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "38039d71a51f7baf127036c15b0fe23c8f8930b48a2e94a53fdd3d6e790b6427"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__PT-BR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdiXC4kbvn8s",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "포르투갈어(브라질) A1: Everyday: 단어",
+        "description": "포르투갈어(브라질) 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "RO",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|RO",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|RO|ko",
+      "publishAt": "2027-01-15T23:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-16",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ko|2027-01-15T23:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-16T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-18T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-22T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-14T23:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/RO__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "dcab1d42bbe40d56f4c0a750829cf047bf1170c311ee516f91db8d55cd9ebf2f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__RO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLA54yDeSJiCU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "루마니아어 A1: Everyday: 단어",
+        "description": "루마니아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "RU",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|RU",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|RU|ko",
+      "publishAt": "2027-01-16T02:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-16",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ko|2027-01-16T02:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-17T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-19T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-23T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-15T02:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/RU__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "a615e0296743310e039e1b4e2f54115ad58ba3bd4354625182865a610ddad145"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__RU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjhFKxtKzj_3xN7uKLhu70SA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "러시아어 A1: Everyday: 단어",
+        "description": "러시아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "SI",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|SI",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|SI|ko",
+      "publishAt": "2027-01-16T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-16",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-16T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-17T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-19T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-23T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-15T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/SI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "6d6f45d008bd183306589b219efd03926cf17f3397f261e597f4fadf1394e9e8"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__SI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLaVHlucGq1_c",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "싱할라어 A1: Everyday: 단어",
+        "description": "싱할라어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "SK",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|SK",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|SK|ko",
+      "publishAt": "2027-01-16T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-16",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-16T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-17T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-19T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-23T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-15T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/SK__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "c726e77ed0b7f788d57bf9c0199d8d0e3c26edcf610d38f062649e32b86763da"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__SK__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLMmcIz3G-_ao",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "슬로바키아어 A1: Everyday: 단어",
+        "description": "슬로바키아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "SL",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|SL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|SL|ko",
+      "publishAt": "2027-01-16T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-16",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-16T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-17T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-19T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-23T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-15T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/SL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "3b6151fec7b205f61166bf09e1af958aba3dd72b2794dadd655387cf5a99b8ca"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__SL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLKoYuhrjvoO4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "슬로베니아어 A1: Everyday: 단어",
+        "description": "슬로베니아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "SR",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|SR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|SR|ko",
+      "publishAt": "2027-01-16T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-16",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-16T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-17T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-19T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-23T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-15T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/SR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "941ad1b2ce3d977fd4e1889bce5baf1c5c0a82fabe98da6301c43b4e0279ef60"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__SR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLK9CdviSkbYs",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "세르비아어 A1: Everyday: 단어",
+        "description": "세르비아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "SV",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|SV",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|SV|ko",
+      "publishAt": "2027-01-16T23:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-17",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ko|2027-01-16T23:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-17T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-19T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-23T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-15T23:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/SV__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "2925880ca23e6bacf048517391a186519110ec32c719e4743cf2acdb2fd203fd"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__SV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLLKm1pNE_5EA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "스웨덴어 A1: Everyday: 단어",
+        "description": "스웨덴어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "SW",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|SW",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|SW|ko",
+      "publishAt": "2027-01-17T02:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-17",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ko|2027-01-17T02:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-18T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-20T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-24T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-16T02:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/SW__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "4b171f83f3b0939e6d7f00afddd2dbcd1a58bd3c5c168cf01e5e785896665eab"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__SW__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLAV5GqTM9zu0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "스와힐리어 A1: Everyday: 단어",
+        "description": "스와힐리어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "TA",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|TA",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|TA|ko",
+      "publishAt": "2027-01-17T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-17",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-17T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-18T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-20T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-24T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-16T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/TA__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "84df0f914046b3c5ba2a678f2dad45bd7545b803b405eaf235d350b63c9dd8cc"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLIAnrc08bxjQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "타밀어 A1: Everyday: 단어",
+        "description": "타밀어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "TE",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|TE|ko",
+      "publishAt": "2027-01-17T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-17",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-17T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-18T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-20T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-24T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-16T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/TE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "cde05323d8164b04cefe9334673fd8d1ce5a48947993d083081c87736e7fdf96"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdJ7R_isSBg4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "텔루구어 A1: Everyday: 단어",
+        "description": "텔루구어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "TH",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|TH|ko",
+      "publishAt": "2027-01-17T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-17",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-17T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-18T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-20T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-24T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-16T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/TH__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f572d7a6c2dba96907bc85d1f45878fa82fcc494cc020165e01627acdcb7a972"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLWHUgODAsojM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "태국어 A1: Everyday: 단어",
+        "description": "태국어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "TL",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|TL|ko",
+      "publishAt": "2027-01-17T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-17",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-17T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-18T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-20T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-24T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-16T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/TL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "cbd0afc4084374dc587a0d7d513a9c66521043f109ccae686086689a41beb432"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLGfPcWlzsR_U",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "필리핀어 A1: Everyday: 단어",
+        "description": "필리핀어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "TR",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|KO|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|KO|TR|ko",
+      "publishAt": "2027-01-17T23:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-18",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ko|2027-01-17T23:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-18T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-20T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-24T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-16T23:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ko__KO__LunaCardsKorean/TR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "fc6ef05ab544120c786561092ccc6d4b458f6180504092948bf411c8634d7a40"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLRilKNSFTAQU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "튀르키예어 A1: Everyday: 단어",
+        "description": "튀르키예어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "KO",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_question_words_a1:KO:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_question_words_a1|KO|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|KO|slavic_core|full|ko",
+      "publishAt": "2027-01-18T02:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-18",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ko|2027-01-18T02:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-19T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-21T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-25T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-17T02:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "a4d66fc223a6e67a69af64f41ba2b43453c210ca23a7b05f6fa37ac3b664d619"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KO__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLaAPGXgpvzFY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 러시아어, 폴란드어, 체코어, 슬로바키아어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 러시아어, 폴란드어, 체코어, 슬로바키아어. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "LT",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|LT",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|LT|ro",
+      "publishAt": "2027-01-20T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-20",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2027-01-20T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/LT__Lituanian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "21015924830fb1ff52079e0fd4298873d8ff1abb9d276f20331143eea9e43a0b"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__LT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLKem64ftPhbE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Lituaniană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Lituaniană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "LV",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|LV",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|LV|ro",
+      "publishAt": "2027-01-20T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-20",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2027-01-20T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/LV__Leton/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f32131be2ce6d18d04b8517a7af57265e05660a921f8d70ef1c1a302c2878b69"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__LV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLfOmMtwKx-ko",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Letonă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Letonă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "ML",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|ML",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|ML|ro",
+      "publishAt": "2027-01-20T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-20",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2027-01-20T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/ML__Malayalam/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "9f33f4a4b27545b34493a90747e18a0b5b7a1318736fbbec7401f52637d3741e"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__ML__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLexGb2N_FphQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Malayalam A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Malayalam: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "MS",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|MS",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|MS|ro",
+      "publishAt": "2027-01-20T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-20",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2027-01-20T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/MS__Malaez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "5ff4efefe74a514cc2b61b2ae55ef0b73be40b25cd447229d5208e0977097333"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__MS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLZ_D8PAdnRDM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Malaeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Malaeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "MY",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|MY",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|MY|ro",
+      "publishAt": "2027-01-20T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-20",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2027-01-20T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/MY__Birman/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f365abbd4873f8ba74c6e81f05630695ee28f0f11ccf6f8c74acdcd5b5a574a9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__MY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLb-lVcIxCtLQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Birmană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Birmană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "NE",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|NE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|NE|ro",
+      "publishAt": "2027-01-21T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-21",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2027-01-21T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/NE__Nepalez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "ccb1c27b5318537b7f71cc80bae93e0b1f39c8ad4647d84bed4512cf6fa00785"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__NE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHKEAcin7LCE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Nepaleză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Nepaleză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "NL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|NL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|NL|ro",
+      "publishAt": "2027-01-21T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-21",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2027-01-21T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/NL__Neerlandez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "eab5863025ab315ce0153825bee17079a055125e0a4b0450ba809768066b5828"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__NL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLd4Lj8fPN2KU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Neerlandeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Neerlandeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "NO",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|NO",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|NO|ro",
+      "publishAt": "2027-01-21T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-21",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2027-01-21T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/NO__Norvegian/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "674b8777c4116977ef424ade420ab1fabb59fe62b212b33f67ee2845d3ef70cc"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__NO__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLafvR0WBbBE8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Norvegiană A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Norvegiană: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "PL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|PL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|PL|ro",
+      "publishAt": "2027-01-21T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-21",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2027-01-21T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/PL__Polonez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "b5461b6309c103e1b18dfe82c08e07ce86a1e701122b52c2d65cfe4eb1911896"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__PL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLAAA5lxXnuQI",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Poloneză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Poloneză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "PT",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|PT",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|PT|ro",
+      "publishAt": "2027-01-21T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-21",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2027-01-21T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/PT__Portughez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "672db0cb15459f8f3d82498359e938829eb78962e000d0ad3b85f4ec8e81bccf"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__PT__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUKzMOXQvXxBBNkBopH05IBJ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Portugheză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Portugheză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "PT-BR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|PT-BR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|PT-BR|ro",
+      "publishAt": "2027-01-21T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-21",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2027-01-21T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/PT-BR__Portughez_Brazilia/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "8fc8120215e91b3f3f4ead1414c2f52ac79e9c1e15e8f3c260fa9057823dabc2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__PT-BR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLAivCJ-M4qYg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Portugheză (Brazilia) A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Portugheză (Brazilia): carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "RU",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|RU",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|RU|ro",
+      "publishAt": "2027-01-22T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-22",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2027-01-22T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-23T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-25T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-29T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-21T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/RU__Rus/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "a40aeac324991354595cd39d210591a18f9fd1d456c7d868e86b591c73e08a70"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "RO__RU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYKUKa5n9XUKWoMX9s8X7brUi-SlIHujy",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Rusă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Rusă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "SI",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|SI",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|SI|ro",
+      "publishAt": "2027-01-22T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-22",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2027-01-22T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-23T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-25T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-29T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-21T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/SI__Singhalez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "f0627f38094e42469cbde99f45eb3d31a577ff61ab0bb289f5fb4ab194758798"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLRpYQYGfwo2o",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Singhaleză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Singhaleză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "SK",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|SK",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|SK|ro",
+      "publishAt": "2027-01-22T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-22",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2027-01-22T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-23T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-25T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-29T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-21T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/SK__Slovac/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "cbaf91dd1c6db7496bf0349aa11164ab478a45109debf4c5a8c3da6096bae403"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SK__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLb3MySKgIlhU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Slovacă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Slovacă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "SL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|SL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|SL|ro",
+      "publishAt": "2027-01-22T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-22",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2027-01-22T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-23T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-25T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-29T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-21T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/SL__Sloven/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "64463c30c3018e1b0f99f4dadbd98957f1111320ae21a5934beea3b2e4920534"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLYYVu_zjhemo",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Slovenă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Slovenă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "SR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|SR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|SR|ro",
+      "publishAt": "2027-01-22T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-22",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2027-01-22T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-23T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-25T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-29T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-21T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/SR__S_rb/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "ac43e1bc3744158ad9288a0be64c53b80622cfdd5d4f41ca2d42e2030c197974"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLUSNTcNNh1qY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Sârbă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Sârbă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "SV",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|SV",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|SV|ro",
+      "publishAt": "2027-01-22T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-22",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2027-01-22T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-23T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-25T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-29T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-21T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/SV__Suedez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "9ad66dbcb7a2539b9e4dc87cecb7d907890509bb86fdbae0d54d1d9c5cc16977"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLXzAZH-aU01c",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Suedeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Suedeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "SW",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|SW",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|SW|ro",
+      "publishAt": "2027-01-23T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-23",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2027-01-23T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/SW__Swahili/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "62a19c725b9dc2476b1b7ae32a5a20cfb276cd5893c73ec323357b1985b6a8e6"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__SW__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLHbyvWJhZv44",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Swahili A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Swahili: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "TA",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|TA",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|TA|ro",
+      "publishAt": "2027-01-23T09:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-23",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ro|2027-01-23T09:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T09:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T09:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/TA__Tamil/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "3dc96e815799f922e1075ae07ce7c7403eaf80c075ffe1176af7153fb688aaeb"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLSz8aJTn0BHA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tamilă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Tamilă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "TE",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|TE",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|TE|ro",
+      "publishAt": "2027-01-23T12:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-23",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ro|2027-01-23T12:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T12:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T12:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/TE__Telugu/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "7688cdcdd45adebf2777e5caf0b65ad769eb6c06d7360de3d3a106b797ad6d51"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLCgry9LZxzMM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugu A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Telugu: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "TH",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|TH",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|TH|ro",
+      "publishAt": "2027-01-23T15:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-23",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ro|2027-01-23T15:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T15:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T15:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/TH__Thailandez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "0165ca6b25ad44e4cad9f3bd111c95c3798e1921aca6811386f8e60019d57892"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLXJbf-yz-pvc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thailandeză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Thailandeză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "TL",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|TL",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|TL|ro",
+      "publishAt": "2027-01-23T18:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-23",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ro|2027-01-23T18:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T18:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T18:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/TL__Filipinez/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "187efa89ddc4f4e857acb62bfc39d1c8dd36e7f61340ea577805e5604b012094"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLSPSTIfMP6Hg",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipineză A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Filipineză: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "TR",
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "assignmentKey": "ordinary|core_question_words_a1|RO|TR",
+      "calendarAssignmentKey": "ordinary|core_question_words_a1|RO|TR|ro",
+      "publishAt": "2027-01-23T21:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-23",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ro|2027-01-23T21:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T21:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T21:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/ordinary/by-channel/ro__RO__LunaCardsRomana/TR__Turc/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "280a62596c57aa5ea78428919bc3e3b28ff04d8e3449543675ce081d007a71fd"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "RO__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLKaQo3af13CM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turcă A1: vocabular și pronunție",
+        "description": "Videoclipuri FlashcardsLuna pentru vorbitorii de română care învață Turcă: carduri, pronunție, pauze pentru repetare și mini teste scurte.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_question_words_a1",
+      "supportLang": "RO",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ro-RO-AlinaNeural",
+        "supportLang": "RO"
+      },
+      "channelKey": "ro",
+      "youtubeChannelId": "UCvc_hya6nn2z8Q2WzHCuBWw",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "polyglotKey": "polyglot:core_question_words_a1:RO:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_question_words_a1|RO|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_question_words_a1|RO|slavic_core|full|ro",
+      "publishAt": "2027-01-24T06:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-27",
+      "timeZone": "Europe/Bucharest",
+      "localDate": "2027-01-24",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ro|2027-01-24T06:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T06:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T06:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/video/by-set/core_question_words_a1/polyglot/by-channel/ro__RO__LunaCardsRomana/RO__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck19-question-words-ko-ro-km-20261218/manifest.json",
+        "sha256": "b65a97b3831d31ca7ed24869669db2a1a243d72c51b89f26586c7ee91fecfadf"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__RO__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLIQGN9qSsgAU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: rusă, poloneză, cehă, slovacă",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: rusă, poloneză, cehă, slovacă. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T13:30:55.884Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_question_words_a1-2026-12-27-8c83b334a8bc",
+  "manifestHash": "18310c4d5b13a44a69319c5d943566dc3b3994870d2e94c390a0be8d732ffdc3"
+}
