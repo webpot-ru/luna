@@ -1,0 +1,1956 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-27T15:10:12.896Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_basic_verbs_a1_a2",
+  "inputs": {
+    "supports": "KO",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 18,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 4,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-27T15:10:12.127Z",
+    "snapshotAgeMinutes": 0.012816666666666667,
+    "playlistDiscoveryGeneratedAt": "2026-12-27T15:10:12.635Z",
+    "playlistDiscoveryAgeMinutes": 0.00435,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "da65088c3628e65636ca1e913a3de3a6d9a1a41c0269cd46db8c4635985436f9"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "e3d15aed7030067cc2d05d3d9617f44931f9cd41a1d07cc665f27acb8e6a3152"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "f7dcf36497280a5e96ec99c6c4364a6cfd85aaebbfbc4e8fe222d81c60bd8419"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "1e1a420d58040d46db1bea970a740b1ae5405368f20918e6004de17182b583d0"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "e23df1332f163b8adf06c16d158b43bd3e79f22b1d2b711d100261dc48416724"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_basic_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "025de3d70063cc87a45370a23bad18b5ee524cc027c0e35ba446f6055d9a20f1"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "531883a73ca6b357b288422ed5da01656dcf2d6d0130b5451118eb1284bdc3d3"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "71468d36661a2d08725753f1b796f09e88959daef329a517a8dd1116c693758b"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "a47360753defa03a6e57327d6b54700fe459293374a5dd4fbfa60cc8093fdd81"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 20,
+    "supportCount": 1,
+    "scheduledSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 18,
+    "polyglotCount": 4,
+    "fullPolyglotCount": 4,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 22,
+    "firstPublishAt": "2027-01-18T05:30:00.000Z",
+    "lastPublishAt": "2027-01-21T14:30:00.000Z",
+    "customThumbnailCount": 22,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 22,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 22,
+      "youtube-2": 0,
+      "youtube-3": 0,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 22,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4378,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 1100,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 1100,
+    "estimatedGeneralQuotaUnitsMaximum": 2200,
+    "estimatedQuotaUnitsMaximum": 2222,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 22,
+        "estimatedPlaylistItemInsertUnits": 1100,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 1100,
+        "estimatedGeneralQuotaUnitsMaximum": 2200,
+        "estimatedQuotaUnitsMaximum": 2222
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 8,
+    "directGeminiRequestsCampaignRouteBatchSize5": 5,
+    "directGeminiRequestsCampaignWideBatchSize5": 5,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 5,
+    "metadataMaximumOpenAiAttempts": 5,
+    "metadataMaximumDirectGeminiAttempts": 10,
+    "metadataMaximumVectorEngineAttempts": 13,
+    "metadataMaximumProviderAttempts": 28,
+    "renderJobCount": 22,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 36,
+      "ordinaryRequestsPerSupportMaximum": 703,
+      "ordinaryRequestsMaximum": 703,
+      "polyglotRequestsMaximum": 692,
+      "totalRequestsMaximum": 1395,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [
+    "ordinary|core_basic_verbs_a1_a2|KO|AZ: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|BG: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|BN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|CS: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|DA: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|DE: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|EN: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|EN-GB: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|ES: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|ES-419: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|ET: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|FI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|FR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|HI: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|HR: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|HU: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "ordinary|core_basic_verbs_a1_a2|KO|ID: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|KO|global_europe_core|7a4233775927|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|KO|romance_core|f34a59a474f1|full: durable playlist title differs from the current deterministic title; ID remains authoritative",
+    "polyglot|core_basic_verbs_a1_a2|KO|slavic_core|93d499d62441|full: durable playlist title differs from the current deterministic title; ID remains authoritative"
+  ],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "AZ",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|AZ",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|AZ|ko",
+      "publishAt": "2027-01-18T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-18",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-18T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-19T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-21T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-25T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-17T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/AZ__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "fe27525d8dcdd4f14c7970260d333662e3523b1d6b77b215fa425a6f1a4b0a00"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__AZ__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjjiZvhrYZL4qHe9kmrY-XIF",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "아제르바이잔어 A1: Everyday: 단어",
+        "description": "아제르바이잔어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "BG",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|BG",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|BG|ko",
+      "publishAt": "2027-01-18T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-18",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-18T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-19T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-21T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-25T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-17T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/BG__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "1382d130449f74c76320099143dbe7413f3f091a9bf77b12f6d3bfc76a40319c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__BG__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjiQe8ytGb84CSnnj2pH-6z0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "불가리아어 A1: Everyday: 단어",
+        "description": "불가리아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "BN",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|BN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|BN|ko",
+      "publishAt": "2027-01-18T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-18",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-18T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-19T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-21T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-25T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-17T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/BN__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "c62d4f7d7205597b8e6a98c4b3f9d20fbfcbbd73d39bce9c2158cdb565d751d6"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__BN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjiiEOJlwhydT5sD8p4S46iN",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "벵골어 A1: Everyday: 단어",
+        "description": "벵골어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "CS",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|CS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|CS|ko",
+      "publishAt": "2027-01-18T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-18",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-18T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-19T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-21T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-25T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-17T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/CS__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "736113c6b562ae6858469c06a7f3ec6c3603e353272a6a8b517da76fbdcf5836"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__CS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjij5SeDQhnjIpBhYWU7bLXV",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "체코어 A1: Everyday: 단어",
+        "description": "체코어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "DA",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|DA",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|DA|ko",
+      "publishAt": "2027-01-18T23:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-19",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ko|2027-01-18T23:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-19T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-21T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-25T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-17T23:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/DA__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "b82fc2afadcb92b7f82989142cee97f30cce7ffbfa3c2d9dca38f19eb87637b0"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__DA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjhyF-axaDQ-wrXJkKrQdLTi",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "덴마크어 A1: Everyday: 단어",
+        "description": "덴마크어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "DE",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|DE",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|DE|ko",
+      "publishAt": "2027-01-19T02:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-19",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ko|2027-01-19T02:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-20T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-22T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-26T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-18T02:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/DE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "b994cbaa5c8f6521b0e670c2e5a7cd1518fd6786944fa9184e81ef87500f9e1c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__DE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjjN801NLZthG7TAZwpAzli3",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "독일어 A1: Everyday: 단어",
+        "description": "독일어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "EN",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|EN",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|EN|ko",
+      "publishAt": "2027-01-19T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-19",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-19T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-20T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-22T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-26T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-18T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/EN__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "dc614905b6665b686763daf025d4beab677cf3649beb3b0b6ceb69525994fa81"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__EN__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjhUdUf0NP2VQMf5j5xKH4A7",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "영어 A1: Everyday: 단어",
+        "description": "영어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "EN-GB",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|EN-GB",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|EN-GB|ko",
+      "publishAt": "2027-01-19T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-19",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-19T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-20T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-22T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-26T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-18T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/EN-GB__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "83e0b4a6a14520d178c0578537545c4d386037468f1af7bb9c525acf2c4a19a5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__EN-GB__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjjQv7eChiPtrP_Bh9h9z-9y",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "영어(영국) A1: Everyday: 단어",
+        "description": "영어(영국) 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ES",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ES",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ES|ko",
+      "publishAt": "2027-01-19T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-19",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-19T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-20T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-22T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-26T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-18T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/ES__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "318a9f1000b70f22c39d7caf2f4a36322943feebf6e22ea8ad0689e4ff6de9f0"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__ES__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjhapFxaP0aDopPcsJ_N5Byk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "스페인어 A1: Everyday: 단어",
+        "description": "스페인어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ES-419",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ES-419",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ES-419|ko",
+      "publishAt": "2027-01-19T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-19",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-19T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-20T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-22T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-26T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-18T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/ES-419__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "3208c392134c565de7c88115d6ec6b9ab41650b57dfe9fb6e8ae7535325251b9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__ES-419__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjgPjOlvK7uVF9SQtu2Xm1S8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "스페인어(라틴 아메리카) A1: Everyday: 단어",
+        "description": "스페인어(라틴 아메리카) 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ET",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ET",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ET|ko",
+      "publishAt": "2027-01-19T23:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-20",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ko|2027-01-19T23:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-20T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-22T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-26T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-18T23:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/ET__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "0399a05fcf5eaaacc4f99e61cfcc76864bf6f4c87dc9aaa42f2edfb98594c2bd"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__ET__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjgyBdynfn8Ho1QBg_gHDnh-",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "에스토니아어 A1: Everyday: 단어",
+        "description": "에스토니아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "FI",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|FI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|FI|ko",
+      "publishAt": "2027-01-20T02:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-20",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ko|2027-01-20T02:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T02:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/FI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "8cfe8670525b1c77787b37b5149051d4576fe40293395e9a5c5d23b8546a407c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__FI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjh7_l5s3TDdkkxXWY_J_up8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "핀란드어 A1: Everyday: 단어",
+        "description": "핀란드어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "FR",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|FR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|FR|ko",
+      "publishAt": "2027-01-20T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-20",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-20T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/FR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "21d10778a12b6ba0d258948e3f9bf1216a423af354655fd403ccddac7ba67658"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__FR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjhPSB3NyKVBI3iwJ1A9Vrfh",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "프랑스어 A1: Everyday: 단어",
+        "description": "프랑스어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "HI",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HI|ko",
+      "publishAt": "2027-01-20T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-20",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-20T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/HI__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "7ec9f6192defe2beb85fbbdd175a8a04d56c9355ccca63a59393c0a5151d2509"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__HI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLTLLUAacNgjh_ATx1bUVH7tTuWL0b2_st",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "힌디어 A1: Everyday: 단어",
+        "description": "힌디어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "HR",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HR|ko",
+      "publishAt": "2027-01-20T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-20",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-20T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/HR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d1f05c0352dbe918d329f75379a70df933a62809ca92e37e42c4385337bdf64c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__HR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLaogO96ixUaU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "크로아티아어 A1: Everyday: 단어",
+        "description": "크로아티아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "HU",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HU",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HU|ko",
+      "publishAt": "2027-01-20T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-20",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-20T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/HU__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "782eab9524fc8c8e14b3812fd16c7eb954f321e919b9d6c737238b76f9f69a26"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__HU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLQ_0MGPyD3UQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "헝가리어 A1: Everyday: 단어",
+        "description": "헝가리어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "HY",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HY",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|HY|ko",
+      "publishAt": "2027-01-20T23:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-21",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "ko|2027-01-20T23:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-21T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-23T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-27T23:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-19T23:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/HY__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "64b98c09c47000a4e6dd68909d39089c400616318735a71ac248864b0a31e241"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__HY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLDRtZFVv0omk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "아르메니아어 A1: Everyday: 단어",
+        "description": "아르메니아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ID",
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ID",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|KO|ID|ko",
+      "publishAt": "2027-01-21T02:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-21",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "ko|2027-01-21T02:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T02:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T02:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/ID__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "503f4b54319abb0b19d95ad4c8b11d06098271d414773a769b1961ac55074dc9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__ID__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLC4Loaxb1L38",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "인도네시아어 A1: Everyday: 단어",
+        "description": "인도네시아어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsCsv": "EN,ES,FR,DE",
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KO:global_europe_core:7a4233775927:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KO|global_europe_core|7a4233775927|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KO|global_europe_core|full|ko",
+      "publishAt": "2027-01-21T05:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-21",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "ko|2027-01-21T05:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T05:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T05:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__global_europe_core__7a4233775927__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "d751c93c9a5711591dec9713b0447a28ca4f95af59652da16ae9608277ed66e9"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KO__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLMI9G7gXS7W0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 영어, 스페인어, 프랑스어, 독일어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 영어, 스페인어, 프랑스어, 독일어. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsCsv": "ES,FR,IT,PT",
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KO:romance_core:f34a59a474f1:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KO|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KO|romance_core|full|ko",
+      "publishAt": "2027-01-21T08:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-21",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "ko|2027-01-21T08:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T08:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T08:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "7b0ff61f25a6375f59b13986761b663d6762c8c3cb9033f5dbc2b7bdc89affe8"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KO__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLONfvS7ubk-M",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 스페인어, 프랑스어, 이탈리아어, 포르투갈어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 스페인어, 프랑스어, 이탈리아어, 포르투갈어. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ZH,JA,EN",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "EN"
+      ],
+      "targetLangsCsv": "ZH,JA,EN",
+      "targetLangsHash": "62f96bfdd5ad",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KO:east_asia_core:62f96bfdd5ad:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KO|east_asia_core|62f96bfdd5ad|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KO|east_asia_core|full|ko",
+      "publishAt": "2027-01-21T11:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-21",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "ko|2027-01-21T11:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T11:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T11:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__east_asia_core__62f96bfdd5ad__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "63b711565370fcf5526eb999c1f9faf16da9df22006e30430dd97400acfe4d84"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__KO__east-asia-core__62f96bfdd5ad",
+        "youtubePlaylistId": "PLbLK0i0Wyv4c",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 중국어, 일본어, 영어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 중국어, 일본어, 영어. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    },
+    {
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsCsv": "RU,PL,CS,SK",
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "youtubeEnvironment": "youtube-api-branding",
+      "routeKey": "youtube-1",
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:KO:slavic_core:93d499d62441:full",
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|KO|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|KO|slavic_core|full|ko",
+      "publishAt": "2027-01-21T14:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Asia/Seoul",
+      "localDate": "2027-01-21",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "ko|2027-01-21T14:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-22T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-24T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-28T14:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-20T14:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/video/by-set/core_basic_verbs_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck20-basic-verbs-ko-ro-km-20261218/manifest.json",
+        "sha256": "3c0c57b4f206dcf7286a68548f28aa2ac24efce4569df0d8ebd0d81227865dc0"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KO__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLaAPGXgpvzFY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 러시아어, 폴란드어, 체코어, 슬로바키아어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 러시아어, 폴란드어, 체코어, 슬로바키아어. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T15:10:12.635Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_basic_verbs_a1_a2-2026-12-27-7a20578db3a5",
+  "manifestHash": "b1ccb5994d22d4d62a73663e389058302b1fb9c5dab08ff07866696d6d581c0b"
+}
