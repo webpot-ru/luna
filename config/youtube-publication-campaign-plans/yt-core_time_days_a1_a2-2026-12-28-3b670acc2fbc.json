@@ -1,0 +1,724 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T22:20:24.086Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_time_days_a1_a2",
+  "inputs": {
+    "supports": "KO",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "ordinaryPerChannel": 4,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 4,
+    "allowPartialPolyglotTail": true,
+    "assignmentKeys": [
+      "ordinary|core_time_days_a1_a2|KO|TE",
+      "ordinary|core_time_days_a1_a2|KO|TH",
+      "ordinary|core_time_days_a1_a2|KO|TL",
+      "ordinary|core_time_days_a1_a2|KO|TR",
+      "polyglot|core_time_days_a1_a2|KO|global_europe_core|7a4233775927|full",
+      "polyglot|core_time_days_a1_a2|KO|romance_core|f34a59a474f1|full",
+      "polyglot|core_time_days_a1_a2|KO|slavic_core|93d499d62441|full",
+      "polyglot|core_time_days_a1_a2|KO|east_asia_core|62f96bfdd5ad|full"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_time_days_a1_a2-2026-12-27-fbc8be55e982",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_time_days_a1_a2-2026-12-27-fbc8be55e982",
+      "manifestHash": "d9173afa306d0a0fc73feaa39211dd61e5b2941af03c8c8eba55fd44d67c622a",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-1",
+        "generatedAt": "2026-12-28T22:11:36.085Z",
+        "ageMinutes": 8.800016666666666,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "a53498707975f07b11322393ecef8140d20430296204328e72483f32fcb4879a"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "88260d8760246fe227ca8daa42c8c527023fd4f7294f4dab324d523f9d9fa5f6"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "48d4a47c17e065ee8c0734c290459595e81f7852ea59e2112a8e2c8b4dc85c3c"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "1e1a420d58040d46db1bea970a740b1ae5405368f20918e6004de17182b583d0"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "e23df1332f163b8adf06c16d158b43bd3e79f22b1d2b711d100261dc48416724"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_time_days_a1_a2.json",
+        "exists": true,
+        "sha256": "eafaf91ce7a56b206c4efb3dadbf0231eea0a0a1a8fcb2eb2243440ae997bd25"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "531883a73ca6b357b288422ed5da01656dcf2d6d0130b5451118eb1284bdc3d3"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "71468d36661a2d08725753f1b796f09e88959daef329a517a8dd1116c693758b"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "c8e253906f326926e17eb020517078a3f5e35ed842b2f19c33ca780070e5ef82"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "supportCount": 1,
+    "ordinaryCount": 4,
+    "polyglotCount": 4,
+    "assignmentCount": 8,
+    "firstPublishAt": "2027-01-03T23:30:00.000Z",
+    "lastPublishAt": "2027-01-05T02:30:00.000Z",
+    "customThumbnailCount": 8,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 8,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 8
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 8,
+    "estimatedPlaylistItemInsertUnits": 400,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 400,
+    "estimatedGeneralQuotaUnitsMaximum": 800,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 8,
+        "estimatedGeneralQuotaUnitsMaximum": 800
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [],
+  "assignments": [
+    {
+      "assignmentKey": "ordinary|core_time_days_a1_a2|KO|TE",
+      "calendarAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TE|ko",
+      "videoType": "ordinary",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "TE",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-03T23:30:00.000Z",
+      "localDate": "2027-01-04",
+      "localTime": "08:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-03T23:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/TE__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "928398abc1bfd680bbb721cdfe983932071b6082c10bc8eb25fe934fb4be3e49"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "KO__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLdJ7R_isSBg4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "텔루구어 A1: Everyday: 단어",
+        "description": "텔루구어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TE",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "ordinary|core_time_days_a1_a2|KO|TH",
+      "calendarAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TH|ko",
+      "videoType": "ordinary",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "TH",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-04T02:30:00.000Z",
+      "localDate": "2027-01-04",
+      "localTime": "11:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-04T02:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/TH__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "92cc18931ae5a0ff795ec9518be524a8344096617f2055aac6b27316ffa022bc"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLWHUgODAsojM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "태국어 A1: Everyday: 단어",
+        "description": "태국어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TH",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_time_days_a1_a2|KO|TL",
+      "calendarAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TL|ko",
+      "videoType": "ordinary",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "TL",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-04T05:30:00.000Z",
+      "localDate": "2027-01-04",
+      "localTime": "14:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-04T05:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/TL__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "0853d97f4052a45d955a6fc31ba4489b68ba16b1b34ba193acd23cf75158d905"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLGfPcWlzsR_U",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "필리핀어 A1: Everyday: 단어",
+        "description": "필리핀어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TL",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_time_days_a1_a2|KO|TR",
+      "calendarAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TR|ko",
+      "videoType": "ordinary",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "TR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-04T08:30:00.000Z",
+      "localDate": "2027-01-04",
+      "localTime": "17:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-04T08:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/ordinary/by-channel/ko__KO__LunaCardsKorean/TR__item/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "0ec5fccb9518535fbeb9d8ea588402541b6b1fdea717222bc91b02086204e6a2"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "KO__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLRilKNSFTAQU",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "튀르키예어 A1: Everyday: 단어",
+        "description": "튀르키예어 공부하기. 오늘의 주제는 FlashcardsLuna입니다. 원어민의 발음을 잘 듣고 따라 해보세요. 마지막에는 퀴즈가 준비되어 있습니다! 웹사이트에서 무료로 카드 세트를 연습하세요",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "ordinary|core_time_days_a1_a2|KO|TR",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "polyglot|core_time_days_a1_a2|KO|global_europe_core|7a4233775927|full",
+      "calendarAssignmentKey": "polyglot-slot|core_time_days_a1_a2|KO|global_europe_core|full|ko",
+      "videoType": "polyglot",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "EN,ES,FR,DE",
+      "targetLangs": [
+        "EN",
+        "ES",
+        "FR",
+        "DE"
+      ],
+      "targetLangsHash": "7a4233775927",
+      "bundleKey": "global_europe_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_time_days_a1_a2:KO:global_europe_core:7a4233775927:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-04T11:30:00.000Z",
+      "localDate": "2027-01-04",
+      "localTime": "20:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-04T11:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__global_europe_core__7a4233775927__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "7f963f8eabb2fa5066ad44a8253e12876f5e69a67751b30a5a3b46fddce55bed"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KO__global-europe-core__7a4233775927",
+        "youtubePlaylistId": "PLMI9G7gXS7W0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 영어, 스페인어, 프랑스어, 독일어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 영어, 스페인어, 프랑스어, 독일어. Themed decks, flashcards, pronunciation and review. Bundle: global_europe_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "polyglot|core_time_days_a1_a2|KO|global_europe_core|7a4233775927|full",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "polyglot|core_time_days_a1_a2|KO|romance_core|f34a59a474f1|full",
+      "calendarAssignmentKey": "polyglot-slot|core_time_days_a1_a2|KO|romance_core|full|ko",
+      "videoType": "polyglot",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_time_days_a1_a2:KO:romance_core:f34a59a474f1:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-04T14:30:00.000Z",
+      "localDate": "2027-01-04",
+      "localTime": "23:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-04T14:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__romance_core__f34a59a474f1__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "04d9dce2a52fa84aed753139b555378d8e5a3284d49994a20537a7a696ce12f5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KO__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLONfvS7ubk-M",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 스페인어, 프랑스어, 이탈리아어, 포르투갈어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 스페인어, 프랑스어, 이탈리아어, 포르투갈어. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "polyglot|core_time_days_a1_a2|KO|romance_core|f34a59a474f1|full",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "polyglot|core_time_days_a1_a2|KO|slavic_core|93d499d62441|full",
+      "calendarAssignmentKey": "polyglot-slot|core_time_days_a1_a2|KO|slavic_core|full|ko",
+      "videoType": "polyglot",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "RU,PL,CS,SK",
+      "targetLangs": [
+        "RU",
+        "PL",
+        "CS",
+        "SK"
+      ],
+      "targetLangsHash": "93d499d62441",
+      "bundleKey": "slavic_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_time_days_a1_a2:KO:slavic_core:93d499d62441:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-04T23:30:00.000Z",
+      "localDate": "2027-01-05",
+      "localTime": "08:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-04T23:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__slavic_core__93d499d62441__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "00bbdde463a9adbd4e70ea0d35700224a70f3d96755166c8ade61e8cffcb5330"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "POLYGLOT__KO__slavic-core__93d499d62441",
+        "youtubePlaylistId": "PLaAPGXgpvzFY",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 러시아어, 폴란드어, 체코어, 슬로바키아어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 러시아어, 폴란드어, 체코어, 슬로바키아어. Themed decks, flashcards, pronunciation and review. Bundle: slavic_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "polyglot|core_time_days_a1_a2|KO|slavic_core|93d499d62441|full",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "polyglot|core_time_days_a1_a2|KO|east_asia_core|62f96bfdd5ad|full",
+      "calendarAssignmentKey": "polyglot-slot|core_time_days_a1_a2|KO|east_asia_core|full|ko",
+      "videoType": "polyglot",
+      "setId": "core_time_days_a1_a2",
+      "supportLang": "KO",
+      "targetLang": "ZH,JA,EN",
+      "targetLangs": [
+        "ZH",
+        "JA",
+        "EN"
+      ],
+      "targetLangsHash": "62f96bfdd5ad",
+      "bundleKey": "east_asia_core",
+      "requestedContentScope": "full",
+      "contentScope": "full",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": true,
+      "polyglotKey": "polyglot:core_time_days_a1_a2:KO:east_asia_core:62f96bfdd5ad:full",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_ko-KR-InJoonNeural",
+        "supportLang": "KO"
+      },
+      "channelKey": "ko",
+      "youtubeChannelId": "UCmW-V6tCaAPYAgrvL9RZibQ",
+      "routeKey": "youtube-1",
+      "youtubeEnvironment": "youtube-api-branding",
+      "publishAt": "2027-01-05T02:30:00.000Z",
+      "localDate": "2027-01-05",
+      "localTime": "11:30",
+      "timeZone": "Asia/Seoul",
+      "slotKey": "ko|2027-01-05T02:30:00.000Z",
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/video/by-set/core_time_days_a1_a2/polyglot/by-channel/ko__KO__LunaCardsKorean/KO__east_asia_core__62f96bfdd5ad__full.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck22-time-days-ko-ro-km-20261218/manifest.json",
+        "sha256": "a8fe827ece1995c721eed9650ad4912610068df2b48c515888064409dfe1ca9a"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__KO__east-asia-core__62f96bfdd5ad",
+        "youtubePlaylistId": "PLbLK0i0Wyv4c",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: 중국어, 일본어, 영어",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: 중국어, 일본어, 영어. Themed decks, flashcards, pronunciation and review. Bundle: east_asia_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-27T03:26:31.682Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-1",
+      "sourceYoutubeEnvironment": "youtube-api-branding",
+      "sourceAssignmentKey": "polyglot|core_time_days_a1_a2|KO|east_asia_core|62f96bfdd5ad|full",
+      "localSlotIndex": 1
+    }
+  ],
+  "campaignId": "yt-core_time_days_a1_a2-2026-12-28-3b670acc2fbc",
+  "manifestHash": "17073673e6e7d0ff0aeae03d76fc98fae5de80df6b333e2b71e8e43956df8a21"
+}
