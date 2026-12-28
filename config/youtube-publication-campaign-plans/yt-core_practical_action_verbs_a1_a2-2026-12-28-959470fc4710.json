@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T21:06:48.055Z",
+  "mode": "read_only_no_spend_plan",
+  "setId": "core_practical_action_verbs_a1_a2",
+  "inputs": {
+    "supports": "SK",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 0,
+    "productionDeferredSupportCount": 0,
+    "ordinaryPerChannel": 8,
+    "allowPartialOrdinaryTail": false,
+    "allowPartialPolyglotTail": false,
+    "allowPartialRouteQuotaTail": false,
+    "maxVideoUploadsPerRoute": null,
+    "polyglotPerChannel": 0,
+    "excludeOrdinaryTargets": "",
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180
+  },
+  "evidence": {
+    "snapshotGeneratedAt": "2026-12-28T21:06:47.312Z",
+    "snapshotAgeMinutes": 0.012383333333333333,
+    "playlistDiscoveryGeneratedAt": "2026-12-28T21:06:47.798Z",
+    "playlistDiscoveryAgeMinutes": 0.0042833333333333334,
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    },
+    "productionDeferredAssignments": [],
+    "routeQuotaDeferredAssignments": [],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "ed6690dd02d2767e2f41b2e001579dd1c67802f53544c8de9aa4a4cd9b0ded0b"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "13a117fe17701f1109117526385308e48ad171f565848f94e7a26d056baf3597"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "bd6a0755db75132d34f4fa3fd1e5c028d0435330e3af95487f8ee23cc460df85"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "1e1a420d58040d46db1bea970a740b1ae5405368f20918e6004de17182b583d0"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "e23df1332f163b8adf06c16d158b43bd3e79f22b1d2b711d100261dc48416724"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_practical_action_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "af55e78d9aeae44893daa77ac111426f81d5436529d8dc543e43e8d274f0e870"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "531883a73ca6b357b288422ed5da01656dcf2d6d0130b5451118eb1284bdc3d3"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "71468d36661a2d08725753f1b796f09e88959daef329a517a8dd1116c693758b"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "efe7f556075fec2f975ccd25a3de8f1c720fd619299ac27abe4a94685c9c9c80"
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 0,
+    "supportCount": 1,
+    "scheduledSupportCount": 1,
+    "productionDeferredSupportCount": 0,
+    "productionDeferredAssignmentCount": 0,
+    "routeQuotaDeferredAssignmentCount": 0,
+    "ordinaryCount": 8,
+    "polyglotCount": 0,
+    "fullPolyglotCount": 0,
+    "shortUnverifiedPolyglotCount": 0,
+    "assignmentCount": 8,
+    "firstPublishAt": "2027-01-23T07:30:00.000Z",
+    "lastPublishAt": "2027-01-24T10:30:00.000Z",
+    "customThumbnailCount": 8,
+    "automaticThumbnailCount": 0,
+    "existingPlaylistCount": 8,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-1": 0,
+      "youtube-2": 8,
+      "youtube-3": 0,
+      "youtube-4": 0,
+      "youtube-5": 0,
+      "youtube-6": 0,
+      "youtube-7": 0,
+      "youtube-8": 0
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 8,
+    "aggregateVideoUploadCallLimitPerQuotaDay": 4400,
+    "aggregateVideoUploadCallHeadroom": 4392,
+    "quotaDayTimeZone": "America/Los_Angeles",
+    "automaticRouteFallbackAllowed": false,
+    "standbyRouteQuotaUseAllowed": false,
+    "estimatedPlaylistItemInsertUnits": 400,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 400,
+    "estimatedGeneralQuotaUnitsMaximum": 800,
+    "estimatedQuotaUnitsMaximum": 808,
+    "byRoute": {
+      "youtube-1": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 8,
+        "estimatedPlaylistItemInsertUnits": 400,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 400,
+        "estimatedGeneralQuotaUnitsMaximum": 800,
+        "estimatedQuotaUnitsMaximum": 808
+      },
+      "youtube-3": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-4": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-5": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-6": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-7": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      },
+      "youtube-8": {
+        "estimatedVideoUploadCalls": 0,
+        "estimatedPlaylistItemInsertUnits": 0,
+        "estimatedPlaylistCreateUnitsMaximum": 0,
+        "estimatedThumbnailSetUnits": 0,
+        "estimatedGeneralQuotaUnitsMaximum": 0,
+        "estimatedQuotaUnitsMaximum": 0
+      }
+    },
+    "directGeminiRequestsCurrentWorkerLayout": 2,
+    "directGeminiRequestsCampaignRouteBatchSize5": 2,
+    "directGeminiRequestsCampaignWideBatchSize5": 2,
+    "metadataProviderOrder": [
+      "openai_gpt_5_6_terra",
+      "openai_gpt_5_6_luna"
+    ],
+    "metadataBatchSize": 5,
+    "metadataLogicalBatchCount": 2,
+    "metadataMaximumOpenAiAttempts": 2,
+    "metadataMaximumDirectGeminiAttempts": 4,
+    "metadataMaximumVectorEngineAttempts": 5,
+    "metadataMaximumProviderAttempts": 11,
+    "renderJobCount": 8,
+    "ttsSynthesisRequestEstimate": {
+      "mode": "cache_aware_upper_bound",
+      "cardCount": 36,
+      "ordinaryRequestsPerSupportMaximum": 333,
+      "ordinaryRequestsMaximum": 333,
+      "polyglotRequestsMaximum": 0,
+      "totalRequestsMaximum": 333,
+      "note": "Short Polyglot card count is duration-measured at render time; this is an upper bound because audio is prepared before final prefix selection."
+    },
+    "providerCallsDuringPlan": 0,
+    "youtubeWritesDuringPlan": 0
+  },
+  "blockers": [],
+  "warnings": [],
+  "assignments": [
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "SR",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|SR",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|SR|sk",
+      "publishAt": "2027-01-23T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-23",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "sk|2027-01-23T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/SR__Srb_ina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "bbd755088d7c9477496218894693e1935a497c0de0b383e675778ce1bc317452"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__SR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLDu13hm5CDf8",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Srbčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Srbčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "SV",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|SV",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|SV|sk",
+      "publishAt": "2027-01-23T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-23",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "sk|2027-01-23T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/SV__v_d_ina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "c18bc58bb37063b15a910f4d168437fe75717f864994347a35e726a408049b6f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__SV__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLW3Et3MVjDxQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Švédčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Švédčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "SW",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|SW",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|SW|sk",
+      "publishAt": "2027-01-23T13:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-23",
+      "localTime": "14:30",
+      "localSlotIndex": 2,
+      "slotKey": "sk|2027-01-23T13:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T13:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T13:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/SW__Swahil_ina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "a4f8ecee5d68441913f29ab5906d6e91e74d5da1f85edb051585368951d86900"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__SW__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLMqZjsPJMYCk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Swahilčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Swahilčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "TA",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TA",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TA|sk",
+      "publishAt": "2027-01-23T16:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-23",
+      "localTime": "17:30",
+      "localSlotIndex": 3,
+      "slotKey": "sk|2027-01-23T16:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T16:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T16:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/TA__Tamil_ina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "12be6b5b039cf2fd5f040b56d0ae77aaaa9e3bc6aab22f5b7fa2a9850b85fc58"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TA__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLEPvD7sG0BpE",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Tamilčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Tamilčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "TE",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TE",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TE|sk",
+      "publishAt": "2027-01-23T19:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-23",
+      "localTime": "20:30",
+      "localSlotIndex": 4,
+      "slotKey": "sk|2027-01-23T19:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T19:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T19:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/TE__Telug_ina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "0d7d783092e4c9ab96e06c40e638e2a1a7046df510384668bcdad2bcd89aae97"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TE__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLN3YUcm_cz80",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Telugčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Telugčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "TH",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TH",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TH|sk",
+      "publishAt": "2027-01-23T22:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-23",
+      "localTime": "23:30",
+      "localSlotIndex": 5,
+      "slotKey": "sk|2027-01-23T22:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-24T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-26T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-30T22:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-22T22:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/TH__Thaj_ina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "74b84c62c18e40dfd73baa333f649bec4821c6b6fa0a210925faceb09592a15f"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TH__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLB4bLP5bHfHk",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Thajčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Thajčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "TL",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TL",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TL|sk",
+      "publishAt": "2027-01-24T07:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-24",
+      "localTime": "08:30",
+      "localSlotIndex": 0,
+      "slotKey": "sk|2027-01-24T07:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T07:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T07:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/TL__Filip_n_ina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "fc0bb8f9ec7d18f8b98c04dcea7e3172f5e7f363786ae979cb00d16c03f962f5"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TL__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLcW5uE6QVOYc",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Filipínčina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Filipínčina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    },
+    {
+      "videoType": "ordinary",
+      "setId": "core_practical_action_verbs_a1_a2",
+      "supportLang": "SK",
+      "targetLang": "TR",
+      "channelKey": "sk",
+      "youtubeChannelId": "UCIDc0SUyxjZTnFt-luxKlog",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "routeKey": "youtube-2",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_sk-SK-LukasNeural",
+        "supportLang": "SK"
+      },
+      "assignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TR",
+      "calendarAssignmentKey": "ordinary|core_practical_action_verbs_a1_a2|SK|TR|sk",
+      "publishAt": "2027-01-24T10:30:00.000Z",
+      "requestedStartDate": "auto",
+      "effectiveStartDate": "2026-12-28",
+      "timeZone": "Europe/Bratislava",
+      "localDate": "2027-01-24",
+      "localTime": "11:30",
+      "localSlotIndex": 1,
+      "slotKey": "sk|2027-01-24T10:30:00.000Z",
+      "analyticsCheckpointsAt": [
+        {
+          "hoursAfterPublish": 24,
+          "dueAt": "2027-01-25T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 72,
+          "dueAt": "2027-01-27T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 168,
+          "dueAt": "2027-01-31T10:30:00.000Z"
+        },
+        {
+          "hoursAfterPublish": 720,
+          "dueAt": "2027-02-23T10:30:00.000Z"
+        }
+      ],
+      "thumbnail": {
+        "mode": "custom",
+        "ready": true,
+        "reason": "",
+        "path": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/video/by-set/core_practical_action_verbs_a1_a2/ordinary/by-channel/sk__SK__LunaCardsSlovensky/TR__Ture_tina/youtube_thumbnail.jpg",
+        "manifestPath": "data/youtube-cover-assets/deck21-practical-action-verbs-sk-20261227/manifest.json",
+        "sha256": "74d8150bab231f6c0346c9c3f32e0af4183d8a8e7998aecd2ac7171a710ea01c"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "SK__TR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLDHvAkoU1lEM",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Turečtina A1: slovná zásoba a výslovnosť",
+        "description": "Videá FlashcardsLuna pre slovensky hovoriacich študentov, ktorí sa učia Turečtina: kartičky, výslovnosť, pauzy na opakovanie a krátke mini testy.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-28T21:06:47.798Z"
+      }
+    }
+  ],
+  "campaignId": "yt-core_practical_action_verbs_a1_a2-2026-12-28-959470fc4710",
+  "manifestHash": "f1caa15b2f1b1b441a934a4450298ca4baf9a89963bf50d1043cbc3f84169640"
+}
