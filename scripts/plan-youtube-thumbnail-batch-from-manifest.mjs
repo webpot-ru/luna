@@ -289,6 +289,17 @@ function compactPublication(publication) {
   };
 }
 
+function isProvenMissingThumbnail(publication) {
+  if (!publication) return false;
+  if (publication.thumbnailSet === false) return true;
+  if (publication.thumbnailSet === true) return false;
+  return (
+    publication.thumbnailUploadMode === "first_frame_auto" &&
+    publication.thumbnailSource === "youtube-auto-first-frame" &&
+    !publication.thumbnailUploadedAt
+  );
+}
+
 function blockerSummary(rows) {
   const counts = {};
   for (const row of rows) {
@@ -363,7 +374,7 @@ function planCover({ cover, manifestDir, manifestSetId, options, channelRegistry
   if (matchingPublications.length > 1) blockers.push("multiple_active_publications");
   const publication = matchingPublications.length === 1 ? matchingPublications[0] : null;
   if (publication && !publication.youtubeVideoId) blockers.push("missing_video_id");
-  if (options.requireMissingState && publication && publication.thumbnailSet !== false) {
+  if (options.requireMissingState && publication && !isProvenMissingThumbnail(publication)) {
     blockers.push("thumbnail_state_not_proven_missing");
   }
 
