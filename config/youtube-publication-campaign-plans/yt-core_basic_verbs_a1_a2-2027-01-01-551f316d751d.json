@@ -1,0 +1,820 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-01T07:57:55.096Z",
+  "mode": "partial_recovery_no_spend_plan",
+  "setId": "core_basic_verbs_a1_a2",
+  "inputs": {
+    "supports": "FI",
+    "supportCount": 1,
+    "ordinarySupportCount": 1,
+    "polyglotSupportCount": 1,
+    "ordinaryPerChannel": 9,
+    "allowPartialOrdinaryTail": true,
+    "polyglotPerChannel": 1,
+    "allowPartialPolyglotTail": true,
+    "assignmentKeys": [
+      "ordinary|core_basic_verbs_a1_a2|FI|ES-419",
+      "ordinary|core_basic_verbs_a1_a2|FI|ET",
+      "ordinary|core_basic_verbs_a1_a2|FI|FR",
+      "ordinary|core_basic_verbs_a1_a2|FI|HI",
+      "ordinary|core_basic_verbs_a1_a2|FI|HR",
+      "ordinary|core_basic_verbs_a1_a2|FI|HU",
+      "ordinary|core_basic_verbs_a1_a2|FI|HY",
+      "ordinary|core_basic_verbs_a1_a2|FI|ID",
+      "ordinary|core_basic_verbs_a1_a2|FI|IS",
+      "polyglot|core_basic_verbs_a1_a2|FI|romance_core|f34a59a474f1|short_unverified"
+    ],
+    "startDate": "auto",
+    "minFutureMinutes": 90,
+    "maxSnapshotAgeMinutes": 180,
+    "partialRecoveryOfCampaignId": "yt-core_basic_verbs_a1_a2-2026-12-26-d60745f90617",
+    "polyglotScopeUpgrades": [],
+    "polyglotScopeDowngrades": [],
+    "automaticPolyglotScopeDowngrades": []
+  },
+  "evidence": {
+    "partialRecoveryCampaign": {
+      "campaignId": "yt-core_basic_verbs_a1_a2-2026-12-26-d60745f90617",
+      "manifestHash": "83a08ccd3b320bdfc23a8757b167c38d393086ab9f7967863f13940aa91e7cf0",
+      "status": "reconciliation_required",
+      "scopeUpgrades": {},
+      "scopeDowngrades": {}
+    },
+    "routeMigrations": [],
+    "routeControlReports": [
+      {
+        "routeKey": "youtube-2",
+        "generatedAt": "2027-01-01T07:50:32.198Z",
+        "ageMinutes": 7.381633333333333,
+        "selectedBlockerCount": 0,
+        "ignoredUnrelatedBlockerCount": 0
+      }
+    ],
+    "sourceFingerprints": {
+      "snapshot": {
+        "path": "outputs/youtube-publication-snapshot.json",
+        "exists": true,
+        "sha256": "ca92b06de6894cb5c4264478f5ce2efb6b09b928aae0ab83fbabae7b070349c1"
+      },
+      "calendar": {
+        "path": "config/youtube-publish-calendar.json",
+        "exists": true,
+        "sha256": "7a866b698fe5869356992abfa2512bef93c26814e834ee8306d719b46cc70930"
+      },
+      "campaignRegistry": {
+        "path": "config/youtube-publication-campaigns.json",
+        "exists": true,
+        "sha256": "a1b8a86615670db1502faaaf962468d4d850370aafe4990cd23197fca9a3fbab"
+      },
+      "policy": {
+        "path": "config/youtube-publish-schedule-policy.json",
+        "exists": true,
+        "sha256": "667a7f88c10d0916aa3d0c27f04371fced016784d7534b36ecf3f3ecd36060c4"
+      },
+      "routing": {
+        "path": "config/youtube-api-project-routing.json",
+        "exists": true,
+        "sha256": "685e905492fd1f9bdf8e26f891d4c83ef9159d6fb5f084151a4dafaa89978ce1"
+      },
+      "channels": {
+        "path": "config/youtube-channels.json",
+        "exists": true,
+        "sha256": "2bdfed82e6d648ef559c6ba652ac9baada8db96f830e7292428fb6cbb62a248a"
+      },
+      "covers": {
+        "path": "config/youtube-cover-assets.json",
+        "exists": true,
+        "sha256": "afa51a8f02aa990721836ec15c09e8cc0cf6a9d08bc9733d63b89c310023105f"
+      },
+      "deckSources": {
+        "path": "data/deck-sources.json",
+        "exists": true,
+        "sha256": "bfd41759c2a37faffca795e0324774f935c8d8c6d9da15f63dc9b9beb631de04"
+      },
+      "offlineDeck": {
+        "path": "data/decks/core_basic_verbs_a1_a2.json",
+        "exists": true,
+        "sha256": "025de3d70063cc87a45370a23bad18b5ee524cc027c0e35ba446f6055d9a20f1"
+      },
+      "ordinaryPlaylists": {
+        "path": "config/youtube-playlists.json",
+        "exists": true,
+        "sha256": "a54e1dcb935bc2acae4dbe4e9c0d661500c177c44ec4c46f3cc9c2653f653f79"
+      },
+      "polyglotPlaylists": {
+        "path": "config/youtube-polyglot-playlists.json",
+        "exists": true,
+        "sha256": "a284c19781466199bc8c36fcc4c9501ae1f94b5f3eb8c7b7b4c4989487024bf3"
+      },
+      "playlistDiscovery": {
+        "path": "outputs/youtube-playlist-discovery-snapshot.json",
+        "exists": true,
+        "sha256": "9b445242aba16ab6e288e2eb2659e220d91f9b248c8cb2dfab832be0cc779028"
+      }
+    },
+    "deckSource": {
+      "mode": "git_offline_json",
+      "driveFileIdConfigured": false,
+      "offlineDeckExists": true,
+      "offlineDeckTracked": true,
+      "historicalGitBlob": {
+        "available": false,
+        "matchesLocalFile": false,
+        "commit": "",
+        "blobId": "",
+        "localBlobId": ""
+      }
+    }
+  },
+  "summary": {
+    "applyReady": true,
+    "blockerCount": 0,
+    "warningCount": 1,
+    "supportCount": 1,
+    "ordinaryCount": 9,
+    "polyglotCount": 1,
+    "assignmentCount": 10,
+    "firstPublishAt": "2027-01-06T15:30:00.000Z",
+    "lastPublishAt": "2027-01-08T06:30:00.000Z",
+    "customThumbnailCount": 0,
+    "automaticThumbnailCount": 10,
+    "existingPlaylistCount": 10,
+    "playlistCreateCount": 0,
+    "playlistCreateCountMaximum": 0,
+    "routeCounts": {
+      "youtube-2": 10
+    }
+  },
+  "estimatedUsage": {
+    "estimatedVideoUploadCalls": 10,
+    "estimatedPlaylistItemInsertUnits": 500,
+    "estimatedPlaylistCreateUnitsMaximum": 0,
+    "estimatedThumbnailSetUnits": 0,
+    "estimatedGeneralQuotaUnitsMaximum": 500,
+    "byRoute": {
+      "youtube-2": {
+        "estimatedVideoUploadCalls": 10,
+        "estimatedGeneralQuotaUnitsMaximum": 500
+      }
+    }
+  },
+  "blockers": [],
+  "warnings": [
+    "FI: short_unverified <=895s"
+  ],
+  "assignments": [
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ES-419",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ES-419|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "ES-419",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-06T15:30:00.000Z",
+      "localDate": "2027-01-06",
+      "localTime": "17:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-06T15:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__ES-419__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL4tskEIKwe45iw5hX5E-OJgqJdvU7njui",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Espanja (Latinalainen Amerikka) A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Espanja (Latinalainen Amerikka): sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ES-419",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ET",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ET|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "ET",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-06T18:30:00.000Z",
+      "localDate": "2027-01-06",
+      "localTime": "20:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-06T18:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__ET__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL4tskEIKwe46LFvLZULDF7hCi_yZeLrks",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Viro A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Viro: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ET",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|FR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|FR|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "FR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-06T21:30:00.000Z",
+      "localDate": "2027-01-06",
+      "localTime": "23:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-06T21:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__FR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL4tskEIKwe44kUd2tKXaPFAmV_r5T5qYW",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Ranska A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Ranska: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|FR",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HI",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HI|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "HI",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-07T06:30:00.000Z",
+      "localDate": "2027-01-07",
+      "localTime": "08:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-07T06:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__HI__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PL4tskEIKwe44Jp-ydNszILWvxgwg8pJMj",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Hindi A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Hindi: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HI",
+      "localSlotIndex": 0
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HR",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HR|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "HR",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-07T09:30:00.000Z",
+      "localDate": "2027-01-07",
+      "localTime": "11:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-07T09:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__HR__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLVavUdnsoRv4",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Kroatia A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Kroatia: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HR",
+      "localSlotIndex": 1
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HU",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HU|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "HU",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-07T12:30:00.000Z",
+      "localDate": "2027-01-07",
+      "localTime": "14:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-07T12:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__HU__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLEDrWi7ykSo0",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Unkari A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Unkari: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HU",
+      "localSlotIndex": 2
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HY",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HY|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "HY",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-07T15:30:00.000Z",
+      "localDate": "2027-01-07",
+      "localTime": "17:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-07T15:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "FI__HY__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLQKZU_Mmedug",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Armenia A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Armenia: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|HY",
+      "localSlotIndex": 3
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ID",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ID|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "ID",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-07T18:30:00.000Z",
+      "localDate": "2027-01-07",
+      "localTime": "20:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-07T18:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__ID__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLBvcae22TrRQ",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Indonesia A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Indonesia: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|ID",
+      "localSlotIndex": 4
+    },
+    {
+      "assignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|IS",
+      "calendarAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|IS|fi",
+      "videoType": "ordinary",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "IS",
+      "targetLangs": [],
+      "targetLangsHash": "",
+      "bundleKey": "",
+      "requestedContentScope": "",
+      "contentScope": "",
+      "cardLimit": 0,
+      "maxDurationSeconds": 0,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-07T21:30:00.000Z",
+      "localDate": "2027-01-07",
+      "localTime": "23:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-07T21:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [
+          "durable playlist title differs from the current deterministic title; ID remains authoritative"
+        ],
+        "playlistKey": "FI__IS__ordinary-vocabulary__a1-everyday",
+        "youtubePlaylistId": "PLH4Pg2QOp1Zo",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Islanti A1: sanasto ja ääntäminen",
+        "description": "FlashcardsLuna-videot suomenkielisille oppijoille, jotka opiskelevat Islanti: sanakortit, ääntäminen, toistotauot ja lyhyet minitestit.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "ordinary|core_basic_verbs_a1_a2|FI|IS",
+      "localSlotIndex": 5
+    },
+    {
+      "assignmentKey": "polyglot|core_basic_verbs_a1_a2|FI|romance_core|f34a59a474f1|short_unverified",
+      "calendarAssignmentKey": "polyglot-slot|core_basic_verbs_a1_a2|FI|romance_core|short_unverified|fi",
+      "videoType": "polyglot",
+      "setId": "core_basic_verbs_a1_a2",
+      "supportLang": "FI",
+      "targetLang": "ES,FR,IT,PT",
+      "targetLangs": [
+        "ES",
+        "FR",
+        "IT",
+        "PT"
+      ],
+      "targetLangsHash": "f34a59a474f1",
+      "bundleKey": "romance_core",
+      "requestedContentScope": "short_unverified",
+      "contentScope": "short_unverified",
+      "cardLimit": 0,
+      "maxDurationSeconds": 895,
+      "longVideoUploadAllowed": false,
+      "polyglotKey": "polyglot:core_basic_verbs_a1_a2:FI:romance_core:f34a59a474f1:short_unverified",
+      "autoFallbackReason": "",
+      "productionReadiness": {
+        "ready": true,
+        "status": "configured",
+        "reason": "configured_tts_voice",
+        "checkedAt": "",
+        "provider": "edge",
+        "voiceId": "edge_fi-FI-NooraNeural",
+        "supportLang": "FI"
+      },
+      "channelKey": "fi",
+      "youtubeChannelId": "UCZkiQ6y2W8aCUuaiP3N665A",
+      "routeKey": "youtube-2",
+      "youtubeEnvironment": "youtube-api-youtube-2",
+      "publishAt": "2027-01-08T06:30:00.000Z",
+      "localDate": "2027-01-08",
+      "localTime": "08:30",
+      "timeZone": "Europe/Helsinki",
+      "slotKey": "fi|2027-01-08T06:30:00.000Z",
+      "thumbnail": {
+        "mode": "first_frame_auto",
+        "ready": true,
+        "reason": "custom_thumbnail_disabled_for_channel"
+      },
+      "playlist": {
+        "ready": true,
+        "state": "resolved_existing",
+        "blockers": [],
+        "warnings": [],
+        "playlistKey": "POLYGLOT__FI__romance-core__f34a59a474f1",
+        "youtubePlaylistId": "PLVVrcVn8cOaA",
+        "playlistPrivacyStatus": "public",
+        "createAllowed": false,
+        "matchEvidence": [
+          "durable_registry_id"
+        ],
+        "title": "Polyglot: espanja, ranska, italia, portugali",
+        "description": "FlashcardsLuna playlist for Polyglot mode. Learn several languages at once: espanja, ranska, italia, portugali. Themed decks, flashcards, pronunciation and review. Bundle: romance_core.",
+        "registryEntryPresent": true,
+        "discoveryGeneratedAt": "2026-12-26T07:00:36.885Z"
+      },
+      "status": "planned",
+      "sourceRouteKey": "youtube-2",
+      "sourceYoutubeEnvironment": "youtube-api-youtube-2",
+      "sourceAssignmentKey": "polyglot|core_basic_verbs_a1_a2|FI|romance_core|f34a59a474f1|short_unverified",
+      "localSlotIndex": 0
+    }
+  ],
+  "campaignId": "yt-core_basic_verbs_a1_a2-2027-01-01-551f316d751d",
+  "manifestHash": "ebba055be97db499d136ed9f1ee5c918475b13f200a5bdafa080417a25e7f7f2"
+}
